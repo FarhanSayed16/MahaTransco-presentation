@@ -1,4 +1,4 @@
-"use client"
+﻿"use client"
 
 import * as React from "react"
 import { z } from "zod"
@@ -9,7 +9,7 @@ import { Button } from "@/components/ui/Button"
 import { Video, AlertTriangle, Copy, ArrowRight } from "lucide-react"
 
 const DEFAULT_SCRIPT =
-  "Namaskar. This is a short public advisory from MahaTransco. Planned maintenance may affect power supply in selected areas tonight between 10 PM and 2 AM. For updates, please check official MahaTransco channels only. Thank you."
+  "Namaskar. This is a short public advisory. Planned maintenance may affect power supply in selected areas tonight between 10 PM and 2 AM. For updates, please check official channels only. Thank you."
 
 export function VideoShock({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   const [copied, setCopied] = React.useState(false)

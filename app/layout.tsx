@@ -13,8 +13,8 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "AI as a Digital Assistant for Administrative Leadership",
-  description: "Mahatransco Interactive AI Workshop",
+  title: "The AI Masterclass",
+  description: "The AI Masterclass — Interactive AI Workshop for Administrative Leadership",
 };
 
 export default function RootLayout({

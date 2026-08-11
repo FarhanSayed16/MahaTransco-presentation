@@ -1,5 +1,5 @@
 {
-  "title": "MahaTransco Officer Toolkit",
+  "title": "The AI Masterclass Toolkit",
   "items": [
     { "name": "Prompt Playground", "url": "/playground", "type": "internal" },
     { "name": "One-page Cheat Sheet", "url": "/viewer?file=/resources/cheat-sheet.md", "type": "download" },

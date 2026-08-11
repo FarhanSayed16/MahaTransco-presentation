@@ -1,6 +1,7 @@
-# MahaTransco Interactive AI Workshop
+﻿# The AI Masterclass
 
-An interactive, web-based presentation and workshop toolkit designed for the **MahaTransco** leadership and administrative officers. 
+An interactive, web-based presentation and workshop toolkit for **The AI Masterclass** — training administrative officers to use AI effectively and safely.
+ 
 
 Unlike a traditional static PowerPoint, this project is a fully functional web application built to train government officers on how to use Artificial Intelligence effectively, securely, and responsibly.
 

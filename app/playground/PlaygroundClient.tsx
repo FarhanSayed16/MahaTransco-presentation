@@ -30,7 +30,7 @@ export function PlaygroundClient({
 
   const exportMd = () => {
     const md = [
-      "# Mahatransco AI Workshop — Prompt Pack",
+      "# The AI Masterclass — Prompt Pack",
       "",
       ...filtered.map(
         (p) =>
@@ -41,7 +41,7 @@ export function PlaygroundClient({
     const url = URL.createObjectURL(blob)
     const a = document.createElement("a")
     a.href = url
-    a.download = "mahatransco-prompt-pack.md"
+    a.download = "ai-masterclass-prompt-pack.md"
     a.click()
     URL.revokeObjectURL(url)
   }

@@ -1,4 +1,4 @@
-"use client"
+﻿"use client"
 
 import * as React from "react"
 import { usePresentation } from "@/lib/navigation/PresentationContext"
@@ -12,12 +12,12 @@ const SCENE_DEMOS: Record<string, { label: string; toolId: string; text: string 
     {
       label: "Open ChatGPT",
       toolId: "chatgpt",
-      text: "You are a communications officer at Mahatransco. Draft a clear public power-shutdown advisory in formal tone, max 120 words. Do not invent feeder names. Mark unknowns as [VERIFY].",
+      text: "You are a communications officer at a state transmission utility. Draft a clear public power-shutdown advisory in formal tone, max 120 words. Do not invent feeder names. Mark unknowns as [VERIFY].",
     },
     {
       label: "Open Claude",
       toolId: "claude",
-      text: "You are a communications officer at Mahatransco. Draft a clear public power-shutdown advisory in formal tone, max 120 words. Do not invent feeder names. Mark unknowns as [VERIFY].",
+      text: "You are a communications officer at a state transmission utility. Draft a clear public power-shutdown advisory in formal tone, max 120 words. Do not invent feeder names. Mark unknowns as [VERIFY].",
     },
   ],
   "18-image": [
@@ -45,12 +45,12 @@ const SCENE_DEMOS: Record<string, { label: string; toolId: string; text: string 
     {
       label: "Open HeyGen",
       toolId: "heygen",
-      text: "Namaskar. This is a short public advisory from Mahatransco. Planned maintenance may affect power supply in selected areas tonight between 10 PM and 2 AM. For updates, please check official Mahatransco channels only. Thank you.",
+      text: "Namaskar. This is a short public advisory. Planned maintenance may affect power supply in selected areas tonight between 10 PM and 2 AM. For updates, please check official channels only. Thank you.",
     },
     {
       label: "Open Runway",
       toolId: "runway",
-      text: "Namaskar. This is a short public advisory from Mahatransco. Planned maintenance may affect power supply in selected areas tonight between 10 PM and 2 AM. For updates, please check official Mahatransco channels only. Thank you.",
+      text: "Namaskar. This is a short public advisory. Planned maintenance may affect power supply in selected areas tonight between 10 PM and 2 AM. For updates, please check official channels only. Thank you.",
     },
   ],
   default: [

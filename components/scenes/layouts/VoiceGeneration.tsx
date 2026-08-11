@@ -1,4 +1,4 @@
-"use client"
+﻿"use client"
 
 import * as React from "react"
 import { z } from "zod"
@@ -8,7 +8,7 @@ import { openInTool } from "@/lib/tools/openInTool"
 import toolsData from "@/content/tools.json"
 
 const SCRIPT =
-  "Namaskar. Planned maintenance may affect electricity supply in selected areas tonight. Please rely only on official Mahatransco channels for updates. Thank you."
+  "Namaskar. Planned maintenance may affect electricity supply in selected areas tonight. Please rely only on official channels for updates. Thank you."
 
 export function VoiceGeneration({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   return (
