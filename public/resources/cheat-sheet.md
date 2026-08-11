@@ -1,4 +1,4 @@
-# MahaTransco AI Workshop — One-Page Cheat Sheet
+# The AI Masterclass — One-Page Cheat Sheet
 
 ## Which tool for which job
 | Job | Open |

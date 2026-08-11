@@ -1,4 +1,4 @@
-# Q&A Preparation — MahaTransco AI Workshop
+# Q&A Preparation — The AI Masterclass
 
 Use during Scene 28 / open floor. Under-promise; be precise.
 

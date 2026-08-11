@@ -1,6 +1,6 @@
 # Officer Operating System (OS) Playbook
 
-A one-page daily discipline for MahaTransco / administrative officers using AI.
+A one-page daily discipline for The AI Masterclass / administrative officers using AI.
 
 ## 1. Choose the tool by the job
 - **Draft / rewrite / multi-channel:** ChatGPT or Claude  
