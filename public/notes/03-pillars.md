@@ -6,7 +6,7 @@
 ## Talking Points
 - **Point 1**: Establish context for Three Pillars.
 - **Point 2**: Explain the core mechanism or concept.
-- **Point 3**: Relate back to the MahaTransco administrative use-case.
+- **Point 3**: Relate back to the The AI Masterclass administrative use-case.
 
 ## Actions / Hotkeys
 - Press `Space` to advance when finished.
