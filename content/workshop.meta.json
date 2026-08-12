@@ -1,5 +1,6 @@
 {
   "title": "The AI Masterclass",
   "presenter": "Akshay Ridlan",
-  "profiles": [60, 90, 120]
+  "profiles": [60, 90, 120],
+  "liveUrl": "https://maha-transco-presentation.vercel.app"
 }

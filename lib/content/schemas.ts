@@ -58,6 +58,8 @@ export const MetaSchema = z.object({
   title: z.string(),
   presenter: z.string(),
   profiles: z.array(z.number()),
+  /** Production URL for QR codes. Example: https://your-app.vercel.app */
+  liveUrl: z.string().optional(),
   brandPaths: z.object({
     logo: z.string(),
   }).optional(),

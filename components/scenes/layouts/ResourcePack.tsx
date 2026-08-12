@@ -7,23 +7,25 @@ import { Download, BookOpen, ShieldAlert, ListChecks, UserCog, FileText } from "
 import QRCode from "react-qr-code"
 import resources from "@/content/resources.json"
 import type { LucideIcon } from "lucide-react"
+import { useLiveSiteUrl } from "@/lib/site/useLiveSiteUrl"
+import { liveSiteDisplayHost } from "@/lib/site/liveUrl"
 
 const ICONS: Record<string, LucideIcon> = {
+  "Officer Handout (takeaways + prompts)": FileText,
   "Prompt Playground": BookOpen,
-  "One-page Cheat Sheet": FileText,
   "Never-Upload Checklist": ShieldAlert,
   "Officer OS Playbook": ListChecks,
   "DM Persona Rules": UserCog,
   "Verification Checklist": ShieldAlert,
+  "One-page Cheat Sheet": FileText,
+  "Participant Notes": FileText,
+  "All Prompts (one file)": FileText,
 }
 
 export function ResourcePack({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   const items = resources.items as { name: string; url: string; type: string }[]
-  const [qrValue, setQrValue] = React.useState("/playground")
-
-  React.useEffect(() => {
-    setQrValue(`${window.location.origin}/playground`)
-  }, [])
+  const liveUrl = useLiveSiteUrl("/playground")
+  const host = liveSiteDisplayHost(liveUrl)
 
   return (
     <div className="flex flex-col w-full max-w-5xl items-center">
@@ -54,12 +56,19 @@ export function ResourcePack({ scene }: { scene: z.infer<typeof SceneSchema> }) 
       </div>
 
       <div className="flex flex-col items-center gap-3 mt-4 bg-white p-6 rounded-2xl shadow-sm border border-line">
-        <QRCode value={qrValue} size={120} />
+        <a href={liveUrl} target="_blank" rel="noopener noreferrer" title={liveUrl}>
+          <QRCode value={liveUrl} size={120} />
+        </a>
         <div className="flex flex-col items-center">
-          <span className="text-sm font-bold text-navy uppercase tracking-widest">Playground + resources</span>
-          <span className="text-ink-muted text-sm mt-1 text-center max-w-xs">
-            Scan for /playground after deploy — or open it on this device
-          </span>
+          <span className="text-sm font-bold text-navy uppercase tracking-widest">Prompt Playground</span>
+          <a
+            href={liveUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-accent text-sm mt-1 font-mono hover:underline break-all text-center max-w-xs"
+          >
+            {host}/playground
+          </a>
         </div>
       </div>
     </div>

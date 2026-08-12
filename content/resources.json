@@ -1,11 +1,9 @@
 {
   "title": "The AI Masterclass Toolkit",
   "items": [
+    { "name": "Officer Handout (takeaways + prompts)", "url": "/viewer?file=/resources/officer-handout.md", "type": "download" },
     { "name": "Prompt Playground", "url": "/playground", "type": "internal" },
-    { "name": "One-page Cheat Sheet", "url": "/viewer?file=/resources/cheat-sheet.md", "type": "download" },
     { "name": "Never-Upload Checklist", "url": "/viewer?file=/resources/never-upload.md", "type": "download" },
-    { "name": "Officer OS Playbook", "url": "/viewer?file=/resources/officer-os.md", "type": "download" },
-    { "name": "DM Persona Rules", "url": "/viewer?file=/resources/persona.txt", "type": "download" },
     { "name": "Verification Checklist", "url": "/viewer?file=/resources/verification.md", "type": "download" }
   ]
 }
