@@ -38,6 +38,8 @@ export function KeyboardManager() {
           break
         case "n":
         case "N":
+        case "m":
+        case "M":
           toggleNotes()
           break
         case "f":
