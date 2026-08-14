@@ -13,7 +13,7 @@
 3. **Never paste confidential or citizen personal data into free public AI.**  
 4. **Better prompts = better drafts.** Role, context, task, constraints, and format matter.  
 5. **Fluent is not the same as true.** Always check numbers, dates, and legal citations.  
-6. **Deepfakes are real.** Pause, verify through official channels, then escalate if needed.
+6. **Deepfakes are real.** A photo + a short script can become a talking video of a presenter — or a famous public figure — in minutes. Pause, verify through official channels, then escalate if needed. A viral video of a well-known person is still unverified until your office confirms it.
 
 **Closing line:**  
 AI will not replace officers. Officers who understand AI will outperform those who don't.
@@ -239,6 +239,8 @@ Rules:
 4. **SEARCH** — check official posts / reverse lookup  
 5. **VERIFY** — confirm via control room / PIO / IT cell  
 6. **ESCALATE** — report properly; do not amplify first  
+
+**Remember:** Public-figure video ≠ verified. Spoofed email domains and “forward immediately” WhatsApp chains are delivery systems for fakes — never verify by replying inside the same thread.
 
 ---
 
