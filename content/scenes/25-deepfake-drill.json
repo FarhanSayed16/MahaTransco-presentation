@@ -2,14 +2,11 @@
   "id": "25-deepfake-drill",
   "title": "Deepfake Drill",
   "act": "IV",
-  "flags": [
-    "core",
-    "lab"
-  ],
+  "flags": ["core", "lab"],
   "layout": "deepfake-drill",
   "content": {
     "headline": "The Deepfake Defense Protocol",
-    "body": "As a senior officer, you are both a prime target and the final line of defense against viral misinformation. Memorize this 6-step protocol.",
+    "body": "Whether it is a WhatsApp \"voice order,\" a spoofed email, or a viral video of a known public figure — you are both a target and the verification point. Memorize this 6-step protocol.",
     "bullets": [
       "PAUSE — a message that says \"forward this immediately\" is often a trick",
       "SOURCE — is it from a verified official channel, or just a forward from someone?",

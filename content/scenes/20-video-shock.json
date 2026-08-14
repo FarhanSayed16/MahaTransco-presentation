@@ -2,10 +2,10 @@
   "id": "20-video-shock",
   "title": "Live AI Video Demo",
   "act": "III",
-  "flags": ["core", "wow"],
+  "flags": ["core", "wow", "shock"],
   "layout": "video-shock",
   "content": {
-    "headline": "Watch AI Make a Talking Video, Live",
-    "body": "Namaskar. This is a short public advisory. Planned maintenance may affect power supply in selected areas tonight between 10 PM and 2 AM. For updates, please check official channels only. Thank you."
+    "headline": "From a Photograph to a Talking Video",
+    "body": "First with the presenter's own photograph. Then with a public figure. A short script is enough to make the image speak."
   }
 }

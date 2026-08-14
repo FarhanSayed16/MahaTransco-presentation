@@ -1,0 +1,16 @@
+{
+  "id": "18a-threat-bridge",
+  "title": "Threat Bridge",
+  "act": "III",
+  "flags": ["optional", "shock"],
+  "layout": "concept",
+  "content": {
+    "headline": "Same Tools. Different Intent.",
+    "body": "The capabilities that help officers draft and design can also fabricate images, voices, videos, and messages. Next we show how — then how to respond.",
+    "bullets": [
+      "Useful tools and misuse often share the same products",
+      "Senior officers are frequent targets and first verifiers",
+      "Image, video, then fake channels — then the defence protocol"
+    ]
+  }
+}

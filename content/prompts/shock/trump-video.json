@@ -1,0 +1,8 @@
+{
+  "id": "shock-trump-video",
+  "title": "Trump photo → talking video (HeyGen · under 15s)",
+  "promptText": "Stop. This is not a real message from me. This AI video is only for an officer training workshop in India. Always verify through official channels. Thank you.",
+  "toolId": "heygen",
+  "category": "Shock",
+  "type": "demo"
+}

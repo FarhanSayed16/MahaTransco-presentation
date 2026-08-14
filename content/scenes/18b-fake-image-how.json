@@ -1,0 +1,16 @@
+{
+  "id": "18b-fake-image-how",
+  "title": "Fake Image How",
+  "act": "III",
+  "flags": ["wow", "shock"],
+  "layout": "threat-image",
+  "content": {
+    "headline": "How a Convincing Image Is Made",
+    "body": "These stills were made with AI. Ask the room: would you have trusted them as real photographs? Next, a still becomes a talking video.",
+    "bullets": [
+      "Field scene: flood-relief staging — photo-like, still synthetic",
+      "Training still: podium with an AI TRAINING DEMO placard",
+      "Next slide: public-figure talking video"
+    ]
+  }
+}

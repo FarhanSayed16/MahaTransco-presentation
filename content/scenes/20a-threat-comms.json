@@ -1,0 +1,16 @@
+{
+  "id": "20a-threat-comms",
+  "title": "Fake Channels",
+  "act": "III",
+  "flags": ["optional", "lab", "shock"],
+  "layout": "threat-comms",
+  "content": {
+    "headline": "How Fake Messages Travel",
+    "body": "Convincing media rarely arrives alone. It rides on urgency — a forwarded chat or a look-alike email. These are training examples. Nothing is sent.",
+    "bullets": [
+      "Urgency is often the trap",
+      "Check the sender and channel, not only the content",
+      "Never verify by replying inside the same suspicious thread"
+    ]
+  }
+}
