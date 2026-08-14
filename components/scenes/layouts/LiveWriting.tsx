@@ -8,6 +8,7 @@ import { openInTool } from "@/lib/tools/openInTool"
 import toolsData from "@/content/tools.json"
 import cascade from "@/content/demos/writing/cascade.json"
 import { SceneIconBadge } from "@/components/visuals/SceneIcon"
+import { PresenterCue } from "@/components/presenter/PresenterCue"
 
 type Step = { id: string; label: string; prompt: string }
 
@@ -23,6 +24,10 @@ export function LiveWriting({ scene }: { scene: z.infer<typeof SceneSchema> }) {
         <h2 className="text-4xl font-display font-bold text-navy">{scene.content.headline}</h2>
       </div>
       <p className="text-lg text-ink-muted mb-6">{scene.content.body}</p>
+
+      <PresenterCue className="mb-4" title="Writing cascade">
+        Walk the numbered steps. Copy prompt → open ChatGPT/Claude → paste. Keep Wi‑Fi and the tool logged in.
+      </PresenterCue>
 
       <div className="flex flex-wrap gap-2 mb-4">
         {steps.map((s, i) => (

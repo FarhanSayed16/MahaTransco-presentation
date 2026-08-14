@@ -8,6 +8,7 @@ import { openInTool } from "@/lib/tools/openInTool"
 import toolsData from "@/content/tools.json"
 import { ImagePlus, Eye, ArrowRight } from "lucide-react"
 import { SceneIconBadge } from "@/components/visuals/SceneIcon"
+import { PresenterCue } from "@/components/presenter/PresenterCue"
 
 const IMAGE_PROMPT =
   "Create a highly realistic, documentary-style photograph of a flood relief staging area in rural Maharashtra. Government and NDRF personnel coordinating logistics near inflatable boats and supply crates, overcast monsoon light, muted colours, photojournalistic style, no readable faces of real officials looking at camera, no logos, no watermarks, no readable vehicle plates."
@@ -32,6 +33,10 @@ export function ImageGeneration({ scene }: { scene: z.infer<typeof SceneSchema> 
         <h2 className="text-4xl font-display font-bold text-navy">{scene.content.headline}</h2>
       </div>
       <p className="text-lg text-ink-muted mb-6">{scene.content.body}</p>
+      <PresenterCue className="mb-4" title="Image demo">
+        Copy the prompt → open Gemini → generate once → ask the room if they would trust it as a real
+        photo. Bridge: same capability can be misused next.
+      </PresenterCue>
       <div className="flex-1 grid md:grid-cols-2 gap-8">
         <div className="bg-surface border border-line rounded-2xl p-6 flex flex-col shadow-sm accent-border-left">
           <h3 className="text-xl font-bold text-navy mb-3">Image prompt</h3>

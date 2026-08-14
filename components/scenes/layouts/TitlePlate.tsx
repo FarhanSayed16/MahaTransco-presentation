@@ -7,6 +7,7 @@ import { LogoLockup } from "./LogoLockup"
 import QRCode from "react-qr-code"
 import { useLiveSiteUrl } from "@/lib/site/useLiveSiteUrl"
 import { liveSiteDisplayHost } from "@/lib/site/liveUrl"
+import { PresenterCue } from "@/components/presenter/PresenterCue"
 
 export function TitlePlate({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   const liveUrl = useLiveSiteUrl("/")
@@ -44,6 +45,9 @@ export function TitlePlate({ scene }: { scene: z.infer<typeof SceneSchema> }) {
       </div>
 
       <div className="shrink-0 w-full md:w-[320px] bg-surface rounded-3xl border border-line p-8 shadow-sm accent-border-left flex flex-col items-center text-center">
+        <PresenterCue className="mb-3 w-full text-left" title="Opening">
+          Point phones at the QR (live site URL). Say Wi‑Fi is needed for later demos. Press N/M anytime for tips.
+        </PresenterCue>
         <p className="text-sm font-bold uppercase tracking-widest text-accent mb-2">
           Join the Live Demo
         </p>

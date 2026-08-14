@@ -6,6 +6,7 @@ import { SceneSchema } from "@/lib/content/schemas"
 import { Scale, AlertTriangle, Clock, Tag, Shield } from "lucide-react"
 import { SceneIconBadge } from "@/components/visuals/SceneIcon"
 import ReactMarkdown from "react-markdown"
+import { PresenterCue } from "@/components/presenter/PresenterCue"
 
 const HIGHLIGHTS = [
   { icon: Tag, title: "Persistent labelling", text: "SGI must stay labelled for its entire duration" },
@@ -25,7 +26,12 @@ export function ItRules({ scene }: { scene: z.infer<typeof SceneSchema> }) {
       <h2 className="text-4xl font-display font-bold text-navy mb-4 text-center">
         {scene.content.headline}
       </h2>
-      <p className="text-lg text-ink-muted mb-8 text-center max-w-3xl">{scene.content.body}</p>
+      <p className="text-lg text-ink-muted mb-6 text-center max-w-3xl">{scene.content.body}</p>
+
+      <PresenterCue className="mb-6 max-w-3xl w-full" title="Bridge from demos">
+        Call back to the presenter and public-figure clips. Then name SGI labelling duties. Advance to the
+        6-step drill.
+      </PresenterCue>
 
       <div className="grid md:grid-cols-3 gap-4 w-full mb-8">
         {HIGHLIGHTS.map((h) => (
