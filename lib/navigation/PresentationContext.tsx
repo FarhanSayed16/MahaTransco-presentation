@@ -15,6 +15,8 @@ interface PresentationState {
   showOverview: boolean
   showPresenter: boolean
   showNotes: boolean
+  /** Notes card expanded (vs small floating tag). Survives scene changes. */
+  notesExpanded: boolean
   showDemoTray: boolean
   activeScenes: Scene[]
   currentSceneData: Scene | null
@@ -32,6 +34,7 @@ interface PresentationActions {
   toggleOverview: () => void
   togglePresenter: () => void
   toggleNotes: () => void
+  setNotesExpanded: (expanded: boolean) => void
   toggleDemoTray: () => void
   closeAllOverlays: () => void
 }
@@ -52,6 +55,7 @@ export function PresentationProvider({
   const [showOverview, setShowOverview] = useState(false)
   const [showPresenter, setShowPresenter] = useState(false)
   const [showNotes, setShowNotes] = useState(false)
+  const [notesExpanded, setNotesExpanded] = useState(false)
   const [showDemoTray, setShowDemoTray] = useState(false)
   const [hashReady, setHashReady] = useState(false)
 
@@ -128,13 +132,27 @@ export function PresentationProvider({
     setShowOverview(false)
     setShowDemoTray(false)
     setShowNotes(false)
+    setNotesExpanded(false)
   }, [activeScenes])
 
   const closeAllOverlays = useCallback(() => {
     setShowOverview(false)
     setShowPresenter(false)
     setShowNotes(false)
+    setNotesExpanded(false)
     setShowDemoTray(false)
+  }, [])
+
+  const toggleNotes = useCallback(() => {
+    setShowNotes((open) => {
+      if (open) {
+        setNotesExpanded(false)
+        return false
+      }
+      // Open as small tag first; user expands for notes + on-slide tips
+      setNotesExpanded(false)
+      return true
+    })
   }, [])
 
   const value: PresentationState & PresentationActions = {
@@ -147,6 +165,7 @@ export function PresentationProvider({
     showOverview,
     showPresenter,
     showNotes,
+    notesExpanded,
     showDemoTray,
     activeScenes,
     currentSceneData,
@@ -160,7 +179,8 @@ export function PresentationProvider({
     jumpToClosing,
     toggleOverview: () => setShowOverview((v) => !v),
     togglePresenter: () => setShowPresenter((v) => !v),
-    toggleNotes: () => setShowNotes((v) => !v),
+    toggleNotes,
+    setNotesExpanded,
     toggleDemoTray: () => setShowDemoTray((v) => !v),
     closeAllOverlays,
   }
