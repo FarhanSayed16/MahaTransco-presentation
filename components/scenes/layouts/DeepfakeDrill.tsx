@@ -8,6 +8,7 @@ import { Pause, Radio, ScanEye, Search, ShieldCheck, Megaphone } from "lucide-re
 import { SceneIconBadge } from "@/components/visuals/SceneIcon"
 import type { LucideIcon } from "lucide-react"
 import ReactMarkdown from "react-markdown"
+import { PresenterCue } from "@/components/presenter/PresenterCue"
 
 type Drill = { step: string; desc: string }
 
@@ -43,7 +44,12 @@ export function DeepfakeDrill({ scene }: { scene: z.infer<typeof SceneSchema> })
           {scene.content.headline}
         </h2>
       </div>
-      <p className="text-lg text-ink-muted mb-8 text-center max-w-3xl">{scene.content.body}</p>
+      <p className="text-lg text-ink-muted mb-6 text-center max-w-3xl">{scene.content.body}</p>
+
+      <PresenterCue className="mb-6 max-w-3xl w-full" title="Drill flow">
+        Click each step left to right. Spend ~20–30s per step. Tie back to the video and WhatsApp demos
+        you just showed.
+      </PresenterCue>
 
       <div className="flex items-center justify-center gap-0 mb-8 w-full max-w-5xl flex-wrap">
         {drills.map((step, i) => {

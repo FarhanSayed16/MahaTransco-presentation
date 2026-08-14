@@ -24,6 +24,8 @@ import { PersonaLab } from "./layouts/PersonaLab"
 import { ImageGeneration } from "./layouts/ImageGeneration"
 import { VoiceGeneration } from "./layouts/VoiceGeneration"
 import { VideoShock } from "./layouts/VideoShock"
+import { ThreatImage } from "./layouts/ThreatImage"
+import { ThreatComms } from "./layouts/ThreatComms"
 import { RagExplainer } from "./layouts/RagExplainer"
 import { HallucinationClinic } from "./layouts/HallucinationClinic"
 import { DpdpTiers } from "./layouts/DpdpTiers"
@@ -45,6 +47,8 @@ const WIDE_LAYOUTS = new Set([
   "image-generation",
   "voice-generation",
   "video-shock",
+  "threat-image",
+  "threat-comms",
   "rag-explainer",
   "dpdp-tiers",
   "deepfake-drill",
@@ -76,6 +80,8 @@ export function SceneRenderer({ scene }: { scene: Scene }) {
       case "image-generation": return <ImageGeneration scene={scene} />
       case "voice-generation": return <VoiceGeneration scene={scene} />
       case "video-shock": return <VideoShock scene={scene} />
+      case "threat-image": return <ThreatImage scene={scene} />
+      case "threat-comms": return <ThreatComms scene={scene} />
       case "rag-explainer": return <RagExplainer scene={scene} />
       case "hallucination-clinic": return <HallucinationClinic scene={scene} />
       case "dpdp-tiers": return <DpdpTiers scene={scene} />

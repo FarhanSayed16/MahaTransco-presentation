@@ -8,6 +8,7 @@ import { PresenterPanel } from "@/components/presenter/PresenterPanel"
 import { DemoTray } from "@/components/presenter/DemoTray"
 import { NotesOverlay } from "@/components/presenter/NotesOverlay"
 import { WorkshopBackground } from "@/components/visuals/WorkshopBackground"
+import { MainStage } from "@/components/shell/MainStage"
 import { getAllScenes } from "@/lib/content/loaders"
 
 export default function WorkshopShell() {
@@ -23,16 +24,13 @@ export default function WorkshopShell() {
         <DemoTray />
         <NotesOverlay />
 
-        {/* Exact band above fixed nav — true vertical center */}
-        <main className="absolute inset-x-0 top-0 bottom-[5.75rem] z-10 flex items-center justify-center overflow-y-auto px-4 md:px-8">
-          <div className="my-auto w-full flex justify-center py-4">
-            {scenes.length > 0 ? (
-              <SceneSwitcher />
-            ) : (
-              <div className="text-xl text-ink-muted">No scenes found in content/scenes/</div>
-            )}
-          </div>
-        </main>
+        <MainStage>
+          {scenes.length > 0 ? (
+            <SceneSwitcher />
+          ) : (
+            <div className="text-xl text-ink-muted">No scenes found in content/scenes/</div>
+          )}
+        </MainStage>
 
         <NavChrome />
         <OverviewGrid />

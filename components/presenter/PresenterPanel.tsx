@@ -106,7 +106,16 @@ export function PresenterPanel() {
             <h3 className="text-white/50 text-sm font-bold uppercase tracking-widest mb-4">Hotkeys</h3>
             <ul className="space-y-3 font-mono text-sm">
               <li>
-                <span className="text-accent bg-accent/20 px-2 py-1 rounded mr-2">Space</span> Next
+                <span className="text-accent bg-accent/20 px-2 py-1 rounded mr-2">→ / Space</span> Next
+              </li>
+              <li>
+                <span className="text-accent bg-accent/20 px-2 py-1 rounded mr-2">←</span> Previous
+              </li>
+              <li>
+                <span className="text-accent bg-accent/20 px-2 py-1 rounded mr-2">N / M</span> Assist (notes + on-slide tips)
+              </li>
+              <li>
+                <span className="text-accent bg-accent/20 px-2 py-1 rounded mr-2">P</span> This full panel
               </li>
               <li>
                 <span className="text-accent bg-accent/20 px-2 py-1 rounded mr-2">G</span> Grid
@@ -115,10 +124,10 @@ export function PresenterPanel() {
                 <span className="text-accent bg-accent/20 px-2 py-1 rounded mr-2">D</span> Demo tray
               </li>
               <li>
-                <span className="text-accent bg-accent/20 px-2 py-1 rounded mr-2">N</span> Notes overlay
+                <span className="text-accent bg-accent/20 px-2 py-1 rounded mr-2">F</span> Fullscreen
               </li>
               <li>
-                <span className="text-accent bg-accent/20 px-2 py-1 rounded mr-2">P</span> This panel
+                <span className="text-accent bg-accent/20 px-2 py-1 rounded mr-2">Esc</span> Close overlays
               </li>
             </ul>
           </div>

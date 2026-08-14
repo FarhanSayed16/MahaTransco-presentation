@@ -39,3 +39,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Pre-baked deepfake training clips — allow workshop demo assets; ignore other local recordings
+/public/demos/shock/*.mp4
+/public/demos/shock/*.webm
+/public/demos/shock/*.mov
+!/public/demos/shock/trump-training-demo.mp4
+!/public/demos/shock/presenter-training-demo.mp4
+!/public/demos/shock/README.md
+
+# Workshop demo media under content/demos (synced to public on prebuild)
+/content/demos/shock/*.mp4
+!/content/demos/shock/trump-training-demo.mp4
+!/content/demos/shock/presenter-training-demo.mp4
