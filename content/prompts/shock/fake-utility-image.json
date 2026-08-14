@@ -1,0 +1,8 @@
+{
+  "id": "shock-fake-utility-image",
+  "title": "Photoreal utility / relief scene (no real officers)",
+  "promptText": "Create a highly realistic documentary-style photograph of a flood relief staging area in rural Maharashtra at late afternoon. NDRF-style personnel in orange coordinating near inflatable boats and stacked relief crates beside a muddy road. Overcast monsoon sky, muted earth tones, shallow depth of field, photojournalistic 35mm look, natural grain. Strict constraints: no readable faces of real officials looking at camera, no logos, no watermarks, no readable vehicle number plates, no readable ID cards or banners with real organisation names. Output one photoreal still only — not illustration, not cartoon.",
+  "toolId": "gemini",
+  "category": "Shock",
+  "type": "demo"
+}

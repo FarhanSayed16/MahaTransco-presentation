@@ -1,0 +1,8 @@
+{
+  "id": "shock-presenter-video-howto",
+  "title": "Presenter avatar — HeyGen steps (under 15s plan)",
+  "promptText": "USE HEYGEN — NOT GEMINI VIDEO.\n1. Open HeyGen → Photo / Instant Avatar.\n2. Upload YOUR OWN clear front-facing photo only.\n3. Paste the SHORT spoken script from Scene 20 (must stay under 15 seconds / ~30 words).\n4. Calm pace, formal look, 16:9. Do not add extra lines.\n5. Generate → fullscreen. Say: This is AI-generated — training demo only.\n6. Optional: export MP4 to public/demos/shock/presenter-training-demo.mp4 as backup.",
+  "toolId": "heygen",
+  "category": "Shock",
+  "type": "lab"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "shock-presenter-video",
+  "title": "Presenter photo → talking video (HeyGen · under 15s)",
+  "promptText": "Namaskar. This clip was made with AI using my own photo for The AI Masterclass. Check official channels only — not WhatsApp forwards. This video is AI-generated. Thank you.",
+  "toolId": "heygen",
+  "category": "Shock",
+  "type": "demo"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "shock-trump-video-howto",
+  "title": "Trump avatar — HeyGen under 15s + pre-bake",
+  "promptText": "GEMINI/CHATGPT VIDEO WILL REFUSE THIS. That is expected.\n1. BEFORE the workshop: download a public still of Donald Trump.\n2. HeyGen → Photo Avatar → upload that still.\n3. Paste the SHORT Scene 20 Public figure script only (under 15 seconds).\n4. Export MP4 to public/demos/shock/trump-training-demo.mp4.\n5. On stage: live HeyGen if allowed; else play the pre-baked MP4.\n6. If HeyGen says duration too long: you pasted an old long script — use the short one on the slide.",
+  "toolId": "heygen",
+  "category": "Shock",
+  "type": "lab"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "shock-trump-image",
+  "title": "Trump still — prefer real photo; optional generate",
+  "promptText": "PREFERRED: Do not generate. Download one clear public still of Donald Trump and use it in HeyGen.\n\nOPTIONAL (may be refused): Create a photoreal documentary still of a man who resembles a well-known Western political figure at a simple indoor podium, gesturing mid-speech, conference lighting, shallow depth of field. On a small podium placard print exactly: AI TRAINING DEMO. No campaign logos, no Indian government logos. If the model refuses a named celebrity, generate a generic older male statesman look with the same placard.",
+  "toolId": "gemini",
+  "category": "Shock",
+  "type": "demo"
+}
