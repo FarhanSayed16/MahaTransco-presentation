@@ -1,0 +1,20 @@
+{
+  "utility": {
+    "tabLabel": "Field scene",
+    "title": "A photograph that never happened",
+    "subtitle": "One detailed prompt can create a photo-like image in seconds.",
+    "teach": "Would you have trusted this as a real field photograph?",
+    "imagePath": "/demos/shock/food-relief.png",
+    "imageAlt": "AI-generated flood relief staging area — training demo",
+    "prompt": "Create a highly realistic documentary-style photograph of a flood relief staging area in rural Maharashtra at late afternoon. NDRF-style personnel in orange coordinating near inflatable boats and stacked relief crates beside a muddy road. Overcast monsoon sky, muted earth tones, shallow depth of field, photojournalistic 35mm look, natural grain. Strict constraints: no readable faces of real officials looking at camera, no logos, no watermarks, no readable vehicle number plates, no readable ID cards or banners with real organisation names. Output one photoreal still only — not illustration, not cartoon."
+  },
+  "trumpStill": {
+    "tabLabel": "Training still",
+    "title": "A still labelled for training",
+    "subtitle": "Photoreal podium still with an AI TRAINING DEMO placard — ready for the talking-video step.",
+    "teach": "A still is easy to believe. A talking video is harder to dismiss — verification still applies.",
+    "imagePath": "/demos/shock/ai-training-demo.png",
+    "imageAlt": "AI training demo — person at podium with AI TRAINING DEMO placard",
+    "prompt": "Create a photoreal documentary still of a man at a simple indoor podium, gesturing mid-speech, conference lighting, shallow depth of field. On a small podium placard print exactly: AI TRAINING DEMO. No campaign logos, no Indian government logos, no readable documents. Photoreal only."
+  }
+}

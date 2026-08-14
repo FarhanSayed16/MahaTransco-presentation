@@ -1,0 +1,29 @@
+{
+  "whatsapp": {
+    "title": "Suspicious WhatsApp forward",
+    "from": "Unknown · Forwarded many times",
+    "time": "Today, 9:41 PM",
+    "preview": "URGENT — Forward to all officers NOW",
+    "body": "Voice note from senior officer: \"Shut feeders in Zone B immediately. Do not wait for written orders. Share this message before it is taken down.\"",
+    "redFlags": [
+      "Demands immediate forwarding",
+      "Claims oral order with no official channel",
+      "Anonymous multi-forward chain",
+      "Fear of \"taken down\" used as pressure"
+    ]
+  },
+  "email": {
+    "title": "Spoofed official-looking email",
+    "fromDisplay": "Control Room Desk <control.room@dept-alerts.co>",
+    "toDisplay": "you@your-department.gov.in",
+    "subject": "ACTION REQUIRED within 30 minutes — signed circular attached",
+    "body": "Sir/Madam,\n\nPlease open the attached PDF and implement feeder changes tonight. Confirm on this email thread only.\n\nRegards,\nControl Room",
+    "attachment": "Circular_Urgent_Orders.pdf",
+    "redFlags": [
+      "Sender domain is not your real government domain",
+      "Attachment pressure + short deadline",
+      "Asks you to confirm only on the same suspicious thread",
+      "No reference number matching your known circular format"
+    ]
+  }
+}

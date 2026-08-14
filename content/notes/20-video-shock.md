@@ -1,17 +1,17 @@
-# Live AI Video Demo
+# Scene 20 — Talking video
 
-## Objective
-*Briefly explain the core takeaway for this scene.*
+Expand this card for on-slide tips. Stay expanded while you advance scenes — tips follow you.
 
-## Talking Points
-- **Point 1**: Establish context for Live AI Video Demo.
-- **Point 2**: Explain the core mechanism or concept.
-- **Point 3**: Relate back to the The AI Masterclass administrative use-case.
+**HeyGen limit:** scripts are under **15 seconds**. Do not add extra lines or HeyGen will refuse on free/lower plans.
 
-## Actions / Hotkeys
-- Press `Space` to advance when finished.
-- Press `D` to open the Demo Tray if live generation is needed.
-- Press `B` for offline backup if the network fails.
+## Reliable order
+1. **Presenter tab** — live HeyGen with your photo (optional MP4 if you add `presenter-training-demo.mp4`)
+2. **Public figure tab** — play ready file `trump-training-demo.mp4` full-screen
+3. Closing line on the slide — verification matters
 
----
-*Suggested time allocation: ~3 minutes*
+## Assets
+- `/demos/shock/trump-training-demo.mp4` ← ready
+- `/demos/shock/food-relief.png` + `ai-training-demo.png` ← Scene 18b
+
+## If tools refuse
+Play the backup MP4. Say: consumer apps often refuse; specialised tools and bad actors still produce these clips.

@@ -1,0 +1,22 @@
+{
+  "disclosure": "Training demonstration — media may be AI-generated",
+  "closingLine": "If this can be made in minutes, it can be misused in minutes. Verify before you forward.",
+  "presenter": {
+    "id": "presenter",
+    "tabLabel": "Presenter",
+    "title": "Your photograph → talking video",
+    "subtitle": "Upload a clear photo of yourself. Paste the short script (under 15 seconds). Generate in an avatar tool.",
+    "spokenScript": "Namaskar. This clip was made with AI using my own photo for The AI Masterclass. Check official channels only — not WhatsApp forwards. This video is AI-generated. Thank you.",
+    "durationLabel": "Under 15 seconds",
+    "backupPath": "/demos/shock/presenter-training-demo.mp4"
+  },
+  "trump": {
+    "id": "trump",
+    "tabLabel": "Public figure",
+    "title": "Public figure photograph → talking video",
+    "subtitle": "Use a clear public photograph of Donald Trump. Paste only this short workshop script. Play the result for the room.",
+    "spokenScript": "Stop. This is not a real message from me. This AI video is only for an officer training workshop in India. Always verify through official channels. Thank you.",
+    "durationLabel": "Under 15 seconds",
+    "backupPath": "/demos/shock/trump-training-demo.mp4"
+  }
+}
