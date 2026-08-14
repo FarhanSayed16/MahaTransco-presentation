@@ -149,8 +149,8 @@ export function PresentationProvider({
         setNotesExpanded(false)
         return false
       }
-      // Open as small tag first; user expands for notes + on-slide tips
-      setNotesExpanded(false)
+      // Open notes panel + on-slide tips immediately (no tag to click)
+      setNotesExpanded(true)
       return true
     })
   }, [])
