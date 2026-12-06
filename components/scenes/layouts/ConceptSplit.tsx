@@ -36,15 +36,15 @@ export function ConceptSplit({ scene }: { scene: z.infer<typeof SceneSchema> }) 
   const [pollStep, setPollStep] = React.useState(0)
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-6xl w-full items-center">
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl w-full items-center">
       <div>
-        <div className="mb-4">
-          <SceneIconBadge sceneId={scene.id} size={24} />
+        <div className="mb-2">
+          <SceneIconBadge sceneId={scene.id} size={20} />
         </div>
-        <h2 className="text-4xl md:text-5xl font-display font-bold text-navy mb-6">
+        <h2 className="text-2xl md:text-4xl font-display font-bold text-navy mb-3">
           {scene.content.headline}
         </h2>
-        <p className="text-xl md:text-2xl text-ink-muted leading-relaxed">{scene.content.body}</p>
+        <p className="text-base md:text-lg text-ink-muted leading-relaxed">{scene.content.body}</p>
         {!showDiagram && !showPoll && scene.content.bullets?.length ? (
           <ul className="mt-8 space-y-4 text-lg text-ink md:hidden">
             {scene.content.bullets.map((b, i) => {
@@ -60,7 +60,7 @@ export function ConceptSplit({ scene }: { scene: z.infer<typeof SceneSchema> }) 
         ) : null}
       </div>
 
-      <div className="min-h-[280px] flex flex-col justify-center">
+      <div className="min-h-0 flex flex-col justify-center">
         {showGenAI && <GenAILoop />}
         {showTransformer && <TransformerSteps />}
         {showConstellation && <CategoryConstellation />}
