@@ -1,0 +1,11 @@
+{
+  "id": "25f-copilot-office-map",
+  "title": "Copilot across Microsoft 365",
+  "act": "VI",
+  "flags": ["core", "wow"],
+  "layout": "copilot-office-map",
+  "content": {
+    "headline": "Copilot Across Office Apps",
+    "body": "Tap each app to see what Copilot can help with. What you get depends on your licence and IT settings."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "25h-data-insight-pipeline",
+  "title": "Data Insight Pipeline",
+  "act": "VI",
+  "flags": ["core", "wow"],
+  "layout": "pipeline",
+  "content": {
+    "headline": "Ask → Clean → Chart → Verify",
+    "body": "A simple four-step habit for Excel Copilot — and later for Fabric and Power BI.",
+    "bullets": [
+      "Ask a clear question about the table",
+      "Clean and keep only the rows you need",
+      "Chart the pattern so everyone sees it",
+      "Verify numbers before you brief anyone"
+    ]
+  }
+}

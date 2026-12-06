@@ -1,0 +1,11 @@
+{
+  "id": "25i-excel-analytics-lab",
+  "title": "Excel Analytics Lab",
+  "act": "VI",
+  "flags": ["core", "lab", "wow"],
+  "layout": "data-analytics-lab",
+  "content": {
+    "headline": "Try Excel-Style Analytics",
+    "body": "Sample outage table. Pick a question, see the chart, copy a prompt for Excel Copilot."
+  }
+}

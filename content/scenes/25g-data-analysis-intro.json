@@ -1,0 +1,17 @@
+{
+  "id": "25g-data-analysis-intro",
+  "title": "From Data to Decisions",
+  "act": "VI",
+  "flags": ["core"],
+  "layout": "concept",
+  "content": {
+    "headline": "From Data to Decisions",
+    "body": "AI helps you draft faster. Charts and tables help you decide. You need both — with verified numbers.",
+    "bullets": [
+      "Ask plain questions about a clean table",
+      "Spot trends, odd rows, and gaps",
+      "Turn results into clear next steps",
+      "Practice on sample data — not live restricted systems"
+    ]
+  }
+}
