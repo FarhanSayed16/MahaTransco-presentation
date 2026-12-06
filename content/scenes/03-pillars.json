@@ -8,11 +8,11 @@
   "layout": "pipeline",
   "content": {
     "headline": "Three Things to Remember Today",
-    "body": "Using AI safely in government requires three core pillars. Miss any one, and AI becomes a liability instead of an asset.",
+    "body": "Safe government AI needs three habits. Skip one and risk goes up.",
     "bullets": [
-      "The Right Tool — use the best AI tool for the job, not just the one you know",
-      "Full Control — learn prompts, tokens, and settings so the output stays predictable",
-      "Governance First — follow the DPDP Act 2023 and IT Rules at every step"
+      "Right tool — match the AI to the job",
+      "Clear prompts — keep answers on track",
+      "Follow the rules — DPDP Act 2023 and IT Rules"
     ]
   }
 }

@@ -8,12 +8,12 @@
   "layout": "concept",
   "content": {
     "headline": "AI Is Not One App",
-    "body": "Think of it like your Secretariat. There are many desks, and each one does a different job — not one desk that does everything. Text, images, video, documents, and research each need a different tool. ChatGPT is only one tool among many. It is often not the best one for the job.",
+    "body": "One app cannot do everything. Writing, images, video, and research often need different tools. ChatGPT is useful — not always the right one.",
     "bullets": [
-      "Writing and tone drafts → ChatGPT, Claude, Gemini",
-      "Research with sources you can check → Perplexity",
-      "Long documents with page numbers → NotebookLM",
-      "Images, video, and voice → Midjourney/Gemini, Runway, HeyGen, ElevenLabs"
+      "Writing → ChatGPT, Claude, Gemini",
+      "Research with sources → Perplexity",
+      "Long documents → NotebookLM",
+      "Images, video, voice → Midjourney/Gemini, Runway, HeyGen, ElevenLabs"
     ]
   }
 }

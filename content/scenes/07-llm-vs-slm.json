@@ -7,12 +7,12 @@
   ],
   "layout": "compare",
   "content": {
-    "headline": "Cloud AI vs Local AI — Where Does Your Data Go?",
-    "body": "This is first a security decision, then a technology choice. Check how sensitive the data is before you pick a tool.",
+    "headline": "Cloud AI vs Local AI — Where Does Data Go?",
+    "body": "Security comes first. Check how sensitive the data is, then pick the tool.",
     "bullets": [
-      "Cloud AI (GPT-4, Claude, Gemini) — most powerful, but your data leaves the building and sits on someone else's server",
-      "Local AI (Llama, Gemma, Phi) — runs on your own laptop, data never leaves — best for sensitive files",
-      "Rule of thumb: check the data first, then choose the tool"
+      "Cloud AI — powerful; your text goes to a server outside your office",
+      "Local AI — runs on your PC; sensitive files stay in-house",
+      "Check how sensitive the data is, then pick the tool"
     ]
   }
 }

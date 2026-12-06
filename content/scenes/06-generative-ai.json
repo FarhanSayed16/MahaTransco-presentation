@@ -8,11 +8,11 @@
   "layout": "concept",
   "content": {
     "headline": "What Is Generative AI?",
-    "body": "AI that can write, draw, or speak — based on what you ask it to do. Think of it as a fast assistant. It needs clear instructions every time, or the result will be generic.",
+    "body": "AI that writes, draws, or speaks from your instructions. Clear asks get useful drafts; vague asks get generic text.",
     "bullets": [
-      "You give it a prompt. It creates a response.",
-      "It guesses the most likely answer. It does not \"know\" facts the way a database does.",
-      "Better instructions give better results, every time."
+      "You prompt. It responds.",
+      "It predicts likely text. It is not a fact database.",
+      "Clear instructions → better results."
     ]
   }
 }
