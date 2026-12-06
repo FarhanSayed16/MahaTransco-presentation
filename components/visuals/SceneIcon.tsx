@@ -31,6 +31,19 @@ import {
   ListChecks,
   BookOpen,
   Quote,
+  Bot,
+  MessagesSquare,
+  WandSparkles,
+  RefreshCw,
+  FlaskConical,
+  AppWindow,
+  LineChart,
+  Route,
+  Table2,
+  LayoutDashboard,
+  Layers,
+  Network,
+  ShieldCheck,
   type LucideIcon,
 } from "lucide-react"
 
@@ -63,6 +76,19 @@ const SCENE_ICONS: Record<string, LucideIcon> = {
   "23-dpdp-tiers": Shield,
   "24-it-rules": Scale,
   "25-deepfake-drill": ScanSearch,
+  "25a-ms-bridge": Bot,
+  "25b-meet-copilot": MessagesSquare,
+  "25c-copilot-prompt": WandSparkles,
+  "25d-copilot-refine": RefreshCw,
+  "25e-copilot-lab": FlaskConical,
+  "25f-copilot-office-map": AppWindow,
+  "25g-data-analysis-intro": LineChart,
+  "25h-data-insight-pipeline": Route,
+  "25i-excel-analytics-lab": Table2,
+  "25j-findings-dashboard": LayoutDashboard,
+  "25k-fabric-intro": Layers,
+  "25l-fabric-architecture": Network,
+  "25m-copilot-security": ShieldCheck,
   "26-officer-playbook": ListChecks,
   "27-resource-pack": BookOpen,
   "28-closing": Quote,
@@ -87,13 +113,17 @@ export function SceneIcon({
 
 export function SceneIconBadge({
   sceneId,
-  size = 22,
+  size = 18,
 }: {
   sceneId: string
   size?: number
 }) {
+  const box = Math.max(32, size + 14)
   return (
-    <div className="w-11 h-11 rounded-xl bg-accent-soft border border-accent/25 flex items-center justify-center shrink-0 shadow-sm ring-2 ring-white/80">
+    <div
+      className="rounded-xl bg-accent-soft border border-accent/25 flex items-center justify-center shrink-0 shadow-sm ring-1 ring-white/80"
+      style={{ width: box, height: box }}
+    >
       <SceneIcon sceneId={sceneId} size={size} />
     </div>
   )

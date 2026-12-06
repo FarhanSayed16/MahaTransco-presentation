@@ -16,9 +16,9 @@ export function SceneStage({
 }) {
   return (
     <div
-      className={`mx-auto w-full ${wide ? "max-w-7xl" : "max-w-6xl"} ${
+      className={`slide-fit mx-auto w-full h-full max-h-full ${wide ? "max-w-7xl" : "max-w-6xl"} ${
         glass
-          ? "scene-stage rounded-3xl border border-white/70 bg-white/75 px-5 py-6 shadow-[0_20px_60px_rgba(11,31,58,0.08)] backdrop-blur-md md:px-10 md:py-8"
+          ? "scene-stage rounded-2xl md:rounded-3xl border border-white/70 bg-white/80 px-4 py-4 shadow-[0_16px_48px_rgba(11,31,58,0.07)] backdrop-blur-md md:px-8 md:py-5"
           : ""
       }`}
     >

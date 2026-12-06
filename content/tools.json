@@ -10,5 +10,9 @@
   { "id": "midjourney", "name": "Midjourney", "url": "https://midjourney.com", "category": "Images" },
   { "id": "descript", "name": "Descript", "url": "https://descript.com", "category": "Audio/Video" },
   { "id": "elevenlabs", "name": "ElevenLabs", "url": "https://elevenlabs.io", "category": "Voice" },
-  { "id": "heygen", "name": "HeyGen", "url": "https://heygen.com", "category": "Avatars" }
+  { "id": "heygen", "name": "HeyGen", "url": "https://heygen.com", "category": "Avatars" },
+  { "id": "copilot", "name": "Microsoft Copilot", "url": "https://m365.cloud.microsoft/chat", "category": "Microsoft 365" },
+  { "id": "fabric", "name": "Microsoft Fabric", "url": "https://app.fabric.microsoft.com", "category": "Microsoft Data" },
+  { "id": "excel", "name": "Excel", "url": "https://www.office.com/launch/excel", "category": "Microsoft 365" },
+  { "id": "powerbi", "name": "Power BI", "url": "https://app.powerbi.com", "category": "Microsoft Data" }
 ]
