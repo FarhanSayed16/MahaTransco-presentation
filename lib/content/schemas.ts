@@ -3,9 +3,9 @@ import { z } from "zod"
 export const SceneSchema = z.object({
   id: z.string(),
   title: z.string(),
-  act: z.enum(["I", "II", "III", "IV", "V", ""]),
+  act: z.enum(["I", "II", "III", "IV", "V", "VI", ""]),
   flags: z.array(z.enum(["core", "optional", "wow", "lab", "shock"])).default(["core"]),
-  layout: z.enum(["title", "concept", "lab", "compare", "pipeline", "shock", "checklist", "quote", "tools-wall", "token-lab", "prompt-methods", "enterprise-builder", "live-writing", "playground", "temperature-dial", "persona-lab", "image-generation", "voice-generation", "video-shock", "threat-image", "threat-comms", "rag-explainer", "hallucination-clinic", "dpdp-tiers", "it-rules", "deepfake-drill", "officer-playbook", "resource-pack"]),
+  layout: z.enum(["title", "concept", "lab", "compare", "pipeline", "shock", "checklist", "quote", "tools-wall", "token-lab", "prompt-methods", "enterprise-builder", "live-writing", "playground", "temperature-dial", "persona-lab", "image-generation", "voice-generation", "video-shock", "threat-image", "threat-comms", "rag-explainer", "hallucination-clinic", "dpdp-tiers", "it-rules", "deepfake-drill", "copilot-prompt", "copilot-office-map", "data-analytics-lab", "data-findings", "fabric-architecture", "officer-playbook", "resource-pack"]),
   content: z.object({
     headline: z.string().optional(),
     body: z.string().optional(),
