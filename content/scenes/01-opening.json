@@ -7,12 +7,12 @@
   ],
   "layout": "title",
   "content": {
-    "headline": "AI as a Digital Assistant for Administrative Leadership",
-    "body": "Welcome to The AI Masterclass — a practical, non-commercial session for administrative officers. We will cover three critical areas:",
+    "headline": "AI as Your Digital Assistant",
+    "body": "Welcome, MAHATRANSCO officers. Today: generative AI, Copilot in Office, simple charts, and what Microsoft Fabric is for.",
     "bullets": [
-      "Real, official AI tools you can use at your desk tomorrow",
-      "Ready-to-use prompts for drafting notices and summaries",
-      "Clear security rules on what must never be uploaded"
+      "Use GenAI safely at your desk",
+      "Copilot for everyday office work",
+      "Charts and Fabric — with security rules"
     ],
     "speaker": "Akshay Ridlan"
   }

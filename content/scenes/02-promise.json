@@ -8,12 +8,12 @@
   "layout": "concept",
   "content": {
     "headline": "What Will You Learn Today?",
-    "body": "You will learn three simple skills you can use at your desk tomorrow. No coding needed. Let us start with a quick show of hands.",
+    "body": "No coding. You will write clearer prompts, try Copilot, read a simple chart, and understand Fabric.",
     "bullets": [
-      "Show of hands: who has used ChatGPT or a similar tool at least once?",
-      "Show of hands: who has made an image using AI?",
-      "Show of hands: who has used AI for real office work — a draft, a translation, or a summary?",
-      "By the end of today, you will be able to: write a notice in minutes, summarise a long file with page numbers you can check, and make outreach images safely."
+      "Used ChatGPT or similar before?",
+      "Used Microsoft Copilot at work?",
+      "Made a chart in Excel for official work?",
+      "Today: GenAI → safety → Copilot → data → Fabric"
     ]
   }
 }
