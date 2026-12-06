@@ -1,26 +1,26 @@
 [
   {
     "step": "PAUSE",
-    "desc": "* Break the urgency loop.\n* Never forward \"breaking\" media on impulse — including a viral public-figure video.\n* Urgency (\"forward before it is taken down\") is a classic trap."
+    "desc": "* Stop the urge to forward.\n* \"Breaking\" clips and \"share before it's deleted\" lines are common traps.\n* Wait before you act or share."
   },
   {
     "step": "SOURCE",
-    "desc": "* Trace the origin of the file.\n* Is it a verified official handle — or a multi-forward WhatsApp chain / spoofed email domain?\n* Anonymous forwards fail this step immediately."
+    "desc": "* Where did the file really come from?\n* Trusted official account — or a WhatsApp chain / fake email domain?\n* Anonymous forwards fail this step."
   },
   {
     "step": "INSPECT",
-    "desc": "* Look for visual glitches, odd blinking, or mismatched lighting.\n* Listen for flat, robotic, or out-of-sync audio.\n* Check for mandated \"Synthetically Generated\" labels — absence of a label is not proof of authenticity."
+    "desc": "* Look for odd lip-sync, blinking, or lighting.\n* Listen for flat or out-of-sync audio.\n* No \"AI-made\" label does not mean it is real."
   },
   {
     "step": "SEARCH",
-    "desc": "* Run a reverse image or video search.\n* Check official websites and press releases.\n* A famous face saying something shocking is still unverified until your channels confirm."
+    "desc": "* Try a reverse image or video search.\n* Check official websites and press notes.\n* A shocking clip stays unverified until your channels confirm."
   },
   {
     "step": "VERIFY",
-    "desc": "* Call the source directly through trusted channels.\n* Contact the control room or PIO to confirm.\n* Never verify by replying to the forwarded WhatsApp thread or the suspicious email."
+    "desc": "* Call the control room or PIO on a number you already trust.\n* Do not \"check\" by replying on the same WhatsApp or email thread.\n* Get a second official channel if you can."
   },
   {
     "step": "ESCALATE",
-    "desc": "* Do not debunk the fake publicly first.\n* Send suspicious media directly to the Cyber Cell or IT.\n* Let official channels handle the response."
+    "desc": "* Do not post a public debunk first.\n* Send the file to IT or the cyber cell.\n* Let official channels respond."
   }
 ]

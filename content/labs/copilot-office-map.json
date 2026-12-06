@@ -1,0 +1,88 @@
+{
+  "apps": [
+    {
+      "id": "word",
+      "name": "Word",
+      "helps": [
+        "Draft notes, letters, and circulars from a short brief",
+        "Rewrite for tone, clarity, and length",
+        "Turn bullet points into a structured outline"
+      ],
+      "avoid": [
+        "Pasting confidential grid or security text into unapproved tools",
+        "Sending without officer review"
+      ],
+      "example": "Turn maintenance bullets into a formal office note."
+    },
+    {
+      "id": "outlook",
+      "name": "Outlook",
+      "helps": [
+        "Draft professional email replies",
+        "Summarise long email threads",
+        "List follow-ups and deadlines"
+      ],
+      "avoid": [
+        "Sending without reading the draft",
+        "Adding personal or security details you do not need"
+      ],
+      "example": "Summarise a long thread into owners and deadlines."
+    },
+    {
+      "id": "teams",
+      "name": "Teams",
+      "helps": [
+        "Catch up on meeting chat",
+        "Draft agendas and recap messages",
+        "Turn allowed notes into action lists"
+      ],
+      "avoid": [
+        "Uploading restricted recordings to consumer AI",
+        "Treating a chat summary as signed minutes without checking"
+      ],
+      "example": "Turn meeting notes into decisions and action owners."
+    },
+    {
+      "id": "excel",
+      "name": "Excel",
+      "helps": [
+        "Ask plain-language questions about a table",
+        "Suggest formulas and cleanup steps",
+        "Build charts and simple summaries"
+      ],
+      "avoid": [
+        "Using live restricted or security data in open demos",
+        "Trusting calculated results without checking"
+      ],
+      "example": "Find which sample circle had the most outage hours."
+    },
+    {
+      "id": "powerpoint",
+      "name": "PowerPoint",
+      "helps": [
+        "Draft slide outlines from a brief or analysis",
+        "Suggest speaker notes and summaries",
+        "Shape a story: purpose → evidence → next steps"
+      ],
+      "avoid": [
+        "Pretty slides with numbers you did not verify",
+        "Copying AI text that invents KPIs"
+      ],
+      "example": "Turn three Excel findings into a five-slide briefing."
+    },
+    {
+      "id": "powerbi",
+      "name": "Power BI",
+      "helps": [
+        "Show KPIs and trends to decision-makers",
+        "Explore dashboards built on trusted data",
+        "Ask questions of approved reports where Copilot is on"
+      ],
+      "avoid": [
+        "Publishing pilot charts as official performance",
+        "Mixing personal data into shared reports"
+      ],
+      "example": "Show monthly outage hours by circle on an approved dashboard."
+    }
+  ]
+}

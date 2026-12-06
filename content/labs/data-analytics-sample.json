@@ -1,0 +1,86 @@
+{
+  "title": "Sample feeder outage summary (fictional / sanitised)",
+  "subtitle": "Training data only — not real MAHATRANSCO operations.",
+  "columns": ["Circle", "Month", "OutageHours", "Incidents", "RestoredSameDayPct"],
+  "rows": [
+    { "Circle": "Alpha", "Month": "Jan", "OutageHours": 42, "Incidents": 11, "RestoredSameDayPct": 78 },
+    { "Circle": "Beta", "Month": "Jan", "OutageHours": 31, "Incidents": 8, "RestoredSameDayPct": 85 },
+    { "Circle": "Gamma", "Month": "Jan", "OutageHours": 55, "Incidents": 14, "RestoredSameDayPct": 70 },
+    { "Circle": "Alpha", "Month": "Feb", "OutageHours": 38, "Incidents": 9, "RestoredSameDayPct": 81 },
+    { "Circle": "Beta", "Month": "Feb", "OutageHours": 29, "Incidents": 7, "RestoredSameDayPct": 88 },
+    { "Circle": "Gamma", "Month": "Feb", "OutageHours": 49, "Incidents": 12, "RestoredSameDayPct": 74 },
+    { "Circle": "Alpha", "Month": "Mar", "OutageHours": 35, "Incidents": 8, "RestoredSameDayPct": 84 },
+    { "Circle": "Beta", "Month": "Mar", "OutageHours": 27, "Incidents": 6, "RestoredSameDayPct": 90 },
+    { "Circle": "Gamma", "Month": "Mar", "OutageHours": 44, "Incidents": 10, "RestoredSameDayPct": 76 }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "label": "Which circle had the most outage hours in Mar?",
+      "answer": "Gamma — 44 outage hours in March (sample data).",
+      "chart": "mar-hours"
+    },
+    {
+      "id": "q2",
+      "label": "Who improved same-day restoration most from Jan to Mar?",
+      "answer": "Alpha improved from 78% to 84%; Beta stayed highest overall at 90% in Mar.",
+      "chart": "restore-trend"
+    },
+    {
+      "id": "q3",
+      "label": "Where should we look first for incident reduction?",
+      "answer": "Gamma still leads incidents and outage hours — prioritise a deeper review of sample drivers.",
+      "chart": "incidents"
+    }
+  ],
+  "charts": {
+    "mar-hours": {
+      "title": "March outage hours by circle",
+      "bars": [
+        { "label": "Alpha", "value": 35 },
+        { "label": "Beta", "value": 27 },
+        { "label": "Gamma", "value": 44 }
+      ]
+    },
+    "restore-trend": {
+      "title": "Same-day restoration % (Jan → Mar)",
+      "bars": [
+        { "label": "Alpha", "value": 84 },
+        { "label": "Beta", "value": 90 },
+        { "label": "Gamma", "value": 76 }
+      ]
+    },
+    "incidents": {
+      "title": "March incidents by circle",
+      "bars": [
+        { "label": "Alpha", "value": 8 },
+        { "label": "Beta", "value": 6 },
+        { "label": "Gamma", "value": 10 }
+      ]
+    }
+  },
+  "excelPrompt": "Using this table of Circle, Month, OutageHours, Incidents, RestoredSameDayPct, answer: which circle had the highest OutageHours in Mar? Show a short summary and a suggested chart. Do not invent rows.",
+  "findings": [
+    {
+      "title": "Gamma needs attention",
+      "evidence": "Highest Mar outage hours (44) and incidents (10) in the sample.",
+      "action": "Schedule a focused review of Gamma drivers with O&M."
+    },
+    {
+      "title": "Beta is the restoration benchmark",
+      "evidence": "Same-day restoration reached 90% in Mar — best in sample.",
+      "action": "Capture Beta practices for peer learning."
+    },
+    {
+      "title": "Overall trend is improving",
+      "evidence": "All three circles cut outage hours from Jan to Mar in this sample.",
+      "action": "Keep the monthly dashboard and explain three findings to leadership."
+    }
+  ],
+  "kpis": [
+    { "label": "Mar peak hours", "value": "44", "hint": "Gamma" },
+    { "label": "Best restore %", "value": "90%", "hint": "Beta" },
+    { "label": "Mar incidents", "value": "24", "hint": "All circles" },
+    { "label": "Jan→Mar direction", "value": "↓ Hours", "hint": "Sample trend" }
+  ]
+}

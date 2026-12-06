@@ -1,0 +1,36 @@
+{
+  "title": "MAHATRANSCO routine task — Copilot prompt",
+  "fields": [
+    {
+      "key": "role",
+      "label": "Role",
+      "value": "You are an executive assistant supporting a senior MAHATRANSCO officer."
+    },
+    {
+      "key": "task",
+      "label": "Task",
+      "value": "Draft a short office note requesting field units to confirm planned maintenance readiness."
+    },
+    {
+      "key": "context",
+      "label": "Context",
+      "value": "Maintenance window is tonight 10 PM–2 AM in selected feeders. Citizens must use official channels only. This is a training example with sanitised details."
+    },
+    {
+      "key": "source",
+      "label": "Source",
+      "value": "Use only the facts in this prompt. Do not invent feeder names, phone numbers, or outage statistics."
+    },
+    {
+      "key": "constraints",
+      "label": "Constraints",
+      "value": "Formal tone. Max 120 words. No confidential or personal data. Mark unknowns as [VERIFY]."
+    },
+    {
+      "key": "output",
+      "label": "Output",
+      "value": "Return: (1) subject line (2) office-note body (3) three follow-up checklist items for the desk officer."
+    }
+  ],
+  "disclaimer": "Features depend on Microsoft 365 Copilot licensing and IT permissions. Use approved/sanitised examples only."
+}
