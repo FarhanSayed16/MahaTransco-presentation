@@ -1,0 +1,16 @@
+{
+  "id": "25a-ms-bridge",
+  "title": "From GenAI to Copilot",
+  "act": "VI",
+  "flags": ["core"],
+  "layout": "concept",
+  "content": {
+    "headline": "From Public GenAI to Work Copilot",
+    "body": "Public GenAI is a sandbox. Copilot brings similar help inside Microsoft 365 — with your IT permissions and rules.",
+    "bullets": [
+      "ChatGPT-style tools — try ideas; not always approved for work data",
+      "Copilot — drafts inside Word, Outlook, Excel, and more",
+      "Same habits: clear prompt, check facts, respect DPDP tiers"
+    ]
+  }
+}

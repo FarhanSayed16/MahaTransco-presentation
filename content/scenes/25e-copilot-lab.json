@@ -1,0 +1,11 @@
+{
+  "id": "25e-copilot-lab",
+  "title": "MAHATRANSCO Prompt Lab",
+  "act": "VI",
+  "flags": ["core", "lab"],
+  "layout": "copilot-prompt",
+  "content": {
+    "headline": "Practice: Improve a Work Prompt",
+    "body": "Copy the sample prompt. Open Copilot (or another approved tool). Try one follow-up. Use only sanitised examples — no real confidential data."
+  }
+}

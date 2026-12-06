@@ -5,15 +5,15 @@
   "flags": ["core", "lab"],
   "layout": "deepfake-drill",
   "content": {
-    "headline": "The Deepfake Defense Protocol",
-    "body": "Whether it is a WhatsApp \"voice order,\" a spoofed email, or a viral video of a known public figure — you are both a target and the verification point. Memorize this 6-step protocol.",
+    "headline": "Six Steps for Deepfakes",
+    "body": "Fake voice notes, emails, and viral videos target officers. You are often the first checker. Use these six steps.",
     "bullets": [
-      "PAUSE — a message that says \"forward this immediately\" is often a trick",
-      "SOURCE — is it from a verified official channel, or just a forward from someone?",
-      "CHECK — look for lip-sync issues, glitches, or unnatural sound",
-      "SEARCH — do a reverse image or video search, and check official posts",
-      "CONFIRM — check through a second official channel, like the control room or the PIO",
-      "REPORT — report it to IT or the cyber cell. Do not share it publicly first."
+      "PAUSE — do not forward on impulse",
+      "SOURCE — official channel or anonymous chain?",
+      "INSPECT — lip-sync, glitches, odd audio",
+      "SEARCH — reverse search; check official sites",
+      "VERIFY — call control room or PIO on a trusted line",
+      "ESCALATE — send to IT or cyber cell; do not debunk publicly first"
     ]
   }
 }

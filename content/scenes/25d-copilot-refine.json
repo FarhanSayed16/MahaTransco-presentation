@@ -1,0 +1,18 @@
+{
+  "id": "25d-copilot-refine",
+  "title": "Refine and Verify",
+  "act": "VI",
+  "flags": ["core"],
+  "layout": "checklist",
+  "content": {
+    "headline": "Improve the Draft — Then Verify",
+    "body": "The first answer is a draft. Follow-ups plus your review make it fit for office use.",
+    "bullets": [
+      "Follow up: shorter, more formal, or add a checklist",
+      "Show an example of the format you want",
+      "Say what to skip — guesses, fake numbers, personal data",
+      "Check facts, dates, and names against a real source",
+      "You sign and send — you stay accountable"
+    ]
+  }
+}

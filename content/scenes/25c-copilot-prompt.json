@@ -1,0 +1,11 @@
+{
+  "id": "25c-copilot-prompt",
+  "title": "Copilot Prompt Framework",
+  "act": "VI",
+  "flags": ["core", "lab"],
+  "layout": "copilot-prompt",
+  "content": {
+    "headline": "A Simple Prompt Pattern",
+    "body": "Who you are · What you need · Background · Trusted source · Limits · Format. Use this pattern in Copilot every day."
+  }
+}
