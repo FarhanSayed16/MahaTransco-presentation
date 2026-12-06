@@ -1,0 +1,11 @@
+{
+  "id": "25l-fabric-architecture",
+  "title": "Fabric Architecture",
+  "act": "VI",
+  "flags": ["core", "wow"],
+  "layout": "fabric-architecture",
+  "content": {
+    "headline": "How Fabric Fits Together",
+    "body": "OneLake holds data. Fabric prepares and organises it. Power BI shows charts. Copilot answers questions on data IT approves."
+  }
+}

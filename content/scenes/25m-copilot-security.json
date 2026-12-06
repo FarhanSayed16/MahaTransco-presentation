@@ -1,0 +1,18 @@
+{
+  "id": "25m-copilot-security",
+  "title": "Copilot Security",
+  "act": "VI",
+  "flags": ["core"],
+  "layout": "checklist",
+  "content": {
+    "headline": "Copilot and Security",
+    "body": "DPDP tiers and deepfake checks apply inside Microsoft 365 too.",
+    "bullets": [
+      "Use only tools and data your IT approves",
+      "Never put grid, security, personal, or confidential data in unapproved AI",
+      "Practice on sanitised or IT-approved samples",
+      "Check facts, maths, and summaries before you act",
+      "You are accountable for what you send"
+    ]
+  }
+}

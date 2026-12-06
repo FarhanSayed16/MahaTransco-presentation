@@ -7,13 +7,13 @@
   ],
   "layout": "resource-pack",
   "content": {
-    "headline": "The AI Masterclass Toolkit — Take It Home",
-    "body": "A quick guide, a never-upload list, the daily playbook, a checklist, and the Prompt Playground. Scan the QR code or open the links.",
+    "headline": "Take-Home Toolkit",
+    "body": "Quick guide, never-upload list, Copilot prompt pattern, data checklist, and a short Fabric summary.",
     "bullets": [
-      "One-page quick guide (tools, privacy, checking facts, deepfakes)",
-      "Never-upload checklist and the daily playbook",
-      "Prompt Playground with ready prompts for multiple channels and NotebookLM",
-      "Question and answer list for presenters"
+      "One-page guide — GenAI, Copilot, privacy, deepfakes",
+      "Never-upload list and daily playbook",
+      "Copilot pattern and Ask → Clean → Chart → Verify",
+      "Fabric path — store → prepare → Power BI → Copilot"
     ]
   }
 }
