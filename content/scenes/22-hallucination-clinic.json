@@ -8,11 +8,11 @@
   "layout": "hallucination-clinic",
   "content": {
     "headline": "When AI Sounds Right but Is Wrong",
-    "body": "AI can write something that sounds correct but is completely wrong. You are still the signing officer. Always check before you send.",
+    "body": "AI can write smooth text that is wrong. You are the signing officer. Check before you send.",
     "bullets": [
-      "Never send AI-written budget figures, legal sections, or citizen names without checking the original file",
-      "Compare: an AI answer with no source, and a RAG answer with a page number",
-      "Golden rule: a person must always check the AI's work in government tasks"
+      "Check figures, legal lines, and names against your source files",
+      "Answers without a source are riskier than answers with a page number",
+      "A human must sign off on government work — AI only drafts"
     ]
   }
 }

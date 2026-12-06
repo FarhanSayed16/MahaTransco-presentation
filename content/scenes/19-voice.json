@@ -9,11 +9,11 @@
   "layout": "voice-generation",
   "content": {
     "headline": "AI Voice — Quick Advisories in Any Language",
-    "body": "Paste a short advisory. Make a Marathi or Hindi voice version in seconds. Always say it was made using AI before you publish it on any official channel.",
+    "body": "Paste a short advisory script. Get Marathi or Hindi audio in seconds. Label it as AI-made before any official use.",
     "bullets": [
-      "Write a 20 to 30 second advisory script",
-      "Make the voice using ElevenLabs or a similar tool",
-      "Always add a label: \"This audio was made using AI\""
+      "Write a 20–30 second script",
+      "Make voice in ElevenLabs or similar",
+      "Label: \"This audio was made using AI\""
     ]
   }
 }

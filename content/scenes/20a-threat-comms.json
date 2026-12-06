@@ -5,12 +5,12 @@
   "flags": ["optional", "lab", "shock"],
   "layout": "threat-comms",
   "content": {
-    "headline": "How Fake Messages Travel",
-    "body": "Convincing media rarely arrives alone. It rides on urgency — a forwarded chat or a look-alike email. These are training examples. Nothing is sent.",
+    "headline": "How Fake Messages Spread",
+    "body": "Fake photos and videos often arrive with pressure — a WhatsApp forward or a look-alike email. These are examples only.",
     "bullets": [
-      "Urgency is often the trap",
-      "Check the sender and channel, not only the content",
-      "Never verify by replying inside the same suspicious thread"
+      "\"Act now\" and \"forward fast\" are red flags",
+      "Check who sent it and which channel — not just the words",
+      "Do not verify by replying on the same suspicious thread"
     ]
   }
 }

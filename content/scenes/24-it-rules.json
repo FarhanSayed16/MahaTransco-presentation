@@ -5,14 +5,14 @@
   "flags": ["core"],
   "layout": "it-rules",
   "content": {
-    "headline": "AI-Made Content — What the Rules Say",
-    "body": "You just watched talking videos of a real presenter and a global public figure made in minutes. Under the 2026 IT Rules, that kind of media is Synthetically Generated Information (SGI). Officers have duties when it appears — and when your office publishes it.",
+    "headline": "Rules for AI-Made Media",
+    "body": "IT Rules call AI-made photos, audio, and video SGI (synthetic / computer-generated). Label it clearly before you share or publish official content.",
     "bullets": [
-      "**Clear Labeling:** AI-altered media must carry a permanent, full-length label.",
-      "**Watermarking:** Synthetic origins must be baked into the file's metadata where feasible.",
-      "**Rapid Takedowns:** Platforms have just 2 hours to remove non-consensual deepfakes.",
-      "**Human in the Loop:** A human must make the final call on sensitive data (IndiaAI Guidelines).",
-      "**Officer Duty:** Never forward unverified viral media — including a viral clip of a famous person. Always label official AI content."
+      "Show a clear label on AI-altered media",
+      "Mark synthetic origin in the file when you can",
+      "Platforms must remove many non-consensual deepfakes quickly",
+      "A person must review sensitive uses (IndiaAI Guidelines)",
+      "Do not forward unverified viral clips; label what your office makes with AI"
     ]
   }
 }

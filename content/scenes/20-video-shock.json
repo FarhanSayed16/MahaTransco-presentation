@@ -5,7 +5,7 @@
   "flags": ["core", "wow", "shock"],
   "layout": "video-shock",
   "content": {
-    "headline": "From a Photograph to a Talking Video",
-    "body": "First with the presenter's own photograph. Then with a public figure. A short script is enough to make the image speak."
+    "headline": "From a Photo to a Talking Video",
+    "body": "One clear photo plus a short script can make a face talk. Demo with a trainer photo, then a public figure."
   }
 }

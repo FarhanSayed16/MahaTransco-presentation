@@ -7,12 +7,12 @@
   ],
   "layout": "rag-explainer",
   "content": {
-    "headline": "Read 90 Pages in 60 Seconds",
-    "body": "NotebookLM and similar tools search your uploaded files first, then answer with the page number as proof. That page number is what lets you check if the answer is correct.",
+    "headline": "RAG: Search Files, Then Answer",
+    "body": "RAG means the AI searches your uploaded files first, then answers — often with page numbers you can check.",
     "bullets": [
-      "Upload only public policy documents. Never upload confidential files.",
-      "Try four prompts: summary → deadlines with page numbers → FAQ → short briefing note",
-      "Page numbers make checking faster. They do not replace the officer's judgment."
+      "Upload only public policy — never confidential files",
+      "Ask for a summary, deadlines, or an FAQ from the document",
+      "Open the page cited; you still approve the final word"
     ]
   }
 }
