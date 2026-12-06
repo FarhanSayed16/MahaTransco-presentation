@@ -102,30 +102,27 @@ export function DpdpTiers({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   }
 
   return (
-    <div className="flex flex-col h-full w-full max-w-7xl pt-4 md:pt-8">
-      <div className="flex items-center gap-3 mb-2">
-        <SceneIconBadge sceneId={scene.id} />
-        <h2 className="text-4xl font-display font-bold text-navy">{scene.content.headline}</h2>
+    <div className="flex flex-col w-full max-w-7xl">
+      <div className="flex items-center gap-2 mb-1">
+        <SceneIconBadge sceneId={scene.id} size={18} />
+        <h2 className="text-2xl md:text-3xl font-display font-bold text-navy">{scene.content.headline}</h2>
       </div>
-      <p className="text-lg text-ink-muted mb-4">{scene.content.body}</p>
+      <p className="text-sm text-ink-muted mb-2">{scene.content.body}</p>
 
-      <div className="w-full mb-4 rounded-2xl border-2 border-bad/30 bg-bad/5 px-5 py-4 text-sm text-ink">
-        <p className="font-bold text-bad mb-1">Never upload to free / public AI</p>
-        <p>
-          Aadhaar or citizen IDs · FIR / evidence · Cabinet drafts · medical records · tender evaluation sheets ·
-          unpublished financials · citizen name+address+phone+ID combos
-        </p>
+      <div className="w-full mb-2 rounded-xl border border-bad/30 bg-bad/5 px-3 py-2 text-xs text-ink">
+        <span className="font-bold text-bad">Never put in free AI: </span>
+        Aadhaar · FIR / evidence · Cabinet drafts · medical records · tender scores · unpublished money data
       </div>
 
-      <DataTierPyramid />
-
-      <div className="bg-surface-muted border border-line rounded-xl px-4 py-3 mb-4 flex items-center justify-between">
-        <p className="text-sm font-bold text-navy">
-          Interactive Lab: <span className="font-medium text-ink-muted">Drag and drop documents into the correct security tier, or click to select and place.</span>
-        </p>
+      <div className="mb-2">
+        <DataTierPyramid />
       </div>
 
-      <div className="flex flex-wrap gap-2 mb-6 min-h-[48px] p-2 bg-surface/50 rounded-xl border border-line border-dashed">
+      <p className="text-[11px] text-ink-muted mb-1.5">
+        Drag each document into the right tier — or click, then click a tier.
+      </p>
+
+      <div className="flex flex-wrap gap-1.5 mb-2 min-h-[36px] p-1.5 bg-surface/50 rounded-lg border border-line border-dashed">
         {pool.map((c) => (
           <div
             key={c.id}
@@ -133,20 +130,22 @@ export function DpdpTiers({ scene }: { scene: z.infer<typeof SceneSchema> }) {
             onDragStart={(e) => handleDragStart(e, c.id)}
             onDragEnd={handleDragEnd}
             onClick={() => setSelected(c.id)}
-            className={`flex items-center gap-1.5 px-3 py-2 rounded-xl border text-sm font-bold transition-all cursor-grab active:cursor-grabbing ${
-              draggedCardId === c.id ? "opacity-40 scale-95" : ""
+            className={`flex items-center gap-1 px-2 py-1 rounded-lg border text-xs font-bold cursor-grab active:cursor-grabbing ${
+              draggedCardId === c.id ? "opacity-40" : ""
             } ${
-              selected === c.id ? "border-accent bg-accent text-white shadow-md" : "border-line bg-white hover:border-accent/40 hover:shadow-sm"
+              selected === c.id ? "border-accent bg-accent text-white" : "border-line bg-white hover:border-accent/40"
             }`}
           >
-            <GripVertical size={14} className={selected === c.id ? "text-white/70" : "text-ink-muted/50"} />
+            <GripVertical size={12} className={selected === c.id ? "text-white/70" : "text-ink-muted/50"} />
             {c.label}
           </div>
         ))}
-        {pool.length === 0 && <span className="text-ink-muted text-sm font-medium w-full text-center py-2">All documents placed! Check your score below.</span>}
+        {pool.length === 0 && (
+          <span className="text-ink-muted text-xs font-medium w-full text-center py-1">All placed — check score</span>
+        )}
       </div>
 
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4 flex-1">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-2">
         {TIERS.map((t) => (
           <div
             key={t.tier}
@@ -154,19 +153,19 @@ export function DpdpTiers({ scene }: { scene: z.infer<typeof SceneSchema> }) {
             onDragOver={(e) => handleDragOver(e, t.tier)}
             onDragLeave={(e) => handleDragLeave(e, t.tier)}
             onDrop={(e) => handleDrop(e, t.tier)}
-            className={`rounded-2xl border-2 p-4 text-left flex flex-col min-h-[220px] transition-all cursor-pointer ${t.color} ${
-              dragOverTier === t.tier ? "ring-4 ring-accent ring-opacity-50 scale-[1.02] shadow-lg" : ""
-            } ${selected ? "hover:ring-2 hover:ring-accent hover:ring-opacity-50" : ""}`}
+            className={`rounded-xl border-2 p-2.5 text-left flex flex-col min-h-[120px] transition-all cursor-pointer ${t.color} ${
+              dragOverTier === t.tier ? "ring-2 ring-accent scale-[1.01]" : ""
+            }`}
           >
-            <div className="flex items-center gap-2 mb-1">
-              <t.icon size={20} className={t.iconClass} />
-              <h3 className="font-bold text-navy">
-                Tier {t.tier}: {t.name}
+            <div className="flex items-center gap-1.5 mb-0.5">
+              <t.icon size={14} className={t.iconClass} />
+              <h3 className="font-bold text-navy text-sm">
+                {t.tier}. {t.name}
               </h3>
             </div>
-            <p className="text-xs font-medium text-ink-muted mb-4 border-b border-black/5 pb-2">{t.env}</p>
-            
-            <div className="flex flex-col gap-2 mt-auto">
+            <p className="text-[10px] font-medium text-ink-muted mb-2">{t.env}</p>
+
+            <div className="flex flex-col gap-1 mt-auto">
               {placed[t.tier].map((c) => (
                 <div
                   key={c.id}
@@ -174,23 +173,21 @@ export function DpdpTiers({ scene }: { scene: z.infer<typeof SceneSchema> }) {
                   onDragStart={(e) => handleDragStart(e, c.id)}
                   onDragEnd={handleDragEnd}
                   onClick={(e) => {
-                    e.stopPropagation(); // prevent clicking a card from immediately assigning the selected card to this tier
-                    setSelected(c.id);
+                    e.stopPropagation()
+                    setSelected(c.id)
                   }}
-                  className={`flex items-center gap-1.5 text-xs font-bold px-2 py-1.5 rounded-lg bg-white border shadow-sm cursor-grab active:cursor-grabbing ${
-                    draggedCardId === c.id ? "opacity-50" : ""
-                  } ${
-                    c.tier === t.tier ? "border-good text-good bg-good/5" : "border-bad text-bad bg-bad/5"
-                  } ${selected === c.id ? "ring-2 ring-accent" : ""}`}
+                  className={`flex items-center gap-1 text-[10px] font-bold px-1.5 py-1 rounded-md bg-white border cursor-grab ${
+                    c.tier === t.tier ? "border-good text-good" : "border-bad text-bad"
+                  } ${selected === c.id ? "ring-1 ring-accent" : ""}`}
                 >
-                  <GripVertical size={12} className="text-black/20" />
+                  <GripVertical size={10} className="text-black/20" />
                   {c.label}
                 </div>
               ))}
-              
+
               {placed[t.tier].length === 0 && (
-                <div className="w-full h-12 rounded-lg border-2 border-dashed border-black/10 flex items-center justify-center">
-                  <span className="text-xs text-black/30 font-bold uppercase tracking-widest">Drop Here</span>
+                <div className="w-full h-8 rounded-md border border-dashed border-black/10 flex items-center justify-center">
+                  <span className="text-[9px] text-black/30 font-bold uppercase tracking-wider">Drop</span>
                 </div>
               )}
             </div>
@@ -198,16 +195,20 @@ export function DpdpTiers({ scene }: { scene: z.infer<typeof SceneSchema> }) {
         ))}
       </div>
 
-      <div className="mt-6 flex gap-3 items-center">
-        <Button variant="secondary" onClick={reset}>
+      <div className="mt-2 flex gap-2 items-center">
+        <Button variant="secondary" className="!py-1.5 !text-xs" onClick={reset}>
           Reset
         </Button>
         {showScore && (
-          <div className="flex items-center gap-2 ml-4">
-            <span className={`px-4 py-2 rounded-xl font-bold text-lg ${correctPlaced === cards.length ? 'bg-good/10 text-good border border-good/30' : 'bg-warn/10 text-warn border border-warn/30'}`}>
-              Score: {correctPlaced} / {cards.length}
-            </span>
-          </div>
+          <span
+            className={`px-3 py-1 rounded-lg font-bold text-sm ${
+              correctPlaced === cards.length
+                ? "bg-good/10 text-good border border-good/30"
+                : "bg-warn/10 text-warn border border-warn/30"
+            }`}
+          >
+            {correctPlaced}/{cards.length}
+          </span>
         )}
       </div>
     </div>
