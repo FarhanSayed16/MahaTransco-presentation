@@ -14,65 +14,65 @@ export function TitlePlate({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   const host = liveSiteDisplayHost(liveUrl)
 
   return (
-    <div className="relative mx-auto flex max-w-6xl w-full flex-col md:flex-row items-center justify-between gap-12 px-4">
-      <div className="flex-1 text-left flex flex-col items-start">
+    <div className="relative mx-auto flex max-w-6xl w-full flex-col md:flex-row items-center justify-between gap-6 px-2">
+      <div className="flex-1 text-left flex flex-col items-start min-w-0">
         <LogoLockup align="left" />
-        <h1 className="mb-6 font-display text-4xl font-bold leading-[1.15] text-navy md:text-5xl lg:text-6xl max-w-3xl">
+        <h1 className="mb-3 font-display text-3xl font-bold leading-[1.15] text-navy md:text-4xl lg:text-5xl max-w-3xl">
           {scene.content.headline}
         </h1>
-        <p className="mb-8 max-w-2xl text-xl leading-relaxed text-ink-muted">
+        <p className="mb-4 max-w-2xl text-base leading-relaxed text-ink-muted md:text-lg">
           {scene.content.body}
         </p>
 
         {scene.content.bullets && scene.content.bullets.length > 0 && (
-          <ul className="space-y-4 mb-8">
+          <ul className="space-y-2 mb-4">
             {scene.content.bullets.map((bullet, i) => (
-              <li key={i} className="flex items-start gap-3">
-                <CheckCircle2 className="w-6 h-6 text-accent shrink-0 mt-0.5" />
-                <span className="text-lg text-ink font-medium">{bullet}</span>
+              <li key={i} className="flex items-start gap-2">
+                <CheckCircle2 className="w-5 h-5 text-accent shrink-0 mt-0.5" />
+                <span className="text-sm md:text-base text-ink font-medium leading-snug">{bullet}</span>
               </li>
             ))}
           </ul>
         )}
 
         {scene.content.speaker && (
-          <div className="flex items-center gap-2 mt-auto pt-4 border-t border-line w-full max-w-sm">
-            <Sparkles size={18} className="text-accent" />
-            <span className="text-sm font-bold uppercase tracking-widest text-ink-muted mr-2">Speaker</span>
-            <p className="text-lg font-bold text-navy">{scene.content.speaker}</p>
+          <div className="flex items-center gap-2 mt-auto pt-3 border-t border-line w-full max-w-sm">
+            <Sparkles size={16} className="text-accent" />
+            <span className="text-[10px] font-bold uppercase tracking-widest text-ink-muted mr-1">
+              Speaker
+            </span>
+            <p className="text-base font-bold text-navy">{scene.content.speaker}</p>
           </div>
         )}
       </div>
 
-      <div className="shrink-0 w-full md:w-[320px] bg-surface rounded-3xl border border-line p-8 shadow-sm accent-border-left flex flex-col items-center text-center">
-        <PresenterCue className="mb-3 w-full text-left" title="Opening">
-          Point phones at the QR (live site URL). Say Wi‑Fi is needed for later demos. Press N/M anytime for tips.
+      <div className="shrink-0 w-full md:w-[280px] bg-surface rounded-2xl border border-line p-5 shadow-sm accent-border-left flex flex-col items-center text-center">
+        <PresenterCue className="mb-2 w-full text-left" title="Opening">
+          Point phones at the QR. Wi‑Fi needed for demos. Press N for tips.
         </PresenterCue>
-        <p className="text-sm font-bold uppercase tracking-widest text-accent mb-2">
-          Join the Live Demo
+        <p className="text-[10px] font-bold uppercase tracking-widest text-accent mb-1">
+          Join on your phone
         </p>
-        <p className="text-sm text-ink-muted mb-6">
-          Scan to open this workshop on your phone.
-        </p>
+        <p className="text-xs text-ink-muted mb-3">Scan to open this workshop.</p>
         <a
           href={liveUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="rounded-2xl bg-white p-3 shadow-sm border border-line/50 mb-4 block hover:border-accent/40 transition-colors"
+          className="rounded-xl bg-white p-2 shadow-sm border border-line/50 mb-3 block hover:border-accent/40 transition-colors"
           title={liveUrl}
         >
-          <QRCode value={liveUrl} size={180} />
+          <QRCode value={liveUrl} size={140} />
         </a>
         <a
           href={liveUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="font-mono text-xs font-semibold text-accent break-all hover:underline"
+          className="font-mono text-[11px] font-semibold text-accent break-all hover:underline"
         >
           {host}
         </a>
-        <p className="mt-2 text-[10px] font-bold uppercase tracking-widest text-ink-muted">
-          No app required
+        <p className="mt-1 text-[9px] font-bold uppercase tracking-widest text-ink-muted">
+          No app needed
         </p>
       </div>
     </div>

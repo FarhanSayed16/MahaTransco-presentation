@@ -16,27 +16,28 @@ export function TokenLab({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   const tokens = React.useMemo(() => approxTokenize(text), [text])
   const wordApprox = Math.max(1, text.trim().split(/\s+/).filter(Boolean).length)
   const indicHeavy = /[\u0900-\u097F]/.test(text)
-  const multiplier = indicHeavy ? "~2–3× vs English" : "~1× (English-like)"
+  const multiplier = indicHeavy ? "~2–3× vs English" : "~1× English-like"
 
   const displayTokens = lostMiddle
     ? [...tokens.slice(0, 3), "…", ...tokens.slice(-4)]
     : tokens
 
   return (
-    <div className="flex flex-col h-full w-full max-w-7xl pt-8">
-      <h2 className="text-4xl font-display font-bold text-navy mb-2">
+    <div className="flex flex-col w-full max-w-7xl">
+      <h2 className="text-2xl md:text-3xl font-display font-bold text-navy mb-1">
         {scene.content.headline || "Token Lab"}
       </h2>
-      <p className="text-lg text-ink-muted mb-6 max-w-3xl">
+      <p className="text-sm text-ink-muted mb-2 max-w-3xl">
         {scene.content.body ||
-          "Models read tokens (chunks), not whole documents. Indic scripts often use more tokens per word."}
+          "Models read small chunks (tokens), not whole documents. Indian scripts often need more tokens."}
       </p>
 
-      <div className="flex flex-wrap gap-2 mb-4">
+      <div className="flex flex-wrap gap-1.5 mb-2">
         {samples.map((s) => (
           <Button
             key={s.id}
             variant={text === s.text ? "primary" : "secondary"}
+            className="!py-1.5 !text-xs"
             onClick={() => {
               setText(s.text)
               setLostMiddle(false)
@@ -48,7 +49,7 @@ export function TokenLab({ scene }: { scene: z.infer<typeof SceneSchema> }) {
       </div>
 
       <textarea
-        className="w-full p-4 rounded-xl border border-line bg-surface text-lg font-mono focus:outline-none focus:border-accent min-h-[120px]"
+        className="w-full p-3 rounded-xl border border-line bg-surface text-sm font-mono focus:outline-none focus:border-accent min-h-[72px] max-h-[96px]"
         value={text}
         onChange={(e) => {
           setText(e.target.value)
@@ -56,31 +57,38 @@ export function TokenLab({ scene }: { scene: z.infer<typeof SceneSchema> }) {
         }}
       />
 
-      <div className="flex flex-wrap gap-6 mt-4 text-sm font-semibold">
+      <div className="flex flex-wrap gap-4 mt-2 text-xs font-semibold">
         <span className="text-accent">Tokens: {tokens.length}</span>
         <span className="text-ink-muted">~Words: {wordApprox}</span>
         <span className="text-navy">Indic cost: {multiplier}</span>
       </div>
 
-      <div className="flex-1 border border-line rounded-2xl bg-surface mt-4 p-4 flex flex-wrap gap-2 content-start overflow-y-auto min-h-[160px]">
-        {displayTokens.map((t, i) => (
+      <div className="border border-line rounded-xl bg-surface mt-2 p-3 flex flex-wrap gap-1.5 content-start max-h-[140px] overflow-hidden">
+        {displayTokens.slice(0, 48).map((t, i) => (
           <span
             key={`${t}-${i}`}
-            className={`px-2 py-1 font-mono text-sm rounded-md ${
+            className={`px-1.5 py-0.5 font-mono text-xs rounded-md ${
               t === "…" ? "bg-warn-soft text-warn" : "bg-accent-soft text-accent"
             }`}
           >
             {t}
           </span>
         ))}
+        {displayTokens.length > 48 && (
+          <span className="text-xs text-ink-muted self-center">+{displayTokens.length - 48} more</span>
+        )}
       </div>
 
-      <div className="mt-4 flex flex-wrap gap-3 items-center">
-        <Button variant="secondary" onClick={() => setLostMiddle((v) => !v)}>
-          {lostMiddle ? "Show full tokens" : "Simulate “Lost in the Middle”"}
+      <div className="mt-2 flex flex-wrap gap-2 items-center">
+        <Button
+          variant="secondary"
+          className="!py-1.5 !text-xs"
+          onClick={() => setLostMiddle((v) => !v)}
+        >
+          {lostMiddle ? "Show all tokens" : "Show “lost middle”"}
         </Button>
-        <p className="text-sm text-ink-muted">
-          For 100+ page PDFs: use NotebookLM / RAG — do not paste raw into chat.
+        <p className="text-xs text-ink-muted">
+          For long PDFs: use NotebookLM / RAG — do not paste the whole file into chat.
         </p>
       </div>
     </div>

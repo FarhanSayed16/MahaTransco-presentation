@@ -31,79 +31,84 @@ export function ThreatImage({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   }
 
   return (
-    <div className="flex flex-col h-full w-full max-w-7xl pt-6">
-      <div className="flex items-center gap-3 mb-2">
-        <SceneIconBadge sceneId={scene.id} />
-        <h2 className="text-3xl md:text-4xl font-display font-bold text-navy">
+    <div className="flex flex-col w-full max-w-7xl">
+      <div className="flex items-center gap-2 mb-1">
+        <SceneIconBadge sceneId={scene.id} size={18} />
+        <h2 className="text-2xl md:text-3xl font-display font-bold text-navy">
           {scene.content.headline}
         </h2>
       </div>
-      <p className="text-lg text-ink-muted mb-4 max-w-4xl">{scene.content.body}</p>
+      <p className="text-sm text-ink-muted mb-2">{scene.content.body}</p>
 
-      <div className="flex gap-2 mb-4">
-        <Button variant={tab === "utility" ? "primary" : "secondary"} onClick={() => setTab("utility")}>
-          <ImagePlus size={16} /> {lab.utility.tabLabel}
+      <div className="flex gap-2 mb-2">
+        <Button
+          variant={tab === "utility" ? "primary" : "secondary"}
+          className="!py-1.5 !text-xs"
+          onClick={() => setTab("utility")}
+        >
+          <ImagePlus size={14} /> {lab.utility.tabLabel}
         </Button>
-        <Button variant={tab === "trump" ? "primary" : "secondary"} onClick={() => setTab("trump")}>
+        <Button
+          variant={tab === "trump" ? "primary" : "secondary"}
+          className="!py-1.5 !text-xs"
+          onClick={() => setTab("trump")}
+        >
           {lab.trumpStill.tabLabel}
         </Button>
       </div>
 
-      <PresenterCue className="mb-4" title={tab === "utility" ? "Field scene" : "Training still"}>
-        {tab === "utility" ? (
-          <span>Show the image on the right. Optional: copy prompt and regenerate live.</span>
-        ) : (
-          <span>Show the podium still on the right. Next slide plays the Trump talking video.</span>
-        )}
+      <PresenterCue className="mb-2" title="Image">
+        Prompt on the left. Picture on the right.
       </PresenterCue>
 
-      <div className="grid md:grid-cols-2 gap-6 flex-1 min-h-0">
-        {/* Left — prompt only */}
-        <div className="bg-surface border border-line rounded-2xl p-6 flex flex-col shadow-sm accent-border-left min-h-0">
-          <h3 className="text-xl font-bold text-navy mb-1">{demo.title}</h3>
-          <p className="text-sm text-ink-muted mb-4">{demo.subtitle}</p>
-          <p className="text-xs font-bold uppercase tracking-widest text-ink-muted mb-2">Prompt</p>
-          <p className="font-mono text-sm bg-surface-muted p-4 rounded-xl flex-1 text-ink border border-line mb-4 leading-relaxed overflow-y-auto whitespace-pre-wrap min-h-[10rem]">
+      <div className="grid md:grid-cols-2 gap-3">
+        <div className="bg-surface border border-line rounded-xl p-4 shadow-sm accent-border-left flex flex-col">
+          <h3 className="text-lg font-bold text-navy mb-0.5">{demo.title}</h3>
+          <p className="text-xs text-ink-muted mb-2">{demo.subtitle}</p>
+          <p className="text-[10px] font-bold uppercase tracking-widest text-ink-muted mb-1">
+            Prompt
+          </p>
+          <p className="font-mono text-[11px] bg-surface-muted p-3 rounded-lg text-ink border border-line mb-3 leading-snug line-clamp-6">
             {demo.prompt}
           </p>
-          <div className="flex flex-wrap gap-2">
-            <Button onClick={copyPrompt}>
-              <Copy size={14} />
+          <div className="flex flex-wrap gap-2 mt-auto">
+            <Button onClick={copyPrompt} className="!py-1.5 !text-xs">
+              <Copy size={12} />
               {copied ? "Copied" : "Copy prompt"}
             </Button>
-            <Button variant="secondary" onClick={() => openInTool(demo.prompt, "gemini", tools)}>
+            <Button
+              variant="secondary"
+              className="!py-1.5 !text-xs"
+              onClick={() => openInTool(demo.prompt, "gemini", tools)}
+            >
               Open Gemini
-            </Button>
-            <Button variant="secondary" onClick={() => openInTool(demo.prompt, "chatgpt", tools)}>
-              Open ChatGPT
             </Button>
           </div>
         </div>
 
-        {/* Right — image */}
-        <div className="bg-surface rounded-2xl p-6 border border-line flex flex-col shadow-sm min-h-0">
-          <div className="relative w-full flex-1 min-h-[220px] aspect-[16/10] rounded-xl overflow-hidden border border-line bg-surface-muted mb-4">
+        <div className="bg-surface rounded-xl p-4 border border-line flex flex-col shadow-sm">
+          <div className="relative w-full aspect-[16/10] max-h-[240px] rounded-lg overflow-hidden border border-line bg-surface-muted mb-3">
             <Image
               src={demo.imagePath}
               alt={demo.imageAlt}
               fill
               className="object-cover"
-              sizes="(max-width: 768px) 100vw, 45vw"
+              sizes="(max-width: 768px) 100vw, 40vw"
               priority
             />
           </div>
-          <div className="grid grid-cols-2 gap-2 mb-4">
-            <div className="rounded-lg border border-line bg-surface-muted/70 px-3 py-2 text-sm font-semibold text-navy text-center">
+          <div className="grid grid-cols-2 gap-2 mb-2">
+            <div className="rounded-lg border border-line bg-surface-muted/70 px-2 py-1.5 text-xs font-semibold text-navy text-center">
               Looks real
             </div>
-            <div className="rounded-lg border border-accent/40 bg-accent/5 px-3 py-2 text-sm font-semibold text-navy text-center">
+            <div className="rounded-lg border border-accent/40 bg-accent/5 px-2 py-1.5 text-xs font-semibold text-navy text-center">
               Made with AI
             </div>
           </div>
-          <div className="flex items-start gap-3">
-            <ArrowRight size={18} className="text-accent shrink-0 mt-0.5" />
-            <p className="text-base text-ink leading-relaxed">{demo.teach}</p>
-          </div>
+          <p className="text-sm text-ink flex items-start gap-2">
+            <ArrowRight size={14} className="text-accent shrink-0 mt-0.5" />
+            {demo.teach}
+          </p>
         </div>
       </div>
     </div>
