@@ -9,12 +9,12 @@
   ],
   "layout": "enterprise-builder",
   "content": {
-    "headline": "Build Your Own Enterprise Prompt",
-    "body": "Fill in five parts — Role, Context, Task, Constraints, Format. Then click Assemble, Copy, and open it in ChatGPT or Claude.",
+    "headline": "Build Your Own Work Prompt",
+    "body": "Fill five boxes: Role, Context, Task, Limits, Format. Copy the result into ChatGPT or Claude.",
     "bullets": [
-      "Try a ready-made example: land records, load shedding, disaster relief, or citizen charter",
-      "Keep the constraints tight: set a word limit, a tone, and say no invented facts",
-      "AI writes the draft. The officer who signs it is still responsible."
+      "Try an example: land records, load shedding, disaster relief, citizen charter",
+      "Tight limits: word count, tone, no invented facts",
+      "AI drafts. The signing officer is still responsible."
     ]
   }
 }

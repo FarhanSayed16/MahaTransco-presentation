@@ -7,12 +7,12 @@
   ],
   "layout": "compare",
   "content": {
-    "headline": "Weak Prompt vs Enterprise Prompt",
-    "body": "A vague question gets a vague answer. A clear, structured prompt gets you a draft you can actually use.",
+    "headline": "Weak Prompt vs Clear Prompt",
+    "body": "A vague ask gets a vague answer. A structured ask gets a draft you can check and sign.",
     "bullets": [
-      "Weak: \"Write a letter about land records\" → a generic essay nobody would sign",
-      "Enterprise: Role + Context + Task + Constraints + Format → a draft ready to review",
-      "The difference is not luck. It is structure, and you can learn it in five minutes."
+      "Weak: \"Write a letter about land records\" → generic",
+      "Strong: role, context, task, limits, format → usable draft",
+      "Anyone can learn this pattern in minutes"
     ]
   }
 }

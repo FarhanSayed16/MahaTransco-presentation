@@ -9,11 +9,11 @@
   "layout": "concept",
   "content": {
     "headline": "How Much Can AI Read at Once?",
-    "body": "A bigger memory helps, but for a 200-page policy file, a tool like NotebookLM still works better than pasting the whole file in.",
+    "body": "Every chat has a limit. For long files, tools that search your upload work better than pasting everything.",
     "bullets": [
-      "8,000 tokens is about 10 to 12 pages — enough for a memo or a short letter",
-      "128,000 tokens is about 190 to 200 pages — a thick case file, but AI can miss details in the middle",
-      "1 to 2 million tokens is about 1,500 pages or more — very long, but still check the answer. Never trust a blind paste."
+      "Small window — fine for memos and short letters",
+      "Large window — still easy to miss details in the middle",
+      "Always spot-check; never trust a full blind paste"
     ]
   }
 }

@@ -8,12 +8,12 @@
   ],
   "layout": "token-lab",
   "content": {
-    "headline": "Token Lab — See How AI Reads Your Text",
-    "body": "AI does not read full words. It reads small pieces called tokens. Hindi and Marathi text usually takes 2 to 3 times more tokens than the same line in English.",
+    "headline": "How AI Reads Text",
+    "body": "AI reads small chunks called tokens, not whole words. Hindi and Marathi often use 2–3× more tokens than English for the same sentence.",
     "bullets": [
-      "Try it: type an English circular, then the same line in Hindi, then in Marathi",
-      "Context window is the AI's working memory for this chat. Bigger is not always better.",
-      "For a big PDF, do not paste the whole file. Use RAG or NotebookLM instead."
+      "Try one line in English, Hindi, then Marathi",
+      "Context window = how much the chat can hold at once",
+      "Big file? Use RAG (search your upload first) — e.g. NotebookLM"
     ]
   }
 }

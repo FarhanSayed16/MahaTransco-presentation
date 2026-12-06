@@ -8,13 +8,13 @@
   "layout": "prompt-methods",
   "content": {
     "headline": "Five Ways to Write a Better Prompt",
-    "body": "You do not need to write a long message. The result gets better the moment you give AI a role, an example, and a clear limit.",
+    "body": "Short, clear prompts work best. Say who you are, what you need, and any limits.",
     "bullets": [
-      "Zero-shot — just ask directly. Fast, but often generic.",
-      "Role prompting — \"Act as a senior district officer writing a public notice\"",
-      "Few-shot — paste 1 to 3 examples of the exact format you want",
-      "Constraints — set the word limit, the tone, and what to leave out",
-      "Chain-of-Thought — ask it to explain its steps before the final answer. Good for anything with numbers or many parts."
+      "Direct ask — one question, no setup. Fast, often generic.",
+      "Role — \"Act as a senior officer drafting a public notice\"",
+      "Examples — paste 1–3 samples of the format you want",
+      "Limits — word count, tone, what to leave out",
+      "Steps first — ask for steps before the final answer (good for numbers)"
     ]
   }
 }
