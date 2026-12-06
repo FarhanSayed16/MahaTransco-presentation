@@ -7,12 +7,12 @@
   ],
   "layout": "temperature-dial",
   "content": {
-    "headline": "Temperature — How Creative Should AI Be?",
-    "body": "Use low temperature for official letters and factual work. Use higher temperature for creative campaigns. Do not use high temperature for figures, legal sections, or citizen names.",
+    "headline": "How Creative Should AI Be?",
+    "body": "Keep it low for official letters and facts. Raise it slightly for campaigns and brainstorming. Never high for numbers, legal text, or citizen names.",
     "bullets": [
-      "0.1 → factual and repeatable — safest for government letters",
-      "0.7 → creative campaign writing and brainstorming",
-      "1.0 and above → unpredictable and risky — avoid for official work"
+      "0.1 — steady, factual — best for government letters",
+      "0.7 — more creative — campaigns and brainstorming",
+      "1.0+ — unpredictable — avoid for official work"
     ]
   }
 }

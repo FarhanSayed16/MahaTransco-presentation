@@ -5,12 +5,12 @@
   "flags": ["wow", "shock"],
   "layout": "threat-image",
   "content": {
-    "headline": "How a Convincing Image Is Made",
-    "body": "These stills were made with AI. Ask the room: would you have trusted them as real photographs? Next, a still becomes a talking video.",
+    "headline": "How a Fake Image Is Made",
+    "body": "These pictures are AI-made. Would you trust them as real field photos?",
     "bullets": [
-      "Field scene: flood-relief staging — photo-like, still synthetic",
-      "Training still: podium with an AI TRAINING DEMO placard",
-      "Next slide: public-figure talking video"
+      "Flood relief scene — looks real, but is synthetic",
+      "Podium still — marked AI TRAINING DEMO",
+      "The same trick can turn a photo into a talking video"
     ]
   }
 }

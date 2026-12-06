@@ -8,12 +8,12 @@
   ],
   "layout": "playground",
   "content": {
-    "headline": "Prompt Playground — Prompts to Take Home",
-    "body": "Ready-made prompts for official writing, research, translation, meetings, citizen replies, media, and safety checks. Copy any prompt and open it in your preferred AI tool.",
+    "headline": "Prompts to Take Home",
+    "body": "Ready prompts for writing, research, translation, meetings, citizen replies, media, and safety. Copy and paste into your AI tool.",
     "bullets": [
-      "Browse prompts by category",
-      "One click: Copy, then Open in ChatGPT, Claude, or Perplexity",
-      "Take the full set home at /playground"
+      "Browse by category",
+      "Copy, then open ChatGPT, Claude, or Perplexity",
+      "Save the ones that work for your desk"
     ]
   }
 }

@@ -8,12 +8,12 @@
   ],
   "layout": "image-generation",
   "content": {
-    "headline": "Before You Trust an Image, Ask: Is It Real?",
-    "body": "AI can make a photo-like image from a two-line prompt in seconds. This is useful for a first draft of a campaign image. It is also why checking images matters.",
+    "headline": "Is This Photo Real?",
+    "body": "AI can make a realistic image in seconds from a short description. Good for draft art — also easy to misuse. Always verify before you trust.",
     "bullets": [
-      "Question: would you have believed this was a real photo?",
-      "Demo: an infrastructure or relief scene (no real officer's face)",
-      "Open Gemini, Midjourney, or ChatGPT Images. A person still approves it before it is published."
+      "Would you believe this was a real photo?",
+      "Demo: infrastructure or relief scene (no real officer face)",
+      "Gemini, Midjourney, or ChatGPT Images — human approval before publish"
     ]
   }
 }

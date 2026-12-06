@@ -8,12 +8,12 @@
   ],
   "layout": "persona-lab",
   "content": {
-    "headline": "Lab: Make Your Own AI Assistant",
-    "body": "Set the right tone and safety rules once. Then every draft starts correctly, and you do not need to repeat yourself each time.",
+    "headline": "Set Up Your AI Assistant",
+    "body": "Set tone and safety rules once. Every new chat starts with the same guardrails.",
     "bullets": [
-      "Open Google AI Studio → New Prompt → System Instructions",
-      "Paste rules: formal tone, mark unchecked facts as [VERIFY], never invent numbers",
-      "Set temperature to 0.15, then save as \"DM Executive Desk\""
+      "In Google AI Studio: New Prompt → System Instructions",
+      "Formal tone; mark unverified facts [VERIFY]; no made-up numbers",
+      "Low temperature (~0.15); save your profile for reuse"
     ]
   }
 }
