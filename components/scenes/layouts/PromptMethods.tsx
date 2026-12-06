@@ -18,17 +18,17 @@ export function PromptMethods({ scene }: { scene: z.infer<typeof SceneSchema> })
   const display = methods[idx]
 
   return (
-    <div className="flex flex-col h-full w-full max-w-7xl pt-8">
-      <div className="flex items-center gap-3 mb-2">
-        <SceneIconBadge sceneId={scene.id} />
-        <h2 className="text-4xl font-display font-bold text-navy">
-          {scene.content.headline || "Prompt Architecture"}
+    <div className="flex flex-col w-full max-w-7xl">
+      <div className="flex items-center gap-2 mb-1">
+        <SceneIconBadge sceneId={scene.id} size={18} />
+        <h2 className="text-2xl md:text-3xl font-display font-bold text-navy">
+          {scene.content.headline || "Better prompts, step by step"}
         </h2>
       </div>
-      <p className="text-lg text-ink-muted mb-6">
-        {scene.content.body || "Advance methods one by one — quality rises with structure."}
+      <p className="text-sm text-ink-muted mb-3">
+        {scene.content.body || "Each step adds structure. Quality goes up."}
       </p>
-      <div className="flex gap-8 flex-1 min-h-0 flex-col md:flex-row">
+      <div className="flex gap-4 flex-col md:flex-row">
         <div className="w-full md:w-1/3 shrink-0">
           <PromptLadder
             steps={methods.map((m) => m.step)}
@@ -36,16 +36,20 @@ export function PromptMethods({ scene }: { scene: z.infer<typeof SceneSchema> })
             onSelect={setIdx}
           />
         </div>
-        <div className="flex-1 flex flex-col gap-4 min-h-0">
-          <div className="flex-1 bg-surface rounded-2xl border border-line p-6 font-mono text-base whitespace-pre-wrap overflow-y-auto shadow-sm accent-border-left">
+        <div className="flex-1 flex flex-col gap-2 min-h-0">
+          <div className="bg-surface rounded-xl border border-line p-4 font-mono text-xs md:text-sm whitespace-pre-wrap shadow-sm accent-border-left leading-snug line-clamp-10">
             {display?.prompt}
           </div>
-          <div className="flex flex-wrap gap-3 items-center">
-            <Button onClick={() => openInTool(display?.prompt ?? "", "chatgpt", toolsData as any)}>
+          <div className="flex flex-wrap gap-2 items-center">
+            <Button
+              className="!py-1.5 !text-xs"
+              onClick={() => openInTool(display?.prompt ?? "", "chatgpt", toolsData as any)}
+            >
               Copy + Open ChatGPT
             </Button>
             <Button
               variant="secondary"
+              className="!py-1.5 !text-xs"
               onClick={() => setIdx((i) => Math.min(i + 1, methods.length - 1))}
               disabled={idx >= methods.length - 1}
             >

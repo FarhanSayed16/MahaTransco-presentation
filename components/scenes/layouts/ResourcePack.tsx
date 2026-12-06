@@ -1,6 +1,5 @@
 "use client"
 
-import * as React from "react"
 import { z } from "zod"
 import { SceneSchema } from "@/lib/content/schemas"
 import { Download, BookOpen, ShieldAlert, ListChecks, UserCog, FileText } from "lucide-react"
@@ -29,43 +28,43 @@ export function ResourcePack({ scene }: { scene: z.infer<typeof SceneSchema> }) 
 
   return (
     <div className="flex flex-col w-full max-w-5xl items-center">
-      <div className="w-14 h-14 rounded-2xl bg-accent-soft flex items-center justify-center mb-4">
-        <Download size={28} className="text-accent" />
+      <div className="flex items-center gap-2 mb-1">
+        <Download size={18} className="text-accent" />
+        <h2 className="text-2xl md:text-3xl font-display font-bold text-navy text-center">
+          {scene.content.headline}
+        </h2>
       </div>
-      <h2 className="text-4xl font-display font-bold text-navy mb-4 text-center">
-        {scene.content.headline}
-      </h2>
-      <p className="text-lg text-ink-muted mb-10 text-center max-w-3xl">{scene.content.body}</p>
+      <p className="text-sm text-ink-muted mb-3 text-center max-w-3xl">{scene.content.body}</p>
 
-      <div className="grid md:grid-cols-2 gap-4 w-full max-w-3xl mb-8">
-        {items.map((r) => {
-          const Icon = ICONS[r.name] || BookOpen
-          return (
-            <a
-              key={r.name}
-              href={r.url}
-              className="bg-surface border border-line rounded-xl p-5 flex items-center gap-4 card-lift accent-border-left no-underline text-ink hover:text-accent transition-colors"
-            >
-              <div className="w-10 h-10 rounded-full bg-accent-soft flex items-center justify-center shrink-0">
-                <Icon size={20} className="text-accent" />
-              </div>
-              <span className="text-lg font-semibold">{r.name}</span>
-            </a>
-          )
-        })}
-      </div>
+      <div className="grid md:grid-cols-[1.2fr_0.8fr] gap-3 w-full max-w-4xl items-start">
+        <div className="grid sm:grid-cols-2 gap-2">
+          {items.map((r) => {
+            const Icon = ICONS[r.name] || BookOpen
+            return (
+              <a
+                key={r.name}
+                href={r.url}
+                className="bg-surface border border-line rounded-xl px-3 py-2.5 flex items-center gap-2.5 accent-border-left no-underline text-ink hover:text-accent transition-colors"
+              >
+                <div className="w-8 h-8 rounded-full bg-accent-soft flex items-center justify-center shrink-0">
+                  <Icon size={14} className="text-accent" />
+                </div>
+                <span className="text-sm font-semibold leading-snug">{r.name}</span>
+              </a>
+            )
+          })}
+        </div>
 
-      <div className="flex flex-col items-center gap-3 mt-4 bg-white p-6 rounded-2xl shadow-sm border border-line">
-        <a href={liveUrl} target="_blank" rel="noopener noreferrer" title={liveUrl}>
-          <QRCode value={liveUrl} size={120} />
-        </a>
-        <div className="flex flex-col items-center">
-          <span className="text-sm font-bold text-navy uppercase tracking-widest">Prompt Playground</span>
+        <div className="flex flex-col items-center gap-2 bg-white p-4 rounded-xl shadow-sm border border-line">
+          <a href={liveUrl} target="_blank" rel="noopener noreferrer" title={liveUrl}>
+            <QRCode value={liveUrl} size={100} />
+          </a>
+          <span className="text-[10px] font-bold text-navy uppercase tracking-widest">Playground</span>
           <a
             href={liveUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-accent text-sm mt-1 font-mono hover:underline break-all text-center max-w-xs"
+            className="text-accent text-xs font-mono hover:underline break-all text-center"
           >
             {host}/playground
           </a>
