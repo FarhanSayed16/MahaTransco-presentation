@@ -1,7 +1,7 @@
 # The AI Masterclass  
 ## Officer Handout — Key Takeaways & Ready Prompts
 
-**Workshop:** AI as a Digital Assistant for Administrative Leadership  
+**Workshop:** AI as a Digital Assistant for Administrative Leadership (MAHATRANSCO Batch 2)  
 **Use this as:** your one-page memory + prompt starter pack after the session  
 
 ---
@@ -9,11 +9,12 @@
 ## 1. What you should remember
 
 1. **AI is a drafting assistant, not a decision-maker.** You still verify, edit, and sign.  
-2. **Different jobs need different tools** — not everything belongs in ChatGPT.  
+2. **Different jobs need different tools** — ChatGPT, Copilot, Excel, Power BI/Fabric each have a place.  
 3. **Never paste confidential or citizen personal data into free public AI.**  
-4. **Better prompts = better drafts.** Role, context, task, constraints, and format matter.  
+4. **Better prompts = better drafts.** Role, task, context, source, constraints, and output matter.  
 5. **Fluent is not the same as true.** Always check numbers, dates, and legal citations.  
-6. **Deepfakes are real.** A photo + a short script can become a talking video of a presenter — or a famous public figure — in minutes. Pause, verify through official channels, then escalate if needed. A viral video of a well-known person is still unverified until your office confirms it.
+6. **Deepfakes are real.** Pause, verify through official channels, then escalate if needed.  
+7. **Analysis habit:** Ask → Clean → Chart → Verify on approved or sanitised data only.
 
 **Closing line:**  
 AI will not replace officers. Officers who understand AI will outperform those who don't.
@@ -24,14 +25,16 @@ AI will not replace officers. Officers who understand AI will outperform those w
 
 | If you need… | Open |
 |---|---|
-| Draft notice, letter, rewrite, translation | ChatGPT or Claude |
+| Draft notice, letter, rewrite, translation | ChatGPT, Claude, or **Microsoft Copilot** (if licensed) |
 | Draft + simple image in one place | Gemini |
 | Research with source links | Perplexity |
 | Summarise a long **public** PDF with page citations | NotebookLM |
-| Slide outline from a summary | Gamma |
+| Work email / Teams catch-up / MoM draft | **Microsoft Copilot** in Outlook / Teams |
+| Excel questions, formulas, charts | **Excel + Copilot** (sanitised / approved data) |
+| KPI dashboards for leadership | **Power BI** (and Fabric when enterprise data is ready) |
+| Slide outline from a summary | Gamma or PowerPoint Copilot |
 | Campaign / concept image | Gemini / Midjourney / ChatGPT Images |
 | Short talking video (disclose AI presenter) | HeyGen or Runway |
-| Voice from an approved script | ElevenLabs |
 
 ---
 
@@ -255,12 +258,42 @@ Rules:
 
 ---
 
-## 9. One-line rules to keep on your desk
+## 9. Microsoft Copilot prompt card
+
+```
+Role: …
+Task: …
+Context: … (sanitised / approved only)
+Source: use only the facts provided; mark unknowns as [VERIFY]
+Constraints: tone, length, what to avoid
+Output: format you need (note / email / MoM / table)
+```
+
+Then: follow-up → tighten → **verify** → send.
+
+## 10. Data analysis habit
+
+**Ask → Clean → Chart → Verify**
+
+- Ask a clear question of the table  
+- Keep only the rows you need  
+- Show a chart the room can read  
+- Check every number before you brief anyone  
+
+## 11. Microsoft Fabric (one line)
+
+**OneLake → Lakehouse/Warehouse → Pipelines → Power BI → Copilot (when enabled).**  
+Excel is for samples and speed; Fabric is for trusted enterprise-scale data.
+
+---
+
+## 12. One-line rules to keep on your desk
 
 - AI drafts. You decide.  
 - Public data → public tools. Sensitive data → enterprise / local / none.  
 - Ask clearly. Iterate. Verify.  
 - Never trust a viral forward alone.  
+- Copilot features depend on licence and IT permissions.  
 
 ---
 
