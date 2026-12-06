@@ -14,30 +14,34 @@ export function Pipeline({ scene }: { scene: z.infer<typeof SceneSchema> }) {
 
   return (
     <div className="w-full">
-      <div className="flex items-center justify-center gap-3 mb-4">
-        <SceneIconBadge sceneId={scene.id} />
-        <h2 className="text-4xl md:text-5xl font-display font-bold text-navy text-center">
+      <div className="flex items-center justify-center gap-2 mb-2">
+        <SceneIconBadge sceneId={scene.id} size={18} />
+        <h2 className="text-2xl md:text-3xl font-display font-bold text-navy text-center">
           {scene.content.headline}
         </h2>
       </div>
-      <p className="text-xl text-ink-muted mb-12 text-center">{scene.content.body}</p>
-      <div className="grid md:grid-cols-3 gap-6">
+      <p className="text-sm md:text-base text-ink-muted mb-5 text-center">{scene.content.body}</p>
+      <div
+        className={`grid gap-6 ${
+          steps.length >= 4 ? "md:grid-cols-2 lg:grid-cols-4" : "md:grid-cols-3"
+        }`}
+      >
         {steps.map((s, i) => {
-          const Icon = PILLAR_ICONS[i] || Wrench
+          const Icon = PILLAR_ICONS[i % PILLAR_ICONS.length] || Wrench
           return (
             <div
               key={s}
-              className="bg-surface border-2 border-accent rounded-2xl p-8 text-center shadow-sm card-lift"
+              className="bg-surface border-2 border-accent rounded-xl p-4 text-center shadow-sm"
             >
-              <div className="flex justify-center mb-4">
-                <div className="w-14 h-14 rounded-full bg-accent-soft flex items-center justify-center">
-                  <Icon size={28} className="text-accent" />
+              <div className="flex justify-center mb-2">
+                <div className="w-11 h-11 rounded-full bg-accent-soft flex items-center justify-center">
+                  <Icon size={22} className="text-accent" />
                 </div>
               </div>
-              <div className="text-accent font-bold text-sm mb-2 uppercase tracking-wider">
-                Pillar {i + 1}
+              <div className="text-accent font-bold text-[10px] mb-1 uppercase tracking-wider">
+                Step {i + 1}
               </div>
-              <div className="text-xl font-bold text-navy">{s}</div>
+              <div className="text-sm md:text-base font-bold text-navy leading-snug">{s}</div>
             </div>
           )
         })}
