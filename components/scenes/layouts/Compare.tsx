@@ -12,23 +12,22 @@ import { LlmSlmSplit } from "@/components/visuals/diagrams/LlmSlmSplit"
 
 const WEAK = "Write a letter about land records."
 
-const STRONG = `[SYSTEM ROLE]
-You are the Executive Assistant to the District Magistrate.
+const STRONG = `[ROLE]
+You help a District Magistrate with clear official notes.
 
 [CONTEXT]
-The district is implementing a new digital land records scheme in 3 blocks.
+A new digital land-records scheme starts in 3 blocks.
 
 [TASK]
-Draft a formal guidance note for Sub-Divisional Magistrates (SDMs) outlining rollout phases.
+Draft a short guidance note for SDMs on rollout phases.
 
-[CONSTRAINTS]
-- Max length: 350 words
-- Tone: Imperative, formal, precise
-- Exclude unnecessary legal preamble
-- Never invent metrics; mark unsure items as [VERIFY]
+[RULES]
+- Max 350 words
+- Formal, clear, action-focused
+- Do not invent numbers — mark unknowns as [VERIFY]
 
 [FORMAT]
-Bulleted action points ordered by priority.`
+Bulleted actions, most important first.`
 
 export function Compare({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   const isLlmSlm = scene.id === "07-llm-vs-slm"
@@ -38,16 +37,16 @@ export function Compare({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   if (isLlmSlm) {
     return (
       <div className="flex flex-col items-center w-full max-w-6xl">
-        <div className="flex items-center gap-3 mb-4">
-          <SceneIconBadge sceneId={scene.id} />
-          <h2 className="text-4xl font-display font-bold text-navy text-center">
+        <div className="flex items-center gap-2 mb-1">
+          <SceneIconBadge sceneId={scene.id} size={18} />
+          <h2 className="text-2xl md:text-3xl font-display font-bold text-navy text-center">
             {scene.content.headline}
           </h2>
         </div>
-        <p className="text-lg text-ink-muted mb-10 text-center max-w-3xl">{scene.content.body}</p>
+        <p className="text-sm text-ink-muted mb-4 text-center max-w-3xl">{scene.content.body}</p>
         <LlmSlmSplit />
-        <p className="mt-8 text-center text-navy font-semibold text-lg">
-          This is a security decision — classify the data first, then choose the tool.
+        <p className="mt-4 text-center text-navy font-semibold text-sm">
+          First classify the data. Then choose the tool.
         </p>
       </div>
     )
@@ -56,38 +55,45 @@ export function Compare({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   if (isWeakStrong) {
     return (
       <div className="flex flex-col w-full max-w-6xl">
-        <div className="flex items-center gap-3 mb-4">
-          <SceneIconBadge sceneId={scene.id} />
-          <h2 className="text-4xl font-display font-bold text-navy">{scene.content.headline}</h2>
+        <div className="flex items-center gap-2 mb-1">
+          <SceneIconBadge sceneId={scene.id} size={18} />
+          <h2 className="text-2xl md:text-3xl font-display font-bold text-navy">
+            {scene.content.headline}
+          </h2>
         </div>
-        <p className="text-lg text-ink-muted mb-8">{scene.content.body}</p>
-        <div className="grid md:grid-cols-2 gap-8">
-          <div className="bg-bad/5 border-2 border-bad/30 p-6 rounded-2xl card-lift">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-full bg-bad/10 flex items-center justify-center">
-                <ThumbsDown size={20} className="text-bad" />
-              </div>
-              <h3 className="text-xl font-bold text-bad">Weak prompt</h3>
+        <p className="text-sm text-ink-muted mb-3">{scene.content.body}</p>
+        <div className="grid md:grid-cols-2 gap-3">
+          <div className="bg-bad/5 border-2 border-bad/30 p-4 rounded-xl">
+            <div className="flex items-center gap-2 mb-2">
+              <ThumbsDown size={16} className="text-bad" />
+              <h3 className="text-base font-bold text-bad">Weak prompt</h3>
             </div>
-            <p className="font-mono text-sm mb-4 bg-surface-muted p-3 rounded-lg">&ldquo;{WEAK}&rdquo;</p>
-            <p className="text-ink-muted">Result: generic, wordy essay — nobody would sign this.</p>
+            <p className="font-mono text-xs mb-2 bg-surface-muted p-2.5 rounded-lg">
+              &ldquo;{WEAK}&rdquo;
+            </p>
+            <p className="text-sm text-ink-muted">Result: vague essay — nobody would sign it.</p>
           </div>
-          <div className="bg-good/5 border-2 border-good/30 p-6 rounded-2xl card-lift">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-full bg-good/10 flex items-center justify-center">
-                <ThumbsUp size={20} className="text-good" />
-              </div>
-              <h3 className="text-xl font-bold text-good">Enterprise prompt</h3>
+          <div className="bg-good/5 border-2 border-good/30 p-4 rounded-xl">
+            <div className="flex items-center gap-2 mb-2">
+              <ThumbsUp size={16} className="text-good" />
+              <h3 className="text-base font-bold text-good">Strong prompt</h3>
             </div>
-            <pre className="font-mono text-xs whitespace-pre-wrap mb-4 max-h-48 overflow-y-auto bg-surface-muted p-3 rounded-lg">
-              {showStrong ? STRONG : STRONG.slice(0, 180) + "…"}
+            <pre className="font-mono text-[11px] whitespace-pre-wrap mb-2 bg-surface-muted p-2.5 rounded-lg leading-snug line-clamp-8">
+              {showStrong ? STRONG : STRONG.slice(0, 160) + "…"}
             </pre>
-            <p className="text-ink-muted mb-4">Result: ready-to-edit guidance with clear actions.</p>
+            <p className="text-sm text-ink-muted mb-2">Result: clear actions you can edit and sign.</p>
             <div className="flex flex-wrap gap-2">
-              <Button variant="secondary" onClick={() => setShowStrong(true)}>
-                Show full template
+              <Button
+                variant="secondary"
+                className="!py-1.5 !text-xs"
+                onClick={() => setShowStrong(true)}
+              >
+                Show full
               </Button>
-              <Button onClick={() => openInTool(STRONG, "chatgpt", toolsData as any)}>
+              <Button
+                className="!py-1.5 !text-xs"
+                onClick={() => openInTool(STRONG, "chatgpt", toolsData as any)}
+              >
                 Copy + Open ChatGPT
               </Button>
             </div>
@@ -99,10 +105,12 @@ export function Compare({ scene }: { scene: z.infer<typeof SceneSchema> }) {
 
   return (
     <div className="flex flex-col items-center w-full max-w-6xl">
-      <h2 className="text-4xl font-display font-bold text-navy mb-8">{scene.content.headline}</h2>
-      <p className="text-lg text-ink-muted">{scene.content.body}</p>
+      <h2 className="text-2xl md:text-3xl font-display font-bold text-navy mb-2">
+        {scene.content.headline}
+      </h2>
+      <p className="text-sm text-ink-muted">{scene.content.body}</p>
       {scene.content.bullets && (
-        <ul className="mt-8 space-y-2 text-left w-full max-w-2xl list-disc pl-6">
+        <ul className="mt-3 space-y-1.5 text-left w-full max-w-2xl list-disc pl-5 text-sm">
           {scene.content.bullets.map((b) => (
             <li key={b}>{b}</li>
           ))}

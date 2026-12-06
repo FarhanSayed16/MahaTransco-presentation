@@ -31,6 +31,11 @@ import { HallucinationClinic } from "./layouts/HallucinationClinic"
 import { DpdpTiers } from "./layouts/DpdpTiers"
 import { ItRules } from "./layouts/ItRules"
 import { DeepfakeDrill } from "./layouts/DeepfakeDrill"
+import { CopilotPromptLab } from "./layouts/CopilotPromptLab"
+import { CopilotOfficeMap } from "./layouts/CopilotOfficeMap"
+import { DataAnalyticsLab } from "./layouts/DataAnalyticsLab"
+import { DataFindings } from "./layouts/DataFindings"
+import { FabricArchitecture } from "./layouts/FabricArchitecture"
 import { OfficerPlaybook } from "./layouts/OfficerPlaybook"
 import { ResourcePack } from "./layouts/ResourcePack"
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion"
@@ -52,6 +57,11 @@ const WIDE_LAYOUTS = new Set([
   "rag-explainer",
   "dpdp-tiers",
   "deepfake-drill",
+  "copilot-prompt",
+  "copilot-office-map",
+  "data-analytics-lab",
+  "data-findings",
+  "fabric-architecture",
 ])
 
 const OPEN_GLASS = new Set(["title", "quote"])
@@ -87,6 +97,11 @@ export function SceneRenderer({ scene }: { scene: Scene }) {
       case "dpdp-tiers": return <DpdpTiers scene={scene} />
       case "it-rules": return <ItRules scene={scene} />
       case "deepfake-drill": return <DeepfakeDrill scene={scene} />
+      case "copilot-prompt": return <CopilotPromptLab scene={scene} />
+      case "copilot-office-map": return <CopilotOfficeMap scene={scene} />
+      case "data-analytics-lab": return <DataAnalyticsLab scene={scene} />
+      case "data-findings": return <DataFindings scene={scene} />
+      case "fabric-architecture": return <FabricArchitecture scene={scene} />
       case "officer-playbook": return <OfficerPlaybook scene={scene} />
       case "resource-pack": return <ResourcePack scene={scene} />
       default: return <div>Unknown layout: {scene.layout}</div>
@@ -104,7 +119,7 @@ export function SceneRenderer({ scene }: { scene: Scene }) {
         animate={{ opacity: 1, y: 0 }}
         exit={reduce ? undefined : { opacity: 0, y: -12 }}
         transition={{ duration: reduce ? 0 : 0.28, ease: "easeOut" }}
-        className="flex w-full max-w-[100%] flex-col items-center justify-center"
+        className="flex w-full h-full max-h-full max-w-[100%] flex-col items-center justify-center"
       >
         <SceneStage wide={wide} glass={glass}>
           {renderLayout()}

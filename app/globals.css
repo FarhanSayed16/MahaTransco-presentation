@@ -94,6 +94,20 @@
   z-index: 2;
 }
 
+/* Keep each slide inside the projector band — no inner page scroll */
+.slide-fit {
+  max-height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.slide-fit > * {
+  max-height: 100%;
+  min-height: 0;
+}
+
 .card-lift {
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }

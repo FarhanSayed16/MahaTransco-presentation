@@ -41,85 +41,75 @@ export function PromptBuilder() {
   }, [])
 
   const assembledPrompt = [
-    role ? `[SYSTEM ROLE]\n${role}` : "",
+    role ? `[ROLE]\n${role}` : "",
     context ? `[CONTEXT]\n${context}` : "",
     task ? `[TASK]\n${task}` : "",
-    constraints ? `[CONSTRAINTS]\n${constraints}` : "",
+    constraints ? `[RULES]\n${constraints}` : "",
     format ? `[FORMAT]\n${format}` : "",
   ]
     .filter(Boolean)
     .join("\n\n")
 
   return (
-    <div className="flex flex-col gap-4 w-full max-w-7xl text-left flex-1 min-h-0">
-      <p className="text-sm text-ink-muted">
-        Template: <strong className="text-navy">Role · Context · Task · Constraints · Format</strong>
-        — add Audience / Tone / Avoid inside Constraints. Iterate after the first draft.
+    <div className="flex flex-col gap-2 w-full max-w-7xl text-left">
+      <p className="text-xs text-ink-muted">
+        Pattern: <strong className="text-navy">Role · Context · Task · Rules · Format</strong>
       </p>
-      <div className="flex flex-wrap gap-2">
+      <div className="flex flex-wrap gap-1.5">
         {SCENARIOS.map((s) => (
-          <Button key={s.id} variant="secondary" onClick={() => loadScenario(s)}>
+          <Button
+            key={s.id}
+            variant="secondary"
+            className="!py-1 !text-[11px]"
+            onClick={() => loadScenario(s)}
+          >
             {s.title}
           </Button>
         ))}
       </div>
-      <div className="flex gap-8 w-full flex-1 min-h-0">
-        <div className="flex-1 flex flex-col gap-3 overflow-y-auto pr-2 pb-2">
+      <div className="grid md:grid-cols-2 gap-3 w-full">
+        <div className="flex flex-col gap-1.5">
           {(
             [
-              ["SYSTEM ROLE", role, setRole],
+              ["ROLE", role, setRole],
               ["CONTEXT", context, setContext],
               ["TASK", task, setTask],
-              ["CONSTRAINTS", constraints, setConstraints],
+              ["RULES", constraints, setConstraints],
               ["FORMAT", format, setFormat],
             ] as const
           ).map(([label, value, setter]) => (
             <div key={label}>
-              <label className="block text-sm font-bold text-navy mb-1">{label}</label>
+              <label className="block text-[10px] font-bold uppercase tracking-widest text-navy mb-0.5">
+                {label}
+              </label>
               <textarea
-                className="w-full p-3 rounded-lg border border-line bg-surface focus:outline-none focus:border-accent resize-none h-20 shadow-sm text-sm"
+                className="w-full px-2.5 py-1.5 rounded-lg border border-line bg-surface focus:outline-none focus:border-accent resize-none h-11 shadow-sm text-xs leading-snug"
                 value={value}
                 onChange={(e) => setter(e.target.value)}
               />
             </div>
           ))}
         </div>
-        <div className="flex-1 bg-surface-muted rounded-xl border border-line p-6 flex flex-col min-h-0">
-          <h3 className="font-bold text-navy mb-4">Preview</h3>
-          <div className="flex-1 overflow-y-auto font-mono text-sm whitespace-pre-wrap mb-6 bg-white p-4 rounded border border-line shadow-inner">
-            {assembledPrompt || "Your assembled prompt will appear here."}
+        <div className="bg-surface-muted rounded-xl border border-line p-3 flex flex-col">
+          <h3 className="font-bold text-navy text-sm mb-2">Preview</h3>
+          <div className="font-mono text-[11px] whitespace-pre-wrap mb-3 bg-white p-3 rounded-lg border border-line leading-snug line-clamp-[14] flex-1">
+            {assembledPrompt || "Your prompt will appear here."}
           </div>
-          <div className="flex flex-wrap gap-3">
+          <div className="flex flex-wrap gap-2">
             <Button
+              className="!py-1.5 !text-xs"
               onClick={async () => {
                 await navigator.clipboard.writeText(assembledPrompt)
               }}
             >
-              Copy Prompt
+              Copy prompt
             </Button>
             <Button
               variant="secondary"
+              className="!py-1.5 !text-xs"
               onClick={() => openInTool(assembledPrompt, "chatgpt", toolsData as any)}
             >
               Open ChatGPT
-            </Button>
-            <Button
-              variant="secondary"
-              onClick={() => openInTool(assembledPrompt, "claude", toolsData as any)}
-            >
-              Open Claude
-            </Button>
-            <Button
-              variant="ghost"
-              onClick={() => {
-                setRole("")
-                setContext("")
-                setTask("")
-                setConstraints("")
-                setFormat("")
-              }}
-            >
-              Reset
             </Button>
           </div>
         </div>
