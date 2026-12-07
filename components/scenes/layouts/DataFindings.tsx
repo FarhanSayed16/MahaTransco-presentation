@@ -41,7 +41,7 @@ export function DataFindings({ scene }: { scene: z.infer<typeof SceneSchema> }) 
         ))}
       </div>
 
-      <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-3">
+      <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-3 items-stretch">
         <div className="flex flex-col gap-1.5">
           {lab.findings.map((f, i) => (
             <button
@@ -62,7 +62,7 @@ export function DataFindings({ scene }: { scene: z.infer<typeof SceneSchema> }) 
           ))}
         </div>
 
-        <div className="bg-surface border border-line rounded-xl p-4 shadow-sm">
+        <div className="bg-surface border border-line rounded-xl p-4 shadow-sm flex flex-col justify-center min-h-full">
           <h3 className="text-xl font-bold text-navy mb-2">{finding.title}</h3>
           <p className="text-[10px] font-bold uppercase tracking-widest text-ink-muted mb-0.5">
             Evidence

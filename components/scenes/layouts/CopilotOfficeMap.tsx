@@ -38,14 +38,14 @@ export function CopilotOfficeMap({ scene }: { scene: z.infer<typeof SceneSchema>
           {scene.content.headline}
         </h2>
       </div>
-      <p className="text-sm text-ink-muted mb-2">{scene.content.body}</p>
+      <p className="text-sm text-ink-muted mb-3">{scene.content.body}</p>
 
       <PresenterCue className="mb-2" title="Map">
         Click each app. Pause on Excel and Power BI.
       </PresenterCue>
 
-      <div className="grid md:grid-cols-[0.95fr_1.05fr] gap-3">
-        <div className="grid grid-cols-3 gap-2">
+      <div className="grid md:grid-cols-[0.95fr_1.05fr] gap-3 items-stretch">
+        <div className="grid grid-cols-3 gap-2 content-start">
           {lab.apps.map((app) => {
             const Icon = ICONS[app.id] || FileText
             const on = app.id === activeId
@@ -54,7 +54,7 @@ export function CopilotOfficeMap({ scene }: { scene: z.infer<typeof SceneSchema>
                 key={app.id}
                 type="button"
                 onClick={() => setActiveId(app.id)}
-                className={`rounded-xl border p-3 text-left transition-colors ${
+                className={`rounded-xl border p-3 text-left transition-colors min-h-[4.5rem] ${
                   on
                     ? "border-accent bg-accent/10 shadow-sm"
                     : "border-line bg-surface hover:border-accent/40"
@@ -67,7 +67,7 @@ export function CopilotOfficeMap({ scene }: { scene: z.infer<typeof SceneSchema>
           })}
         </div>
 
-        <div className="bg-surface border border-line rounded-xl p-4 shadow-sm accent-border-left">
+        <div className="bg-surface border border-line rounded-xl p-4 shadow-sm accent-border-left flex flex-col justify-center min-h-full">
           <div className="flex items-center gap-2 mb-3">
             <div className="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center">
               <ActiveIcon size={20} className="text-accent" />
@@ -78,23 +78,29 @@ export function CopilotOfficeMap({ scene }: { scene: z.infer<typeof SceneSchema>
             </div>
           </div>
 
-          <p className="text-[10px] font-bold uppercase tracking-widest text-accent mb-1">Helps with</p>
-          <ul className="space-y-1 mb-3">
-            {active.helps.slice(0, 3).map((h) => (
-              <li key={h} className="text-xs text-ink leading-snug">
-                · {h}
-              </li>
-            ))}
-          </ul>
+          <div className="rounded-xl border border-good/25 bg-good/5 px-3 py-2.5 mb-2">
+            <p className="text-[10px] font-bold uppercase tracking-widest text-good mb-1">
+              Helps with
+            </p>
+            <ul className="space-y-1">
+              {active.helps.slice(0, 3).map((h) => (
+                <li key={h} className="text-xs text-ink leading-snug">
+                  · {h}
+                </li>
+              ))}
+            </ul>
+          </div>
 
-          <p className="text-[10px] font-bold uppercase tracking-widest text-warn mb-1">Avoid</p>
-          <ul className="space-y-1">
-            {active.avoid.slice(0, 2).map((h) => (
-              <li key={h} className="text-xs text-ink-muted leading-snug">
-                · {h}
-              </li>
-            ))}
-          </ul>
+          <div className="rounded-xl border border-warn/30 bg-warn/5 px-3 py-2.5">
+            <p className="text-[10px] font-bold uppercase tracking-widest text-warn mb-1">Avoid</p>
+            <ul className="space-y-1">
+              {active.avoid.slice(0, 2).map((h) => (
+                <li key={h} className="text-xs text-ink-muted leading-snug">
+                  · {h}
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
     </div>
