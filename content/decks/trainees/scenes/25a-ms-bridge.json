@@ -1,18 +1,18 @@
 {
   "id": "25a-ms-bridge",
-  "title": "Workplace Stack Bridge",
+  "title": "Work AI Bridge",
   "act": "VI",
   "flags": [
     "core"
   ],
   "layout": "concept",
   "content": {
-    "headline": "Sandbox Chat → Org Copilot / Fabric",
-    "body": "Browser GenAI hones wording on sanitised text. When MAHATRANSCO enables M365, Copilot and Fabric become day-one desk tools — same classify · prompt · verify.",
+    "headline": "From ChatGPT to Work Copilot",
+    "body": "Home chat is for practice on safe text. At work, Copilot and Fabric follow office rules.",
     "bullets": [
-      "Consumer chat — phrasing lab; not for restricted grid paste",
-      "Work Copilot — inside Word, Outlook, Excel with permissions",
-      "Fabric / Power BI — trusted datasets for KPI — not copy-paste into free chat"
+      "Home chat - practice only",
+      "Copilot - inside Office apps",
+      "Same habits: classify, prompt, verify"
     ]
   }
 }

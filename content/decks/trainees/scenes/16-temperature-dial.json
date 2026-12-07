@@ -1,18 +1,18 @@
 {
   "id": "16-temperature-dial",
-  "title": "Temperature Dial",
+  "title": "Temperature",
   "act": "III",
   "flags": [
     "core"
   ],
   "layout": "temperature-dial",
   "content": {
-    "headline": "Temperature for Official Drafts",
-    "body": "Low for anything on record: method statements, safety notes, outage timings. Slightly higher only for brainstorming layout or training examples — never for protection settings.",
+    "headline": "How Creative Should AI Be?",
+    "body": "For official drafts, keep creativity low. Keep facts steady.",
     "bullets": [
-      "~0.1 — stable wording for reports and contractor letters",
-      "~0.5–0.7 — ideation for slide structure or alternate phrasing",
-      "1.0+ — off for BOQ lines, ampacities, and signed checklists"
+      "Low - notices and reports",
+      "Medium - ideas and outlines",
+      "High - not for numbers or safety"
     ]
   }
 }

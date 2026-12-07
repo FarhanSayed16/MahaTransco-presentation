@@ -1,6 +1,6 @@
-# Presenter notes — Resource Pack (27)
+# Presenter notes - Resource Pack (27)
 
-**Goal:** Point to **engineer handout** — classify · prompt · verify + stack + never-upload.
+**Goal:** Point to **engineer handout** - classify · prompt · verify + stack + never-upload.
 
 **Do not:** Walk every link; trainees ignore long packs.
 

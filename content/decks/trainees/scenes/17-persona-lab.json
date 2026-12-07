@@ -1,6 +1,6 @@
 {
   "id": "17-persona-lab",
-  "title": "Engineer Desk Persona",
+  "title": "AI Persona",
   "act": "III",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "persona-lab",
   "content": {
-    "headline": "System Persona = Default Header on Every Chat",
-    "body": "Set once: technical tone, [VERIFY] on unknowns, no invented equipment. Like a standard title block — every new session inherits the same guardrails.",
+    "headline": "Set Your Default AI Rules",
+    "body": "Save one set of rules: clear tone, mark unknowns, never invent sizes.",
     "bullets": [
-      "System instructions: junior MAHATRANSCO engineer assistant",
-      "No fake ratings, lengths, or helpline numbers; temp ~0.15",
-      "Reuse profile for diaries, mails, and BOQ clarification drafts"
+      "Paste rules once",
+      "Keep temperature low",
+      "Reuse every day"
     ]
   }
 }

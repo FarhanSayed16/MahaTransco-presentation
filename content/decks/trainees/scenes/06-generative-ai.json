@@ -1,6 +1,6 @@
 {
   "id": "06-generative-ai",
-  "title": "GenAI Mechanics (Optional)",
+  "title": "Optional: How GenAI Works",
   "act": "II",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "concept",
   "content": {
-    "headline": "Optional Refresher: Prediction, Not OLMS",
-    "body": "120-minute track only. You know the UI — here is the engineer takeaway: outputs are next-token guesses, not live pulls from protection settings or your drawing server.",
+    "headline": "Optional: How GenAI Works",
+    "body": "AI guesses the next words. It is not your live grid system.",
     "bullets": [
-      "Instructions in → statistically likely text out",
-      "No default access to SCADA, OLMS, or project drives",
-      "Tighter context and limits → drafts you can actually check"
+      "You ask - it drafts",
+      "It can sound sure and still be wrong",
+      "You must check the answer"
     ]
   }
 }

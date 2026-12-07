@@ -1,6 +1,6 @@
-# Presenter notes — Hallucination Clinic (22)
+# Presenter notes - Hallucination Clinic (22)
 
-**Goal:** **False confidence** — fluent wrong ampacity, dates, clause IDs — engineer’s signature risk.
+**Goal:** **False confidence** - fluent wrong ampacity, dates, clause IDs - engineer’s signature risk.
 
 **Do not:** Define hallucination like a textbook; they have seen wrong chat answers.
 
@@ -8,7 +8,7 @@
 
 **Tips:**
 - “Sounds like my SE wrote it” is the danger phrase.
-- Answers without cites vs with manual section — rank risk aloud.
+- Answers without cites vs with manual section - rank risk aloud.
 - Callback pillars: verify is non-optional for signed diaries and contractor mail.
 
-**Pacing:** 4–5 minutes; this is core for 90-minute profile.
+**Pacing:** 4-5 minutes; this is core for 90-minute profile.

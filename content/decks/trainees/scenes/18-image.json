@@ -1,6 +1,6 @@
 {
   "id": "18-image",
-  "title": "Synthetic Site Media",
+  "title": "AI Images",
   "act": "III",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "image-generation",
   "content": {
-    "headline": "Would You Stamp This Photo as As-Built?",
-    "body": "Generators can fake conductor damage or bay views in seconds. Fine for training slides — fatal if a progress report treats it as survey evidence.",
+    "headline": "Is This Photo Real?",
+    "body": "AI can make a site photo look real in seconds. Fine for training. Not for as-built proof.",
     "bullets": [
-      "Progress report test: real photo vs AI still — which goes to SE?",
-      "Demo: generic trench / bay — no real colleague faces",
-      "Human check + IT label before any project WhatsApp share"
+      "Ask: would you stamp this?",
+      "No real faces in demos",
+      "Always check the source"
     ]
   }
 }

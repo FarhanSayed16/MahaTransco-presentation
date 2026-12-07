@@ -1,6 +1,6 @@
 {
   "id": "19-voice",
-  "title": "Instant Voice",
+  "title": "AI Voice",
   "act": "III",
   "flags": [
     "optional",
@@ -8,12 +8,12 @@
   ],
   "layout": "voice-generation",
   "content": {
-    "headline": "AI Voice for Toolbox — Label Before Playback",
-    "body": "Optional. Paste a 20–30 s safety or shutdown script; get MR/HI audio fast. Field playback demands disclosure — not anonymous forwards.",
+    "headline": "AI Voice - Label It",
+    "body": "Fast local-language audio for training. Always say it is AI-made.",
     "bullets": [
-      "Script: earthing, clearance, or planned outage citizen line",
-      "Generate in ElevenLabs or approved tool",
-      "Caption: \"Audio synthesised with AI — not a live supervisor recording\""
+      "Short safety script",
+      "Label before you play",
+      "No fake supervisor voice"
     ]
   }
 }

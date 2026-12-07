@@ -22,14 +22,14 @@ const BULLET_ICONS: Record<string, LucideIcon[]> = {
 const OFFICER_POLL = [
   "Who has used ChatGPT or a similar AI chatbot at least once?",
   "Who has generated an image with AI?",
-  "Who has used AI for official work — a draft, translation, or summary?",
+  "Who has used AI for official work - a draft, translation, or summary?",
 ]
 
-/** Advanced room pulse — not “have you heard of ChatGPT?” */
+/** Room pulse for AI-familiar young engineers */
 const TRAINEE_POLL = [
-  "Who has used AI on a real college project, internship, or site report — not just chatting?",
-  "Who has caught AI inventing a number, clause, or citation?",
-  "Who has used Copilot / Excel AI / NotebookLM on work-like documents?",
+  "Who has used AI on a real project or site report?",
+  "Who has caught AI inventing a wrong number?",
+  "Who has tried Copilot, Excel AI, or NotebookLM?",
 ]
 
 export function ConceptSplit({ scene }: { scene: z.infer<typeof SceneSchema> }) {
@@ -44,8 +44,8 @@ export function ConceptSplit({ scene }: { scene: z.infer<typeof SceneSchema> }) 
   const pollQuestions = deck === "trainees" ? TRAINEE_POLL : OFFICER_POLL
   const pollCloser =
     deck === "trainees"
-      ? "Personal ChatGPT skill is common. What is rare: engineer-grade prompts, verified numbers, and the Microsoft stack at work. That is today."
-      : "That gap — personal use high, official use low — is exactly what this workshop closes."
+      ? "Most of you already use ChatGPT. Today we focus on safer work prompts, checking numbers, and Copilot at the office."
+      : "That gap - personal use high, official use low - is exactly what this workshop closes."
 
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl w-full items-center">
@@ -121,19 +121,38 @@ export function ConceptSplit({ scene }: { scene: z.infer<typeof SceneSchema> }) 
           </div>
         )}
         {!showDiagram && !showPoll && (
-          <div className="bg-surface rounded-2xl p-10 border border-line shadow-sm accent-border-left">
+          <div className="bg-surface rounded-2xl p-6 md:p-8 border border-line shadow-sm accent-border-left">
             {scene.content.bullets?.length ? (
-              <ul className="space-y-5 text-lg text-ink">
-                {scene.content.bullets.map((b, i) => {
-                  const BulletIcon = bulletIcons?.[i] || ArrowRight
-                  return (
-                    <li key={b} className="icon-bullet">
-                      <BulletIcon size={20} />
-                      <span>{b}</span>
-                    </li>
-                  )
-                })}
-              </ul>
+              deck === "trainees" ? (
+                <div className="grid gap-3">
+                  {scene.content.bullets.map((b, i) => {
+                    const BulletIcon = bulletIcons?.[i] || ArrowRight
+                    return (
+                      <div
+                        key={b}
+                        className="flex items-center gap-3 rounded-xl border border-line bg-surface-muted/60 px-4 py-3"
+                      >
+                        <div className="w-10 h-10 rounded-xl bg-accent-soft flex items-center justify-center shrink-0">
+                          <BulletIcon size={18} className="text-accent" />
+                        </div>
+                        <span className="text-base md:text-lg font-semibold text-navy leading-snug">{b}</span>
+                      </div>
+                    )
+                  })}
+                </div>
+              ) : (
+                <ul className="space-y-5 text-lg text-ink">
+                  {scene.content.bullets.map((b, i) => {
+                    const BulletIcon = bulletIcons?.[i] || ArrowRight
+                    return (
+                      <li key={b} className="icon-bullet">
+                        <BulletIcon size={20} />
+                        <span>{b}</span>
+                      </li>
+                    )
+                  })}
+                </ul>
+              )
             ) : (
               <p className="text-ink-muted text-lg">Key teaching beat for this scene.</p>
             )}

@@ -1,19 +1,18 @@
 {
   "id": "02-promise",
-  "title": "Outcomes",
+  "title": "What You Will Learn",
   "act": "I",
   "flags": [
     "core"
   ],
   "layout": "concept",
   "content": {
-    "headline": "New Workplace Skills — Not ChatGPT 101",
-    "body": "Ninety minutes of engineer-grade habit: structured prompts, RAG on manuals, DPDP tiers, deepfake hygiene on site WhatsApp, and the Copilot / Excel / Fabric stack when IT enables it.",
+    "headline": "What You Will Learn Today",
+    "body": "Skills for real office and site work - not a ChatGPT basics class.",
     "bullets": [
-      "Ship prompts for diaries, BOQ language, outage tables, contractor mail",
-      "Catch fluent wrong specs before your SE does",
-      "Use org Copilot and Excel on approved data — same verify discipline",
-      "Leave with handout + playbook you can run Monday shift"
+      "Strong work prompts",
+      "Check AI answers",
+      "Copilot, Excel, and Fabric basics"
     ]
   }
 }

@@ -1,18 +1,18 @@
 {
   "id": "01-opening",
-  "title": "Beyond ChatGPT",
+  "title": "Welcome",
   "act": "I",
   "flags": [
     "core"
   ],
   "layout": "title",
   "content": {
-    "headline": "Beyond ChatGPT: GenAI That Survives a Drawing Check",
-    "body": "You already know chatbots. This session is what college did not teach: classify utility data, prompt like an engineer, verify every number before it hits a diary or drawing mark-up.",
+    "headline": "Beyond ChatGPT - Work AI for Engineers",
+    "body": "You already use chatbots. Today: safe data rules, better prompts, and check every number before you sign.",
     "bullets": [
-      "Classify before paste — SCADA and unreleased outages stay off free AI",
-      "Prompt with role, asset, source, limits — not one lazy line",
-      "Verify ratings, bays, feeder names against OLMS and drawings"
+      "Safe data first",
+      "Clear work prompts",
+      "Check numbers on drawings"
     ],
     "speaker": "Akshay Ridlan"
   }

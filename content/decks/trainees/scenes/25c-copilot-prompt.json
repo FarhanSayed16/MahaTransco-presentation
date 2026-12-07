@@ -1,6 +1,6 @@
 {
   "id": "25c-copilot-prompt",
-  "title": "Copilot Prompt Framework",
+  "title": "Copilot Prompt",
   "act": "VI",
   "flags": [
     "core",
@@ -8,7 +8,12 @@
   ],
   "layout": "copilot-prompt",
   "content": {
-    "headline": "Copilot Pattern — Role · Task · Source · Limits · Format",
-    "body": "Mirror engineer-grade browser prompts inside Outlook and Word: who you are, what bay/feeder, trusted paste, no invented quantities, table or note layout."
+    "headline": "Simple Copilot Prompt Pattern",
+    "body": "Use Role, Task, Source, Rules, and Format. Same idea as a strong ChatGPT prompt.",
+    "bullets": [
+      "Who you are",
+      "What you need",
+      "What not to invent"
+    ]
   }
 }

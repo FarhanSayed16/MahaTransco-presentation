@@ -1,6 +1,6 @@
 {
   "id": "08-transformer-intuition",
-  "title": "Token Loop (Optional)",
+  "title": "Optional: Why AI Sounds Sure",
   "act": "II",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "concept",
   "content": {
-    "headline": "Optional: Why Confident Text Still Lies",
-    "body": "120-minute track. Transformers repeat predict-next-token — polite wording is not evidence. That is why hallucination clinic and verification are core for you.",
+    "headline": "Optional: Why AI Sounds Sure",
+    "body": "Smooth writing does not mean correct engineering facts.",
     "bullets": [
-      "Paste a site note → split to tokens → predict → stream answer",
-      "No automatic bay rating or cable size from your drawing PDF",
-      "You own the technical sign-off — the model does not"
+      "Good English is not proof",
+      "Check dates, sizes, and names",
+      "Trust drawings and official records"
     ]
   }
 }

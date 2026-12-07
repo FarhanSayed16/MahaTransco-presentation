@@ -1,20 +1,18 @@
 {
   "id": "25d-copilot-refine",
-  "title": "Refine and Verify",
+  "title": "Refine and Check",
   "act": "VI",
   "flags": [
     "core"
   ],
   "layout": "checklist",
   "content": {
-    "headline": "Iterate Copilot — Then Drawing-Check Numbers",
-    "body": "First pass is raw draft. Follow-ups sharpen tone; your OLMS row and drawing revision are the acceptance test.",
+    "headline": "Improve the Draft - Then Check",
+    "body": "Ask follow-up questions. Then check numbers on your source sheet or drawing.",
     "bullets": [
-      "Follow-up: shorter, formal, add safety checklist section",
-      "Paste one real row format from your diary Excel — sanitised",
-      "Explicit skip: guessed ampacity, fake outage window, personal IDs",
-      "Cross-check totals and names before contractor or citizen send",
-      "Accountability stays with you and your SE — not the model"
+      "Iterate in the same chat",
+      "Check key numbers",
+      "You stay responsible"
     ]
   }
 }

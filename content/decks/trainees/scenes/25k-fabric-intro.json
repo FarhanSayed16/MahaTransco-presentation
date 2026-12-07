@@ -1,19 +1,18 @@
 {
   "id": "25k-fabric-intro",
-  "title": "What is Microsoft Fabric",
+  "title": "What Is Fabric",
   "act": "VI",
   "flags": [
     "core"
   ],
   "layout": "concept",
   "content": {
-    "headline": "Fabric — Trusted Data Behind Charts",
-    "body": "OneLake + pipelines publish datasets your division reuses. Your day one: Excel on samples; org day one when enabled: Fabric → Power BI → Copilot on approved tables.",
+    "headline": "What Is Microsoft Fabric?",
+    "body": "Excel is for desk samples. Fabric is for trusted shared company data.",
     "bullets": [
-      "Excel — desk analytics and Copilot on cleared exports",
-      "Fabric — governed ingestion and shared semantic models",
-      "Power BI — outage, progress, safety KPI dashboards",
-      "Copilot — questions only on IT-connected datasets"
+      "Excel - quick samples",
+      "Fabric - shared trusted data",
+      "Power BI - leader charts"
     ]
   }
 }

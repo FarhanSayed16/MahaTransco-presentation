@@ -1,19 +1,18 @@
 {
   "id": "05-tools-wall",
-  "title": "Tools Wall",
+  "title": "Tools Map",
   "act": "I",
   "flags": [
     "core"
   ],
   "layout": "tools-wall",
   "content": {
-    "headline": "Engineer Quick Map — Tool × Data Class",
-    "body": "Tap a tool for MAHATRANSCO-style jobs: bay clearance notes, outage advisories, drawing checklists. Red paths = never paste restricted grid or PII.",
+    "headline": "Quick Tools Map",
+    "body": "Tap a tool. See when to use it - and when to avoid it.",
     "bullets": [
-      "Writing stack — reports, mails, Marathi/Hindi notices",
-      "Research stack — manuals, IS codes, long tender PDFs (public only)",
-      "Media stack — training visuals only; label before any site forward",
-      "Work stack — M365 Copilot, Excel, Fabric when your licence allows"
+      "Use for drafts and research",
+      "Avoid secret or live grid data",
+      "Ask IT if you are unsure"
     ]
   }
 }

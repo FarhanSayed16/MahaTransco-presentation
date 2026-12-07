@@ -1,19 +1,18 @@
 {
   "id": "25b-meet-copilot",
-  "title": "Meet Microsoft Copilot",
+  "title": "Meet Copilot",
   "act": "VI",
   "flags": [
     "core"
   ],
   "layout": "concept",
   "content": {
-    "headline": "Copilot — GenAI Inside M365 Boundaries",
-    "body": "Licence, tenant, and file permissions gate what Copilot sees. It drafts inside apps you already use — you still verify MW, dates, and feeder names.",
+    "headline": "Meet Microsoft Copilot",
+    "body": "Copilot drafts inside Word, Outlook, Excel, and Teams when your licence allows it.",
     "bullets": [
-      "Personal Copilot chat — general; no automatic project drive access",
-      "Work Copilot — documents you may already open on SharePoint / OneDrive",
-      "Summaries and drafts — outbound mail and reports need your sign-off",
-      "Same never-upload list as browser tools"
+      "Works in Office apps",
+      "Needs IT access",
+      "You still check the draft"
     ]
   }
 }

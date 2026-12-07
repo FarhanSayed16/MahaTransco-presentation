@@ -8,15 +8,12 @@
   ],
   "layout": "deepfake-drill",
   "content": {
-    "headline": "Six Steps Before You Forward That Clip",
-    "body": "Fake voice notes and \"emergency outage\" videos hit gang WhatsApp while you are on bay. Engineer on phone duty runs this chain — not share first.",
+    "headline": "Six Steps Before You Forward",
+    "body": "Use this when a clip or voice note feels wrong.",
     "bullets": [
-      "PAUSE — thumb off forward",
-      "SOURCE — official channel vs unknown chain?",
-      "INSPECT — lip-sync, logo/font, background audio",
-      "SEARCH — reverse image; mahatransco.in and verified handles",
-      "VERIFY — control room / SE on saved contact",
-      "ESCALATE — IT / cyber; debrief SE offline"
+      "Pause - check source",
+      "Inspect - search - verify",
+      "Escalate if needed"
     ]
   }
 }

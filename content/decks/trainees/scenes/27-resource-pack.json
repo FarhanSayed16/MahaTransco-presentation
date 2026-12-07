@@ -1,19 +1,18 @@
 {
   "id": "27-resource-pack",
-  "title": "Resource Pack",
+  "title": "Toolkit",
   "act": "V",
   "flags": [
     "core"
   ],
   "layout": "resource-pack",
   "content": {
-    "headline": "Trainee Handout & Toolkit",
-    "body": "Pocket pack: engineer-grade prompt pattern, never-upload list, deepfake drill, Copilot framework, Excel pipeline, Fabric one-pager — phone-friendly.",
+    "headline": "Your Take-Home Toolkit",
+    "body": "Scan the QR. Open the handout. Keep the never-upload list handy.",
     "bullets": [
-      "One-pager — classify · prompt · verify + workplace stack",
-      "Never-upload + Engineer Desk Playbook (scene 26)",
-      "Ask → Clean → Chart → Verify cheat line",
-      "Fabric path when IT connects your division dataset"
+      "Trainee handout",
+      "Prompt playground",
+      "Safety checklists"
     ]
   }
 }

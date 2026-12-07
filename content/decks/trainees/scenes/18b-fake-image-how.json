@@ -1,6 +1,6 @@
 {
   "id": "18b-fake-image-how",
-  "title": "Fake Image How",
+  "title": "Fake Photo Steps",
   "act": "III",
   "flags": [
     "wow",
@@ -8,12 +8,12 @@
   ],
   "layout": "threat-image",
   "content": {
-    "headline": "How a Convincing Field Photo Is Minted",
-    "body": "These frames are synthetic. Would you attach them to a bay clearance pack or incident diary without a source camera roll and witness line?",
+    "headline": "How a Fake Photo Is Made",
+    "body": "A short prompt can create a convincing field picture. Learn the red flags.",
     "bullets": [
-      "Damaged conductor scene — plausible, zero chain of custody",
-      "Substation still — watermark AI TRAINING DEMO",
-      "Same pipeline upgrades still → speaking head in one click"
+      "Looks real, no real proof",
+      "Training watermark on demos",
+      "Do not use as site evidence"
     ]
   }
 }

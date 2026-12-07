@@ -1,6 +1,6 @@
 {
   "id": "25h-data-insight-pipeline",
-  "title": "Data Insight Pipeline",
+  "title": "Data Pipeline",
   "act": "VI",
   "flags": [
     "core",
@@ -8,13 +8,12 @@
   ],
   "layout": "pipeline",
   "content": {
-    "headline": "Ask → Clean → Chart → Verify",
-    "body": "Daily Excel Copilot habit today; same discipline on Fabric / Power BI when org datasets go live — verify totals before the huddle slide.",
+    "headline": "Ask - Clean - Chart - Verify",
+    "body": "A simple four-step habit for Excel today and dashboards later.",
     "bullets": [
-      "Ask — e.g. trips by feeder this month",
-      "Clean — drop bad dates and duplicate outage IDs",
-      "Chart — pattern for team review",
-      "Verify — manual spot-sum before SE briefing"
+      "Ask a clear question",
+      "Clean bad rows",
+      "Chart - then verify"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "25j-findings-dashboard",
-  "title": "Findings to Dashboard",
+  "title": "Findings to KPI",
   "act": "VI",
   "flags": [
     "core",
@@ -8,7 +8,12 @@
   ],
   "layout": "data-findings",
   "content": {
-    "headline": "From Finding to Trackable KPI",
-    "body": "Good analysis ends in a metric leadership can watch — Power BI or Fabric — not a one-off answer buried in chat history."
+    "headline": "From Finding to KPI",
+    "body": "Turn one insight into a number leaders can track on a dashboard.",
+    "bullets": [
+      "State the finding",
+      "Show the proof",
+      "Name the next action"
+    ]
   }
 }

@@ -1,20 +1,18 @@
 {
   "id": "11-prompt-methods",
-  "title": "Prompt Methods",
+  "title": "Better Prompts",
   "act": "II",
   "flags": [
     "core"
   ],
   "layout": "prompt-methods",
   "content": {
-    "headline": "Five Levers for Engineering Deliverables",
-    "body": "Vague asks give generic HSE boilerplate. Name your role, asset, drawing or circular ref, and the table or note format your AE expects.",
+    "headline": "Five Ways to Write Better Prompts",
+    "body": "Add role, example, rules, and format. Quality goes up.",
     "bullets": [
-      "Direct — one question; fast, often shallow for BOQ checks",
-      "Role — civil trainee drafting bay clearance for SE review",
-      "Few-shot — paste one approved diary row or notice layout",
-      "Limits — no invented kV, lengths, or outage windows; mark [VERIFY]",
-      "Chain-of-thought — steps first for load calcs; you audit the maths"
+      "Say who you are",
+      "Give a short example",
+      "Set length and rules"
     ]
   }
 }

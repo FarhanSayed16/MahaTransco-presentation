@@ -1,18 +1,18 @@
 {
   "id": "22-hallucination-clinic",
-  "title": "Hallucination Clinic",
+  "title": "Wrong but Smooth",
   "act": "IV",
   "flags": [
     "core"
   ],
   "layout": "hallucination-clinic",
   "content": {
-    "headline": "False Confidence — When the Spec Sounds Perfect",
-    "body": "Models nail tone and miss ampacity, date windows, or clause numbers. Fluency triggers engineer false-confidence — your signature is on the diary and mail.",
+    "headline": "When AI Sounds Right but Is Wrong",
+    "body": "AI can write smooth text with wrong sizes, dates, or clause numbers. You check before you sign.",
     "bullets": [
-      "Red-team every table: ratings, bay IDs, safety sequence vs source",
-      "No page cite → higher risk than answer with manual section ref",
-      "AI accelerates draft zero — you are the checking engineer"
+      "Check every number",
+      "No source = higher risk",
+      "You own the final draft"
     ]
   }
 }

@@ -1,18 +1,18 @@
 {
   "id": "12-weak-vs-enterprise",
-  "title": "Weak vs Engineer-Grade",
+  "title": "Weak vs Strong",
   "act": "II",
   "flags": [
     "core"
   ],
   "layout": "compare",
   "content": {
-    "headline": "Weak Ask vs Engineer-Grade Prompt",
-    "body": "Same model, two outcomes. Structure turns a chat toy into a first draft that survives comparison with the single-line diagram and feeder register.",
+    "headline": "Weak Prompt vs Strong Prompt",
+    "body": "Same AI. Better structure. Better draft.",
     "bullets": [
-      "Weak: \"Write substation maintenance report\" → fluff",
-      "Strong: role + 220 kV bay + task + source drawing + table format",
-      "Pattern copies to Copilot in Word and Outlook — not only browser chat"
+      "Weak: Write about the outage",
+      "Strong: role + task + rules + format",
+      "You edit - then you sign"
     ]
   }
 }

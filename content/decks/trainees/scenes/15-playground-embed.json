@@ -1,6 +1,6 @@
 {
   "id": "15-playground-embed",
-  "title": "Prompt Playground",
+  "title": "Prompt Kit",
   "act": "III",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "playground",
   "content": {
-    "headline": "Copy-Paste Starters for Trainee Work",
-    "body": "Curated prompts: diaries, spec paraphrase, contractor chase-up, safety reminders, meeting MoM. Open playground — paste into IT-approved tool only.",
+    "headline": "Ready Prompts for Your Desk",
+    "body": "Copy starter prompts for diaries, mails, and notes. Use only approved tools.",
     "bullets": [
-      "Filter by civil vs electrical vs comms task",
-      "Copy block → paste → add your sanitised feeder/site context",
-      "Save winners to your playbook — ditch prompts that hallucinate quantities"
+      "Site diary",
+      "Mail follow-up",
+      "Safety reminder"
     ]
   }
 }

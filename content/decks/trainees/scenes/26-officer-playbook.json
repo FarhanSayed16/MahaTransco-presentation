@@ -1,6 +1,6 @@
 {
   "id": "26-officer-playbook",
-  "title": "Engineer Desk Playbook",
+  "title": "Engineer Playbook",
   "act": "V",
   "flags": [
     "core"
@@ -8,14 +8,14 @@
   "layout": "officer-playbook",
   "content": {
     "headline": "Engineer Desk Playbook",
-    "body": "Daily loop: tool × data class → structured prompt → verify on source → label media → escalate when restricted or when a forward smells wrong.",
+    "body": "Your daily loop in six short steps.",
     "bullets": [
-      "1. Tool — consumer vs Copilot vs Excel vs Fabric/Power BI",
-      "2. Classify paste — public, internal, confidential, classified",
-      "3. Prompt — role, task, bay/feeder, source, limits, format",
-      "4. Numbers — Ask → Clean → Chart → Verify",
-      "5. Facts & media — cite or check drawing; label synthetics",
-      "6. Never-upload + saved prompts; doubts → SE / IT"
+      "1. Pick the right tool",
+      "2. Check data level before paste",
+      "3. Use a clear prompt pattern",
+      "4. Ask - Clean - Chart - Verify",
+      "5. Check facts and label AI media",
+      "6. Save good prompts - escalate doubts"
     ]
   }
 }

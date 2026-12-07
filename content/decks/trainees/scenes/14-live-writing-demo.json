@@ -1,6 +1,6 @@
 {
   "id": "14-live-writing-demo",
-  "title": "Live Writing Demo",
+  "title": "Live Writing",
   "act": "III",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "live-writing",
   "content": {
-    "headline": "One Planned Outage → Four Channels",
-    "body": "Start from one sanctioned English outage block. Spin Marathi, Hindi, site WhatsApp, and X-length versions — edit facts; never retype from memory.",
+    "headline": "One Notice, Four Versions",
+    "body": "Start with one English notice. Make Marathi, Hindi, WhatsApp, and social versions fast.",
     "bullets": [
-      "Base case: planned shutdown — 220 kV line / bay — [VERIFY] windows",
-      "MR + HI citizen tone; WhatsApp under 40 words; social under char limit",
-      "Ask room: would you send the English version to your SE as-is?"
+      "Keep the same facts",
+      "Change only the format",
+      "You still approve the final text"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "25i-excel-analytics-lab",
-  "title": "Excel Analytics Lab",
+  "title": "Excel Lab",
   "act": "VI",
   "flags": [
     "core",
@@ -9,7 +9,12 @@
   ],
   "layout": "data-analytics-lab",
   "content": {
-    "headline": "Excel Lab — Dummy Feeder / Outage Sheet",
-    "body": "Hands-on: one analytics question, one chart, one Copilot prompt to steal. Sanitised table only — mirror verify habit on real work later."
+    "headline": "Excel Lab: Sample Outage Table",
+    "body": "Pick a question. See the chart. Copy a prompt for Excel Copilot. Training data only.",
+    "bullets": [
+      "Click a question",
+      "Read the chart",
+      "Copy the Excel prompt"
+    ]
   }
 }

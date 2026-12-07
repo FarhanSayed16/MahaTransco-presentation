@@ -1,6 +1,6 @@
 {
   "id": "25e-copilot-lab",
-  "title": "MAHATRANSCO Prompt Lab",
+  "title": "Copilot Lab",
   "act": "VI",
   "flags": [
     "core",
@@ -8,7 +8,12 @@
   ],
   "layout": "copilot-prompt",
   "content": {
-    "headline": "Lab: Upgrade a Site Report Prompt",
-    "body": "Copy sample prompt → approved Copilot → one follow-up. Use dummy outage / diary text only — never live restricted schedules or SCADA."
+    "headline": "Lab: Improve a Work Prompt",
+    "body": "Copy the sample. Open Copilot or ChatGPT. Use training text only.",
+    "bullets": [
+      "Copy sample prompt",
+      "Open the tool",
+      "Safe sample data only"
+    ]
   }
 }

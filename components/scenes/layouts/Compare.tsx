@@ -32,21 +32,21 @@ Draft a short guidance note for SDMs on rollout phases.
 Bulleted actions, most important first.`
 
 const STRONG_TRAINEE = `[ROLE]
-You help a junior MAHATRANSCO engineer draft clear desk notes.
+You help a junior MAHATRANSCO engineer write clear desk notes.
 
 [CONTEXT]
-Planned maintenance on a 220 kV bay may affect supply in selected areas tonight 22:00–02:00.
+Planned maintenance on a 220 kV bay tonight 22:00-02:00.
 
 [TASK]
-Draft a short readiness note for the shift engineer plus a 2-line citizen advisory (SE approval required).
+Draft a short readiness note for the shift engineer, plus 2 lines for citizens (SE must approve).
 
 [RULES]
 - Max 180 words
-- Calm, clear
-- Do not invent feeder names or phone numbers — mark unknowns as [VERIFY]
+- Calm and clear
+- Do not invent feeder names or phone numbers - mark gaps as [VERIFY]
 
 [FORMAT]
-Internal note headings + 2-sentence citizen line.`
+Short note headings + 2 citizen lines`
 
 export function Compare({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   const { deck } = useDeck()
@@ -93,7 +93,7 @@ export function Compare({ scene }: { scene: z.infer<typeof SceneSchema> }) {
             <p className="font-mono text-xs mb-2 bg-surface-muted p-2.5 rounded-lg">
               &ldquo;{WEAK}&rdquo;
             </p>
-            <p className="text-sm text-ink-muted">Result: vague essay — nobody would sign it.</p>
+            <p className="text-sm text-ink-muted">Result: vague essay - nobody would sign it.</p>
           </div>
           <div className="bg-good/5 border-2 border-good/30 p-4 rounded-xl">
             <div className="flex items-center gap-2 mb-2">

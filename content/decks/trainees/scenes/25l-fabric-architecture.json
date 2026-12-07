@@ -1,6 +1,6 @@
 {
   "id": "25l-fabric-architecture",
-  "title": "Fabric Architecture",
+  "title": "Fabric Map",
   "act": "VI",
   "flags": [
     "core",
@@ -8,7 +8,12 @@
   ],
   "layout": "fabric-architecture",
   "content": {
-    "headline": "OneLake → Prepare → Power BI → Copilot",
-    "body": "Single storage spine, Fabric workloads clean and model, Power BI visualises, Copilot narrates on what governance allows — know the map before your first enterprise dashboard demo."
+    "headline": "How Fabric Fits Together",
+    "body": "Trusted data in. Clean tables. Dashboards out. Then ask in plain words.",
+    "bullets": [
+      "OneLake stores data",
+      "Pipelines refresh it",
+      "Power BI + Copilot show it"
+    ]
   }
 }

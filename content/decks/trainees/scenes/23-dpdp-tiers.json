@@ -1,6 +1,6 @@
 {
   "id": "23-dpdp-tiers",
-  "title": "DPDP Tiers",
+  "title": "Data Levels",
   "act": "IV",
   "flags": [
     "core",
@@ -8,14 +8,12 @@
   ],
   "layout": "dpdp-tiers",
   "content": {
-    "headline": "Classify Utility Data Before the Paste",
-    "body": "Free online AI is a public street. DPDP + grid discipline: tier first, tool second — same rule on personal phone and project laptop.",
+    "headline": "Check Data Level First",
+    "body": "Sort the data. Then pick the tool. Free AI is like an open street.",
     "bullets": [
-      "Never: SCADA exports, unreleased outage schedules, bid eval sheets, Aadhaar-linked contractor KYC",
-      "Public — gazette, press note → consumer AI usually OK",
-      "Internal — memos, drafts → enterprise Copilot / IT-assigned path",
-      "Confidential grid / citizen PII → on-prem only",
-      "Classified → no internet-connected AI"
+      "Public - usually OK",
+      "Internal - office AI only",
+      "Secret - do not paste"
     ]
   }
 }

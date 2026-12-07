@@ -7,14 +7,12 @@
   ],
   "layout": "checklist",
   "content": {
-    "headline": "M365 Copilot — Same Grid Discipline",
-    "body": "Tenant Copilot is not a bypass for DPDP tiers or deepfake hygiene. Project laptops and SharePoint paths still carry MAHATRANSCO accountability.",
+    "headline": "Copilot and Security",
+    "body": "Office Copilot still follows permissions. Do not paste secret data into free chat.",
     "bullets": [
-      "Use only IT-approved Copilot and data connections",
-      "Never route protection studies, SCADA dumps, or PII through unapproved AI",
-      "Drill on sanitised outage / progress samples in training",
-      "Check units, sums, and summary claims before briefing",
-      "Unsigned drawing rule applies to unsigned AI mail"
+      "Permissions still apply",
+      "Never-upload list stays",
+      "Ask IT when unsure"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "20a-threat-comms",
-  "title": "Fake Channels",
+  "title": "Fake Messages",
   "act": "III",
   "flags": [
     "optional",
@@ -9,12 +9,12 @@
   ],
   "layout": "threat-comms",
   "content": {
-    "headline": "How Hoaxes Ride Site and Personal Chats",
-    "body": "Optional lab. Synthetic media arrives with pressure — gang forward, look-alike domain, spoofed SE name. Training examples; verify on saved numbers.",
+    "headline": "How Fake Messages Spread",
+    "body": "Pressure plus forward equals risk. Check the sender and the channel.",
     "bullets": [
-      "\"Forward to all gangs\" + emotional urgency = stop",
-      "Match sender to official mahatransco.in / known mobile — not display name",
-      "Never \"confirm\" by replying inside the suspicious thread"
+      "Urgent tone is a warning",
+      "Match official contacts",
+      "Training samples only"
     ]
   }
 }

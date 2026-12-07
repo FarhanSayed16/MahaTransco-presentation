@@ -1,19 +1,18 @@
 {
   "id": "04-ai-not-app",
-  "title": "Tool Selection",
+  "title": "Pick the Right Tool",
   "act": "I",
   "flags": [
     "core"
   ],
   "layout": "concept",
   "content": {
-    "headline": "Pick the Tool Under Engineering Constraints",
-    "body": "One chat app cannot replace spec search, signed reports, or KPI dashboards. Match the job — and the data class — before you paste a feeder list or tender clause.",
+    "headline": "Pick the Right Tool",
+    "body": "One chat app cannot do every job. Match the tool to the work.",
     "bullets": [
-      "Drafts & translation → ChatGPT, Claude, Copilot — sanitised text only",
-      "Standards & circulars with cites → Perplexity, NotebookLM on public PDFs",
-      "Desk numbers → Excel + Copilot on IT-approved or dummy tables",
-      "Org KPIs → Power BI / Fabric when connected — never consumer chat for live grid"
+      "Writing - ChatGPT, Claude, Copilot",
+      "Long PDFs - NotebookLM",
+      "Charts - Excel / Power BI"
     ]
   }
 }

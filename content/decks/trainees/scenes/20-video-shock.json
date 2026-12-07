@@ -1,6 +1,6 @@
 {
   "id": "20-video-shock",
-  "title": "Live AI Video Demo",
+  "title": "AI Video",
   "act": "III",
   "flags": [
     "core",
@@ -9,7 +9,12 @@
   ],
   "layout": "video-shock",
   "content": {
-    "headline": "One Headshot → Scripted \"Official\" Clip",
-    "body": "Single photo plus short script yields a talking face. Trainer demo only — then discuss why site WhatsApp treats urgency as a vulnerability."
+    "headline": "Photo to Talking Video",
+    "body": "One photo plus a short script can make a face talk. Demo only. Then talk about WhatsApp risk.",
+    "bullets": [
+      "Useful for training",
+      "Easy to misuse",
+      "Verify before you trust"
+    ]
   }
 }

@@ -8,12 +8,12 @@
   ],
   "layout": "token-lab",
   "content": {
-    "headline": "Why Your Full Spec Paste Gets Truncated",
-    "body": "Models meter context in tokens — not pages. Marathi safety bullets and mixed EN/MR field notes burn window faster than English-only boilerplate.",
+    "headline": "Why Long Pastes Fail",
+    "body": "AI reads small pieces of text. Long files get cut. Hindi and Marathi often use more space.",
     "bullets": [
-      "Compare token count: one outage line in EN vs MR vs HI",
-      "Long BOQ + drawing notes → middle clauses get lost — use RAG upload",
-      "Field docs: attach manual, ask with section cite — do not mega-paste"
+      "Try a short English line",
+      "Try the same in Marathi",
+      "Big PDF? Use NotebookLM, not full paste"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "25f-copilot-office-map",
-  "title": "Copilot across Microsoft 365",
+  "title": "Copilot Map",
   "act": "VI",
   "flags": [
     "core",
@@ -8,7 +8,12 @@
   ],
   "layout": "copilot-office-map",
   "content": {
-    "headline": "Copilot on the Apps You Already Open",
-    "body": "Word for diary narrative, Outlook for contractor thread, Excel for feeder table questions, Teams for MoM — rollout and licence dictate what appears on your laptop."
+    "headline": "Copilot Across Office Apps",
+    "body": "Click each app. See what helps - and what to avoid.",
+    "bullets": [
+      "Word and Outlook drafts",
+      "Excel questions",
+      "Teams meeting notes"
+    ]
   }
 }

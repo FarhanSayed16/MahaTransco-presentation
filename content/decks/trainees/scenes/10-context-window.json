@@ -1,6 +1,6 @@
 {
   "id": "10-context-window",
-  "title": "Context Window Meter",
+  "title": "Chat Limit",
   "act": "II",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "concept",
   "content": {
-    "headline": "Context Window — When One Chat Is Not Enough",
-    "body": "Optional depth. Even large windows drop details in the middle of a 200-page spec. Engineer habit: chunk by section or RAG — then spot-check the cited page.",
+    "headline": "One Chat Has a Limit",
+    "body": "When the chat gets too long, early details can drop.",
     "bullets": [
-      "Short window — fine for a 40-word WhatsApp or mail polish",
-      "Large window — still blind trust fails on table row 847",
-      "Signed reports: never ship from a single unverified full paste"
+      "Keep chats focused",
+      "Start a new chat for a new job",
+      "Use RAG for long manuals"
     ]
   }
 }

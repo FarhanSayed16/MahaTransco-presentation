@@ -1,20 +1,18 @@
 {
   "id": "24-it-rules",
-  "title": "IT Rules",
+  "title": "AI Media Rules",
   "act": "IV",
   "flags": [
     "core"
   ],
   "layout": "it-rules",
   "content": {
-    "headline": "Label Synthetic Photos, Audio, and Video",
-    "body": "IT Rules and IndiaAI practice: computer-generated media needs visible origin before project groups, training channels, or contractor threads see it.",
+    "headline": "Rules for AI Photos and Video",
+    "body": "If you make AI media, label it. Do not spread unchecked clips.",
     "bullets": [
-      "On-image or caption label for AI-altered field or equipment shots",
-      "File name or metadata tag when platform allows",
-      "Do not amplify unverified viral clips — label what your team generates",
-      "Sensitive citizen or colleague likeness → human review before publish",
-      "Deepfake reports: escalate IT / cyber — avoid public flame wars in gang chat"
+      "Keep the AI label",
+      "Do not forward unknowns",
+      "Escalate if it looks harmful"
     ]
   }
 }

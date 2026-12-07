@@ -1,18 +1,18 @@
 {
   "id": "03-pillars",
-  "title": "Three Pillars",
+  "title": "Three Habits",
   "act": "I",
   "flags": [
     "core"
   ],
   "layout": "pipeline",
   "content": {
-    "headline": "Classify · Prompt · Verify",
-    "body": "Every MAHATRANSCO AI workflow stands on three pillars. Skip one and you risk grid data leakage or a signed note with invented MW.",
+    "headline": "Three Simple Habits",
+    "body": "Remember these three words every time you open AI.",
     "bullets": [
-      "Classify — public circular vs internal memo vs SCADA — then pick the tool",
-      "Prompt — engineer context: bay, feeder, drawing ref, output format",
-      "Verify — cross-check figures, clauses, and safety lines on source files"
+      "Classify - is this data safe to paste?",
+      "Prompt - say role, task, and format",
+      "Verify - check numbers before you send"
     ]
   }
 }
