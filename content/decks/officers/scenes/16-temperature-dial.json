@@ -1,0 +1,18 @@
+{
+  "id": "16-temperature-dial",
+  "title": "Temperature Dial",
+  "act": "III",
+  "flags": [
+    "core"
+  ],
+  "layout": "temperature-dial",
+  "content": {
+    "headline": "How Creative Should AI Be?",
+    "body": "Keep it low for official letters and facts. Raise it slightly for campaigns and brainstorming. Never high for numbers, legal text, or citizen names.",
+    "bullets": [
+      "0.1 — steady, factual — best for government letters",
+      "0.7 — more creative — campaigns and brainstorming",
+      "1.0+ — unpredictable — avoid for official work"
+    ]
+  }
+}

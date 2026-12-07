@@ -9,10 +9,12 @@ import toolsData from "@/content/tools.json"
 import { ThumbsDown, ThumbsUp } from "lucide-react"
 import { SceneIconBadge } from "@/components/visuals/SceneIcon"
 import { LlmSlmSplit } from "@/components/visuals/diagrams/LlmSlmSplit"
+import { useDeck } from "@/lib/deck/DeckContext"
 
-const WEAK = "Write a letter about land records."
+const WEAK_OFFICER = "Write a letter about land records."
+const WEAK_TRAINEE = "Write a letter about the outage."
 
-const STRONG = `[ROLE]
+const STRONG_OFFICER = `[ROLE]
 You help a District Magistrate with clear official notes.
 
 [CONTEXT]
@@ -29,10 +31,30 @@ Draft a short guidance note for SDMs on rollout phases.
 [FORMAT]
 Bulleted actions, most important first.`
 
+const STRONG_TRAINEE = `[ROLE]
+You help a junior MAHATRANSCO engineer draft clear desk notes.
+
+[CONTEXT]
+Planned maintenance on a 220 kV bay may affect supply in selected areas tonight 22:00–02:00.
+
+[TASK]
+Draft a short readiness note for the shift engineer plus a 2-line citizen advisory (SE approval required).
+
+[RULES]
+- Max 180 words
+- Calm, clear
+- Do not invent feeder names or phone numbers — mark unknowns as [VERIFY]
+
+[FORMAT]
+Internal note headings + 2-sentence citizen line.`
+
 export function Compare({ scene }: { scene: z.infer<typeof SceneSchema> }) {
+  const { deck } = useDeck()
   const isLlmSlm = scene.id === "07-llm-vs-slm"
   const isWeakStrong = scene.id === "12-weak-vs-enterprise"
   const [showStrong, setShowStrong] = React.useState(false)
+  const WEAK = deck === "trainees" ? WEAK_TRAINEE : WEAK_OFFICER
+  const STRONG = deck === "trainees" ? STRONG_TRAINEE : STRONG_OFFICER
 
   if (isLlmSlm) {
     return (

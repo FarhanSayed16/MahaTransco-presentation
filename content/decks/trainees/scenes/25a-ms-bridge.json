@@ -1,0 +1,16 @@
+{
+  "id": "25a-ms-bridge",
+  "title": "From GenAI to Copilot",
+  "act": "VI",
+  "flags": ["core"],
+  "layout": "concept",
+  "content": {
+    "headline": "From ChatGPT at Home to Copilot at Work",
+    "body": "Personal GenAI is your sandbox. When IT enables it, Copilot is the day-one workplace stack inside Word, Outlook, Excel — with permissions and audit rules.",
+    "bullets": [
+      "Consumer chat — try wording; not for restricted grid paste",
+      "Work Copilot — drafts inside apps you already use on project laptops",
+      "Same engineer habits: classify data, prompt clearly, verify numbers"
+    ]
+  }
+}

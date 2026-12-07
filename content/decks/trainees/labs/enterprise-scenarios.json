@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bay-clearance",
+    "title": "Bay Clearance Note",
+    "role": "Junior electrical engineer supporting the circle maintenance desk at a state transmission utility",
+    "context": "A 220 kV bay is scheduled for planned maintenance tonight 22:00–02:00 IST. Field teams need a short readiness note for the control room. Hospitals and critical loads are being informed via circle offices. Wrong timings are already circulating on WhatsApp.",
+    "task": "Draft a concise internal readiness note for the shift engineer and a 2-line citizen advisory line that field staff can share only after SE approval.",
+    "constraints": "Under 180 words. Calm tone. No invented feeder names or phone numbers. Mark unknowns as [VERIFY]. Do not invent outage statistics.",
+    "format": "Internal note: What / When / Why / Field checklist (3 bullets) / Citizen line (2 sentences) / Official update source."
+  },
+  {
+    "id": "site-diary",
+    "title": "Site Diary Summary",
+    "role": "Civil trainee engineer writing the daily site diary for a tower foundation package",
+    "context": "Today: excavation completed for two locations, concrete pour delayed 3 hours due to rain, one safety observation on PPE near the crane. Package target is still this week. This is training data — no real package IDs.",
+    "task": "Draft a clear site-diary summary for the AE / site-in-charge, plus three follow-up actions for tomorrow.",
+    "constraints": "Max 220 words. Plain engineering English. No invented quantities or vendor names. Mark unknowns as [VERIFY].",
+    "format": "Headings: Work done / Delays / Safety / Tomorrow actions (bullets)."
+  },
+  {
+    "id": "load-shedding",
+    "title": "Outage Advisory Draft",
+    "role": "Trainee supporting public information coordination with DISCOM field offices",
+    "context": "Planned maintenance on a 220 kV bay may cause supply interruptions in selected areas tonight between 22:00 and 02:00 IST. Rumours with wrong timings are circulating on WhatsApp.",
+    "task": "Draft a citizen-facing advisory suitable for website and official WhatsApp broadcast. Stress official channels only.",
+    "constraints": "Under 180 words. Calm tone. No invented feeder names or phone numbers. Include [VERIFY] for missing facts.",
+    "format": "Short paragraphs: What / When / Why / What citizens should do / Official update source."
+  },
+  {
+    "id": "boq-clarify",
+    "title": "BOQ Clarification Mail",
+    "role": "Junior engineer helping the tender desk with a clarification reply",
+    "context": "A bidder asked whether temporary approach road items are included in the quoted BOQ for a foundation package. Answer must stay within published tender language. Training example only.",
+    "task": "Draft a short clarification email to the bidder that points them to the relevant BOQ section placeholders and does not invent commercial terms.",
+    "constraints": "Under 120 words. Formal. No new rates. Use [VERIFY] / [SECTION] placeholders. Do not award or prefer any bidder.",
+    "format": "Subject + 3 short paragraphs + closing."
+  }
+]

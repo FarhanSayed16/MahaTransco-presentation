@@ -1,0 +1,19 @@
+{
+  "id": "10-context-window",
+  "title": "Context Window Meter",
+  "act": "II",
+  "flags": [
+    "core",
+    "optional"
+  ],
+  "layout": "concept",
+  "content": {
+    "headline": "How Much Can AI Read at Once?",
+    "body": "Every chat has a limit. For long files, tools that search your upload work better than pasting everything.",
+    "bullets": [
+      "Small window — fine for memos and short letters",
+      "Large window — still easy to miss details in the middle",
+      "Always spot-check; never trust a full blind paste"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "03-pillars",
+  "title": "Three Pillars",
+  "act": "I",
+  "flags": [
+    "core"
+  ],
+  "layout": "pipeline",
+  "content": {
+    "headline": "Three Things to Remember Today",
+    "body": "Safe government AI needs three habits. Skip one and risk goes up.",
+    "bullets": [
+      "Right tool — match the AI to the job",
+      "Clear prompts — keep answers on track",
+      "Follow the rules — DPDP Act 2023 and IT Rules"
+    ]
+  }
+}

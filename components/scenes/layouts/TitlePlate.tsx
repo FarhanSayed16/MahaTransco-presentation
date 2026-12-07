@@ -8,9 +8,11 @@ import QRCode from "react-qr-code"
 import { useLiveSiteUrl } from "@/lib/site/useLiveSiteUrl"
 import { liveSiteDisplayHost } from "@/lib/site/liveUrl"
 import { PresenterCue } from "@/components/presenter/PresenterCue"
+import { useDeck } from "@/lib/deck/DeckContext"
 
 export function TitlePlate({ scene }: { scene: z.infer<typeof SceneSchema> }) {
-  const liveUrl = useLiveSiteUrl("/")
+  const { joinPath } = useDeck()
+  const liveUrl = useLiveSiteUrl(joinPath === "/" ? "" : joinPath)
   const host = liveSiteDisplayHost(liveUrl)
 
   return (

@@ -1,0 +1,19 @@
+{
+  "id": "27-resource-pack",
+  "title": "Resource Pack",
+  "act": "V",
+  "flags": [
+    "core"
+  ],
+  "layout": "resource-pack",
+  "content": {
+    "headline": "Trainee Handout & Toolkit",
+    "body": "Take-home pack: one-page guide, never-upload list, Copilot prompt pattern, data checklist, Fabric summary — sized for your trainee folder or phone.",
+    "bullets": [
+      "Trainee one-pager — GenAI, Copilot, privacy, site-group hygiene",
+      "Never-upload list + Engineer Desk Playbook",
+      "Copilot pattern and Ask → Clean → Chart → Verify",
+      "Fabric path — store → prepare → Power BI → Copilot (when enabled)"
+    ]
+  }
+}

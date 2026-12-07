@@ -1,0 +1,19 @@
+{
+  "id": "15-playground-embed",
+  "title": "Prompt Playground",
+  "act": "III",
+  "flags": [
+    "core",
+    "lab"
+  ],
+  "layout": "playground",
+  "content": {
+    "headline": "Prompts for Trainee Toolkits",
+    "body": "Ready prompts for site diaries, spec lookups, translations, meeting notes, contractor mails, and safety reminders. Copy into your approved AI tool.",
+    "bullets": [
+      "Browse by category",
+      "Copy, then open ChatGPT, Claude, or Perplexity",
+      "Save what works for your division and project phase"
+    ]
+  }
+}

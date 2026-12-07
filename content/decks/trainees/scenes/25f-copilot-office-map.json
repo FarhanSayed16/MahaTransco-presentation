@@ -1,0 +1,11 @@
+{
+  "id": "25f-copilot-office-map",
+  "title": "Copilot across Microsoft 365",
+  "act": "VI",
+  "flags": ["core", "wow"],
+  "layout": "copilot-office-map",
+  "content": {
+    "headline": "Copilot Where You Already Work",
+    "body": "Tap each app for trainee-friendly uses: diary in Word, mail in Outlook, tables in Excel. What appears depends on licence and IT rollout."
+  }
+}

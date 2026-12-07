@@ -1,0 +1,19 @@
+{
+  "id": "25-deepfake-drill",
+  "title": "Deepfake Drill",
+  "act": "IV",
+  "flags": ["core", "lab"],
+  "layout": "deepfake-drill",
+  "content": {
+    "headline": "Six Steps for Deepfakes",
+    "body": "Fake voice notes, emails, and viral videos target officers. You are often the first checker. Use these six steps.",
+    "bullets": [
+      "PAUSE — do not forward on impulse",
+      "SOURCE — official channel or anonymous chain?",
+      "INSPECT — lip-sync, glitches, odd audio",
+      "SEARCH — reverse search; check official sites",
+      "VERIFY — call control room or PIO on a trusted line",
+      "ESCALATE — send to IT or cyber cell; do not debunk publicly first"
+    ]
+  }
+}

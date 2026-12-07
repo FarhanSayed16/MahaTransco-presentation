@@ -1,0 +1,11 @@
+{
+  "id": "25j-findings-dashboard",
+  "title": "Findings to Dashboard",
+  "act": "VI",
+  "flags": ["core", "wow"],
+  "layout": "data-findings",
+  "content": {
+    "headline": "From Your Finding to a Trackable KPI",
+    "body": "Good analysis ends with evidence, action items, and metrics your division can watch in Power BI or Fabric — not just a one-off chat answer."
+  }
+}

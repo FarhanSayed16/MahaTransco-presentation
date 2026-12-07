@@ -1,0 +1,17 @@
+{
+  "id": "25b-meet-copilot",
+  "title": "Meet Microsoft Copilot",
+  "act": "VI",
+  "flags": ["core"],
+  "layout": "concept",
+  "content": {
+    "headline": "Meet Microsoft Copilot",
+    "body": "Copilot is generative AI inside Microsoft 365. IT controls licence, which sites it sees, and what you may attach — treat it like any official system.",
+    "bullets": [
+      "Personal Copilot chat — general answers; no automatic project file access",
+      "Work Copilot — can use files you are already allowed to open",
+      "It summarises and drafts — you decide what leaves your desk",
+      "Verify MW, dates, and names before mail or report goes out"
+    ]
+  }
+}

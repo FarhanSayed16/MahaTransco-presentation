@@ -1,0 +1,17 @@
+{
+  "id": "25k-fabric-intro",
+  "title": "What is Microsoft Fabric",
+  "act": "VI",
+  "flags": ["core"],
+  "layout": "concept",
+  "content": {
+    "headline": "What Is Microsoft Fabric?",
+    "body": "Fabric is the shared data layer behind trusted charts — store, clean, and publish datasets your teams reuse. Day-one for you: Excel; day-one for the org when enabled: Fabric + Power BI + Copilot on approved data.",
+    "bullets": [
+      "Excel — your desk samples and quick analytics",
+      "Fabric — organisation-wide trusted tables and pipelines",
+      "Power BI — dashboards for outages, progress, or KPIs",
+      "Copilot — questions on approved data when IT switches it on"
+    ]
+  }
+}

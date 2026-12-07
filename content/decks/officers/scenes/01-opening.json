@@ -1,0 +1,19 @@
+{
+  "id": "01-opening",
+  "title": "AI as a Digital Assistant",
+  "act": "I",
+  "flags": [
+    "core"
+  ],
+  "layout": "title",
+  "content": {
+    "headline": "AI as Your Digital Assistant",
+    "body": "Welcome, MAHATRANSCO officers. Today: generative AI, Copilot in Office, simple charts, and what Microsoft Fabric is for.",
+    "bullets": [
+      "Use GenAI safely at your desk",
+      "Copilot for everyday office work",
+      "Charts and Fabric — with security rules"
+    ],
+    "speaker": "Akshay Ridlan"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "22-hallucination-clinic",
+  "title": "Hallucination Clinic",
+  "act": "IV",
+  "flags": [
+    "core"
+  ],
+  "layout": "hallucination-clinic",
+  "content": {
+    "headline": "When the Draft Sounds Right but Is Wrong",
+    "body": "AI can write smooth technical text with wrong ratings, dates, or clause numbers. You sign the site diary and the mail — check against source drawings and OLMS.",
+    "bullets": [
+      "Cross-check figures, equipment names, and safety steps with your files",
+      "Answers without a page cite are riskier than answers with one",
+      "Human engineer approves — AI only accelerates the first draft"
+    ]
+  }
+}

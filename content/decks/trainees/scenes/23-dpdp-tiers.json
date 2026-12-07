@@ -1,0 +1,21 @@
+{
+  "id": "23-dpdp-tiers",
+  "title": "DPDP Tiers",
+  "act": "IV",
+  "flags": [
+    "core",
+    "lab"
+  ],
+  "layout": "dpdp-tiers",
+  "content": {
+    "headline": "Classify the Data, Then Open the Tool",
+    "body": "Treat free online AI like shouting across a public road. Before you paste: would you be OK if this text showed up on the open internet tomorrow?",
+    "bullets": [
+      "Never paste: employee IDs, SCADA exports, unpublished outage lists, tender internals, or contractor bank KYC",
+      "Public data — approved online AI is usually OK",
+      "Internal data — enterprise Copilot or tools IT assigns",
+      "Confidential grid or security data — on-premises AI only",
+      "Classified — no internet-connected AI"
+    ]
+  }
+}

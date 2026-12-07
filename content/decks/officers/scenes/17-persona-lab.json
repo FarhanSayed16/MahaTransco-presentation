@@ -1,0 +1,19 @@
+{
+  "id": "17-persona-lab",
+  "title": "DM Executive Desk Persona",
+  "act": "III",
+  "flags": [
+    "core",
+    "lab"
+  ],
+  "layout": "persona-lab",
+  "content": {
+    "headline": "Set Up Your AI Assistant",
+    "body": "Set tone and safety rules once. Every new chat starts with the same guardrails.",
+    "bullets": [
+      "In Google AI Studio: New Prompt → System Instructions",
+      "Formal tone; mark unverified facts [VERIFY]; no made-up numbers",
+      "Low temperature (~0.15); save your profile for reuse"
+    ]
+  }
+}

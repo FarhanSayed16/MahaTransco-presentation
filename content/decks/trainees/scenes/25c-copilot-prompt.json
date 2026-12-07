@@ -1,0 +1,11 @@
+{
+  "id": "25c-copilot-prompt",
+  "title": "Copilot Prompt Framework",
+  "act": "VI",
+  "flags": ["core", "lab"],
+  "layout": "copilot-prompt",
+  "content": {
+    "headline": "Engineer Prompt Pattern for Copilot",
+    "body": "Who you are · What you need · Background (feeder, bay, date) · Trusted source · Limits · Format. Same pattern as ChatGPT — now inside Office."
+  }
+}

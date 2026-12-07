@@ -1,0 +1,19 @@
+{
+  "id": "09-token-lab",
+  "title": "Token Lab",
+  "act": "II",
+  "flags": [
+    "core",
+    "lab"
+  ],
+  "layout": "token-lab",
+  "content": {
+    "headline": "How AI Reads Text",
+    "body": "AI reads small chunks called tokens, not whole words. Hindi and Marathi often use 2–3× more tokens than English for the same sentence.",
+    "bullets": [
+      "Try one line in English, Hindi, then Marathi",
+      "Context window = how much the chat can hold at once",
+      "Big file? Use RAG (search your upload first) — e.g. NotebookLM"
+    ]
+  }
+}

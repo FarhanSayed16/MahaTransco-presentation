@@ -1,0 +1,19 @@
+{
+  "id": "18-image",
+  "title": "Instant Image",
+  "act": "III",
+  "flags": [
+    "core",
+    "wow"
+  ],
+  "layout": "image-generation",
+  "content": {
+    "headline": "Is This Photo Real?",
+    "body": "AI can make a realistic image in seconds from a short description. Good for draft art — also easy to misuse. Always verify before you trust.",
+    "bullets": [
+      "Would you believe this was a real photo?",
+      "Demo: infrastructure or relief scene (no real officer face)",
+      "Gemini, Midjourney, or ChatGPT Images — human approval before publish"
+    ]
+  }
+}

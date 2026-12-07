@@ -1,0 +1,20 @@
+{
+  "id": "13-enterprise-builder",
+  "title": "Enterprise Prompt Builder",
+  "act": "III",
+  "flags": [
+    "core",
+    "wow",
+    "lab"
+  ],
+  "layout": "enterprise-builder",
+  "content": {
+    "headline": "Build a Prompt for Your Desk",
+    "body": "Fill five boxes: Role, Context, Task, Limits, Format. Copy into ChatGPT, Claude, or approved Copilot.",
+    "bullets": [
+      "Try: outage note, site diary, BOQ language check, safety toolbox talk, feeder loading summary",
+      "Tight limits: no fake ratings, cite only what you pasted",
+      "AI drafts — you and your reporting officer verify before issue"
+    ]
+  }
+}

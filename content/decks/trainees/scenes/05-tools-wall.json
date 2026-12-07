@@ -1,0 +1,19 @@
+{
+  "id": "05-tools-wall",
+  "title": "Tools Wall",
+  "act": "I",
+  "flags": [
+    "core"
+  ],
+  "layout": "tools-wall",
+  "content": {
+    "headline": "AI Tools — Engineer Quick Map",
+    "body": "Which tool fits which job — and what never goes into a free chat. Click a tool for MAHATRANSCO-style examples: outages, substations, site notes.",
+    "bullets": [
+      "Writing → ChatGPT, Claude — daily reports and mails",
+      "Research → Perplexity, NotebookLM — specs and long PDFs",
+      "Media → image/voice/video tools — demos only; verify always",
+      "Slides and notes → Gamma, Notion AI — training decks, handouts"
+    ]
+  }
+}

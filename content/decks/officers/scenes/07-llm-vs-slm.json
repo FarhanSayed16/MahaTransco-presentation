@@ -1,0 +1,18 @@
+{
+  "id": "07-llm-vs-slm",
+  "title": "LLM vs SLM",
+  "act": "II",
+  "flags": [
+    "core"
+  ],
+  "layout": "compare",
+  "content": {
+    "headline": "Cloud AI vs Local AI — Where Does Data Go?",
+    "body": "Security comes first. Check how sensitive the data is, then pick the tool.",
+    "bullets": [
+      "Cloud AI — powerful; your text goes to a server outside your office",
+      "Local AI — runs on your PC; sensitive files stay in-house",
+      "Check how sensitive the data is, then pick the tool"
+    ]
+  }
+}

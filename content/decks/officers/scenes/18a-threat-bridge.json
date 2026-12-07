@@ -1,0 +1,16 @@
+{
+  "id": "18a-threat-bridge",
+  "title": "Threat Bridge",
+  "act": "III",
+  "flags": ["optional", "shock"],
+  "layout": "concept",
+  "content": {
+    "headline": "Same Tools. Different Intent.",
+    "body": "The same AI that helps you draft can fake images, voice, video, and messages. Know the signs and verify.",
+    "bullets": [
+      "Helpful use and misuse use the same apps",
+      "Senior officers are targets and first checkers",
+      "Fake photo, fake video, fake WhatsApp or email"
+    ]
+  }
+}

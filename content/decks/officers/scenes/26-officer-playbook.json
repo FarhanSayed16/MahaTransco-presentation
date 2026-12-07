@@ -1,0 +1,21 @@
+{
+  "id": "26-officer-playbook",
+  "title": "Officer OS Playbook",
+  "act": "V",
+  "flags": [
+    "core"
+  ],
+  "layout": "officer-playbook",
+  "content": {
+    "headline": "Your Daily AI Playbook",
+    "body": "Pick the tool, check the data, prompt clearly, verify, then act — including Copilot when your office has it.",
+    "bullets": [
+      "1. Right tool — GenAI, Copilot, Excel, or Power BI/Fabric",
+      "2. Classify data before you paste anything",
+      "3. Prompt — role, task, context, source, limits, format",
+      "4. For numbers — ask, clean, chart, verify on approved samples",
+      "5. Check facts; label AI-made content when rules require it",
+      "6. Save good prompts; never put restricted data in unapproved AI"
+    ]
+  }
+}

@@ -3,15 +3,19 @@
 import * as React from "react"
 import { z } from "zod"
 import { SceneSchema } from "@/lib/content/schemas"
-import lab from "@/content/labs/copilot-prompt.json"
+import officerLab from "@/content/decks/officers/labs/copilot-prompt.json"
+import traineeLab from "@/content/decks/trainees/labs/copilot-prompt.json"
 import { Button } from "@/components/ui/Button"
 import { openInTool } from "@/lib/tools/openInTool"
 import toolsData from "@/content/tools.json"
 import { Copy, Sparkles } from "lucide-react"
 import { SceneIconBadge } from "@/components/visuals/SceneIcon"
 import { PresenterCue } from "@/components/presenter/PresenterCue"
+import { useDeck } from "@/lib/deck/DeckContext"
 
 export function CopilotPromptLab({ scene }: { scene: z.infer<typeof SceneSchema> }) {
+  const { deck } = useDeck()
+  const lab = deck === "trainees" ? traineeLab : officerLab
   const [copied, setCopied] = React.useState(false)
   const tools = toolsData as Array<{ id: string; name: string; url: string; category: string }>
   const assembled = lab.fields.map((f) => `${f.label}: ${f.value}`).join("\n\n")

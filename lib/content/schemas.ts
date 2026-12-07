@@ -60,6 +60,9 @@ export const MetaSchema = z.object({
   profiles: z.array(z.number()),
   /** Production URL for QR codes. Example: https://your-app.vercel.app */
   liveUrl: z.string().optional(),
+  /** Path for this deck on the live site, e.g. "/" or "/trainees" */
+  basePath: z.string().optional(),
+  audience: z.enum(["officers", "trainees"]).optional(),
   brandPaths: z.object({
     logo: z.string(),
   }).optional(),

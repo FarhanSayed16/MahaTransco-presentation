@@ -1,0 +1,19 @@
+{
+  "id": "04-ai-not-app",
+  "title": "AI is not one app",
+  "act": "I",
+  "flags": [
+    "core"
+  ],
+  "layout": "concept",
+  "content": {
+    "headline": "AI Is Not One App",
+    "body": "One app cannot do everything. Writing, images, video, and research often need different tools. ChatGPT is useful — not always the right one.",
+    "bullets": [
+      "Writing → ChatGPT, Claude, Gemini",
+      "Research with sources → Perplexity",
+      "Long documents → NotebookLM",
+      "Images, video, voice → Midjourney/Gemini, Runway, HeyGen, ElevenLabs"
+    ]
+  }
+}

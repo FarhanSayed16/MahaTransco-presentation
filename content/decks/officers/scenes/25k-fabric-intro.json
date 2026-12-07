@@ -1,0 +1,17 @@
+{
+  "id": "25k-fabric-intro",
+  "title": "What is Microsoft Fabric",
+  "act": "VI",
+  "flags": ["core"],
+  "layout": "concept",
+  "content": {
+    "headline": "What Is Microsoft Fabric?",
+    "body": "Fabric is Microsoft's platform to store, clean, and share trusted data — then show it in charts for decisions.",
+    "bullets": [
+      "Excel — samples and quick desk work",
+      "Fabric — shared, trusted data for the organisation",
+      "Power BI — dashboards and trends on top",
+      "Copilot — ask questions on approved data when IT turns it on"
+    ]
+  }
+}

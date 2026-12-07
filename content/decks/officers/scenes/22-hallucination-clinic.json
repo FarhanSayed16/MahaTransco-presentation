@@ -1,0 +1,18 @@
+{
+  "id": "22-hallucination-clinic",
+  "title": "Hallucination Clinic",
+  "act": "IV",
+  "flags": [
+    "core"
+  ],
+  "layout": "hallucination-clinic",
+  "content": {
+    "headline": "When AI Sounds Right but Is Wrong",
+    "body": "AI can write smooth text that is wrong. You are the signing officer. Check before you send.",
+    "bullets": [
+      "Check figures, legal lines, and names against your source files",
+      "Answers without a source are riskier than answers with a page number",
+      "A human must sign off on government work — AI only drafts"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "27-resource-pack",
+  "title": "Resource Pack",
+  "act": "V",
+  "flags": [
+    "core"
+  ],
+  "layout": "resource-pack",
+  "content": {
+    "headline": "Take-Home Toolkit",
+    "body": "Quick guide, never-upload list, Copilot prompt pattern, data checklist, and a short Fabric summary.",
+    "bullets": [
+      "One-page guide — GenAI, Copilot, privacy, deepfakes",
+      "Never-upload list and daily playbook",
+      "Copilot pattern and Ask → Clean → Chart → Verify",
+      "Fabric path — store → prepare → Power BI → Copilot"
+    ]
+  }
+}

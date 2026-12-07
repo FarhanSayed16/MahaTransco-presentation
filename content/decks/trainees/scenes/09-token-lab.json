@@ -1,0 +1,19 @@
+{
+  "id": "09-token-lab",
+  "title": "Token Lab",
+  "act": "II",
+  "flags": [
+    "core",
+    "lab"
+  ],
+  "layout": "token-lab",
+  "content": {
+    "headline": "How AI Reads Your Text",
+    "body": "Models read tokens, not full paragraphs. Hindi and Marathi often use more tokens than English for the same safety bullet or outage line.",
+    "bullets": [
+      "Try one line in English, Hindi, then Marathi",
+      "Context window = how much fits in one chat",
+      "Huge PDF? Use RAG (search upload first) — e.g. NotebookLM on a manual"
+    ]
+  }
+}

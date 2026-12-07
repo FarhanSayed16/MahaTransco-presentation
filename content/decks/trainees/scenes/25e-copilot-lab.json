@@ -1,0 +1,11 @@
+{
+  "id": "25e-copilot-lab",
+  "title": "MAHATRANSCO Prompt Lab",
+  "act": "VI",
+  "flags": ["core", "lab"],
+  "layout": "copilot-prompt",
+  "content": {
+    "headline": "Lab: Upgrade a Site Report Prompt",
+    "body": "Copy the sample prompt. Open Copilot or another IT-approved tool. One follow-up only — use sanitised outage or diary examples, never live restricted data."
+  }
+}

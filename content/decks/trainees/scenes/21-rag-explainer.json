@@ -1,0 +1,18 @@
+{
+  "id": "21-rag-explainer",
+  "title": "RAG Explainer",
+  "act": "IV",
+  "flags": [
+    "core"
+  ],
+  "layout": "rag-explainer",
+  "content": {
+    "headline": "RAG: Search Your Upload, Then Answer",
+    "body": "RAG searches the file you attached first, then answers — often with page or section references you can open in the manual or circular.",
+    "bullets": [
+      "Upload only public or IT-approved docs — never restricted grid data",
+      "Ask for a summary, clause list, or FAQ from a standard or tender",
+      "Open the cited page; you still own the technical call"
+    ]
+  }
+}

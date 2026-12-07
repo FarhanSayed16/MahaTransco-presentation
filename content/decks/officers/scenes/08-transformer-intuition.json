@@ -1,0 +1,19 @@
+{
+  "id": "08-transformer-intuition",
+  "title": "How AI Thinks",
+  "act": "II",
+  "flags": [
+    "core"
+  ],
+  "layout": "concept",
+  "content": {
+    "headline": "How Does AI Answer You?",
+    "body": "Polite, confident answers are not proof. AI does not open your files or the web by default. It guesses the next word over and over.",
+    "bullets": [
+      "You type a question",
+      "Text breaks into small pieces (tokens)",
+      "The model guesses the next piece",
+      "Those pieces become the answer — check important facts"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "06-generative-ai",
+  "title": "What is Generative AI",
+  "act": "II",
+  "flags": [
+    "core"
+  ],
+  "layout": "concept",
+  "content": {
+    "headline": "What Is Generative AI?",
+    "body": "AI that writes, draws, or speaks from your instructions. Clear asks get useful drafts; vague asks get generic text.",
+    "bullets": [
+      "You prompt. It responds.",
+      "It predicts likely text. It is not a fact database.",
+      "Clear instructions → better results."
+    ]
+  }
+}

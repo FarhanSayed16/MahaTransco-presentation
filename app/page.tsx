@@ -1,40 +1,10 @@
-import { PresentationProvider } from "@/lib/navigation/PresentationContext"
-import { KeyboardManager } from "@/components/shell/KeyboardManager"
-import { ProgressBar } from "@/components/shell/ProgressBar"
-import { NavChrome } from "@/components/shell/NavChrome"
-import { OverviewGrid } from "@/components/shell/OverviewGrid"
-import { SceneSwitcher } from "@/components/scenes/SceneSwitcher"
-import { PresenterPanel } from "@/components/presenter/PresenterPanel"
-import { DemoTray } from "@/components/presenter/DemoTray"
-import { NotesOverlay } from "@/components/presenter/NotesOverlay"
-import { WorkshopBackground } from "@/components/visuals/WorkshopBackground"
-import { MainStage } from "@/components/shell/MainStage"
-import { getAllScenes } from "@/lib/content/loaders"
+import { WorkshopShell } from "@/components/shell/WorkshopShell"
+import { getAllScenes, getWorkshopMeta, getDeckResources } from "@/lib/content/loaders"
 
-export default function WorkshopShell() {
-  const scenes = getAllScenes()
+export default function OfficersWorkshopPage() {
+  const scenes = getAllScenes("officers")
+  const meta = getWorkshopMeta("officers")
+  const resources = getDeckResources("officers")
 
-  return (
-    <PresentationProvider scenes={scenes}>
-      <div className="relative h-[100dvh] overflow-hidden">
-        <WorkshopBackground />
-        <KeyboardManager />
-        <ProgressBar />
-        <PresenterPanel />
-        <DemoTray />
-        <NotesOverlay />
-
-        <MainStage>
-          {scenes.length > 0 ? (
-            <SceneSwitcher />
-          ) : (
-            <div className="text-xl text-ink-muted">No scenes found in content/scenes/</div>
-          )}
-        </MainStage>
-
-        <NavChrome />
-        <OverviewGrid />
-      </div>
-    </PresentationProvider>
-  )
+  return <WorkshopShell deck="officers" scenes={scenes} meta={meta} resources={resources} />
 }

@@ -4,13 +4,14 @@ import { z } from "zod"
 import { SceneSchema } from "@/lib/content/schemas"
 import { Download, BookOpen, ShieldAlert, ListChecks, UserCog, FileText } from "lucide-react"
 import QRCode from "react-qr-code"
-import resources from "@/content/resources.json"
 import type { LucideIcon } from "lucide-react"
 import { useLiveSiteUrl } from "@/lib/site/useLiveSiteUrl"
 import { liveSiteDisplayHost } from "@/lib/site/liveUrl"
+import { useDeck } from "@/lib/deck/DeckContext"
 
 const ICONS: Record<string, LucideIcon> = {
   "Officer Handout (takeaways + prompts)": FileText,
+  "Trainee Handout (takeaways + prompts)": FileText,
   "Prompt Playground": BookOpen,
   "Never-Upload Checklist": ShieldAlert,
   "Officer OS Playbook": ListChecks,
@@ -22,7 +23,8 @@ const ICONS: Record<string, LucideIcon> = {
 }
 
 export function ResourcePack({ scene }: { scene: z.infer<typeof SceneSchema> }) {
-  const items = resources.items as { name: string; url: string; type: string }[]
+  const { resources } = useDeck()
+  const items = resources.items
   const liveUrl = useLiveSiteUrl("/playground")
   const host = liveSiteDisplayHost(liveUrl)
 

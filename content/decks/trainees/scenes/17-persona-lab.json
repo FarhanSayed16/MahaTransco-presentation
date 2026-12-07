@@ -1,0 +1,19 @@
+{
+  "id": "17-persona-lab",
+  "title": "Engineer Desk Persona",
+  "act": "III",
+  "flags": [
+    "core",
+    "lab"
+  ],
+  "layout": "persona-lab",
+  "content": {
+    "headline": "Set Your Engineer Assistant Profile",
+    "body": "Set tone and safety rules once. Every new chat starts with the same guardrails — like a default header on your site diary.",
+    "bullets": [
+      "In Google AI Studio: New Prompt → System Instructions",
+      "Technical tone; mark unverified values [VERIFY]; no invented cable sizes or MW",
+      "Low temperature (~0.15); save the profile for daily reuse"
+    ]
+  }
+}

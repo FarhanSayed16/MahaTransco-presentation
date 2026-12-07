@@ -1,0 +1,19 @@
+{
+  "id": "18-image",
+  "title": "Instant Image",
+  "act": "III",
+  "flags": [
+    "core",
+    "wow"
+  ],
+  "layout": "image-generation",
+  "content": {
+    "headline": "Is This Field Photo Real?",
+    "body": "AI can fabricate a substation or damage scene in seconds. Useful for training slides — dangerous if someone treats it as as-built evidence.",
+    "bullets": [
+      "Would you accept this as proof in a progress report?",
+      "Demo: generic bay / cable trench (no real colleague faces)",
+      "Gemini, Midjourney, or ChatGPT Images — human check before any share"
+    ]
+  }
+}

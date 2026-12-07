@@ -1,0 +1,17 @@
+{
+  "id": "25b-meet-copilot",
+  "title": "Meet Microsoft Copilot",
+  "act": "VI",
+  "flags": ["core"],
+  "layout": "concept",
+  "content": {
+    "headline": "Meet Microsoft Copilot",
+    "body": "Copilot is generative AI built into Microsoft 365. Your IT team controls licence, access, and which apps it can use.",
+    "bullets": [
+      "Consumer chat — general answers; no automatic access to work files",
+      "Work Copilot — can see files you already may open",
+      "It drafts and summarises — you decide what goes out",
+      "Check facts, numbers, and names before you send"
+    ]
+  }
+}

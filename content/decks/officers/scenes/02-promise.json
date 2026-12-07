@@ -1,0 +1,19 @@
+{
+  "id": "02-promise",
+  "title": "The Promise",
+  "act": "I",
+  "flags": [
+    "core"
+  ],
+  "layout": "concept",
+  "content": {
+    "headline": "What Will You Learn Today?",
+    "body": "No coding. You will write clearer prompts, try Copilot, read a simple chart, and understand Fabric.",
+    "bullets": [
+      "Used ChatGPT or similar before?",
+      "Used Microsoft Copilot at work?",
+      "Made a chart in Excel for official work?",
+      "Today: GenAI → safety → Copilot → data → Fabric"
+    ]
+  }
+}

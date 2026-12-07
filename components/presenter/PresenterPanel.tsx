@@ -2,6 +2,7 @@
 
 import * as React from "react"
 import { usePresentation } from "@/lib/navigation/PresentationContext"
+import { useDeck } from "@/lib/deck/DeckContext"
 import Markdown from "react-markdown"
 
 export function PresenterPanel() {
@@ -15,6 +16,7 @@ export function PresenterPanel() {
     jumpToClosing,
     closeAllOverlays,
   } = usePresentation()
+  const { deck } = useDeck()
   const [notes, setNotes] = React.useState("")
   const [sessionTime, setSessionTime] = React.useState(0)
 
@@ -30,15 +32,29 @@ export function PresenterPanel() {
 
   React.useEffect(() => {
     if (currentSceneData && showPresenter) {
-      fetch(`/notes/${currentSceneData.id}.md`)
-        .then((res) => res.text())
-        .then((text) => {
-          if (text.startsWith("<!DOCTYPE") || text.includes("<html")) throw new Error("Not found")
-          setNotes(text)
-        })
-        .catch(() => setNotes("*No notes found for this scene.*"))
+      const id = currentSceneData.id
+      const primary = deck === "trainees" ? `/notes/trainees/${id}.md` : `/notes/${id}.md`
+      const fallback = `/notes/${id}.md`
+      const load = async () => {
+        const tryFetch = async (url: string) => {
+          const res = await fetch(url)
+          const text = await res.text()
+          if (!res.ok || text.startsWith("<!DOCTYPE") || text.includes("<html")) throw new Error("nf")
+          return text
+        }
+        try {
+          setNotes(await tryFetch(primary))
+        } catch {
+          try {
+            setNotes(await tryFetch(fallback))
+          } catch {
+            setNotes("*No notes found for this scene.*")
+          }
+        }
+      }
+      void load()
     }
-  }, [currentSceneData, showPresenter])
+  }, [currentSceneData, showPresenter, deck])
 
   if (!showPresenter || !currentSceneData) return null
 

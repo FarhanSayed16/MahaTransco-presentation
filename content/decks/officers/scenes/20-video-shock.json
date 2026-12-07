@@ -1,0 +1,11 @@
+{
+  "id": "20-video-shock",
+  "title": "Live AI Video Demo",
+  "act": "III",
+  "flags": ["core", "wow", "shock"],
+  "layout": "video-shock",
+  "content": {
+    "headline": "From a Photo to a Talking Video",
+    "body": "One clear photo plus a short script can make a face talk. Demo with a trainer photo, then a public figure."
+  }
+}

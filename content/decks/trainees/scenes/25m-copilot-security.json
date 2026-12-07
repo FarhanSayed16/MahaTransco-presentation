@@ -1,0 +1,18 @@
+{
+  "id": "25m-copilot-security",
+  "title": "Copilot Security",
+  "act": "VI",
+  "flags": ["core"],
+  "layout": "checklist",
+  "content": {
+    "headline": "Copilot Security for Engineers",
+    "body": "DPDP tiers and deepfake discipline apply inside Microsoft 365 too — especially on project laptops and shared drives.",
+    "bullets": [
+      "Use only Copilot and data paths IT approves for MAHATRANSCO",
+      "Never put grid protection, SCADA dumps, or personal IDs in unapproved AI",
+      "Practice on sanitised outage or progress samples",
+      "Check maths, units, and summaries before you brief anyone",
+      "You own what you send — same as an unsigned drawing revision"
+    ]
+  }
+}

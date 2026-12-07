@@ -2,6 +2,7 @@
 
 import * as React from "react"
 import { usePresentation } from "@/lib/navigation/PresentationContext"
+import { useDeck } from "@/lib/deck/DeckContext"
 import Markdown from "react-markdown"
 import { Keyboard, StickyNote, X } from "lucide-react"
 
@@ -19,20 +20,39 @@ const SHORTCUTS: { key: string; action: string }[] = [
 /** Opens fully on N/M — notes card + on-slide tips together. No tag to click first. */
 export function NotesOverlay() {
   const { showNotes, showPresenter, currentSceneData, toggleNotes } = usePresentation()
+  const { deck } = useDeck()
   const [notes, setNotes] = React.useState("")
   const [showKeys, setShowKeys] = React.useState(false)
 
   React.useEffect(() => {
     if (currentSceneData && showNotes && !showPresenter) {
-      fetch(`/notes/${currentSceneData.id}.md`)
-        .then((res) => res.text())
-        .then((text) => {
-          if (text.startsWith("<!DOCTYPE") || text.includes("<html")) throw new Error("nf")
-          setNotes(text)
-        })
-        .catch(() => setNotes("*No notes for this scene.*"))
+      const id = currentSceneData.id
+      const primary =
+        deck === "trainees" ? `/notes/trainees/${id}.md` : `/notes/${id}.md`
+      const fallback = `/notes/${id}.md`
+
+      const load = async () => {
+        const tryFetch = async (url: string) => {
+          const res = await fetch(url)
+          const text = await res.text()
+          if (!res.ok || text.startsWith("<!DOCTYPE") || text.includes("<html")) {
+            throw new Error("nf")
+          }
+          return text
+        }
+        try {
+          setNotes(await tryFetch(primary))
+        } catch {
+          try {
+            setNotes(await tryFetch(fallback))
+          } catch {
+            setNotes("*No notes for this scene.*")
+          }
+        }
+      }
+      void load()
     }
-  }, [currentSceneData, showNotes, showPresenter])
+  }, [currentSceneData, showNotes, showPresenter, deck])
 
   if (!showNotes || showPresenter || !currentSceneData) return null
 

@@ -1,0 +1,18 @@
+{
+  "id": "07-llm-vs-slm",
+  "title": "LLM vs SLM",
+  "act": "II",
+  "flags": [
+    "core"
+  ],
+  "layout": "compare",
+  "content": {
+    "headline": "Cloud AI vs Local AI — Where Does Your Data Go?",
+    "body": "Before you paste a feeder list, SCADA note, or employee detail: check sensitivity, then pick the tool your IT allows.",
+    "bullets": [
+      "Cloud AI — strong; your text goes to servers outside your office",
+      "Local AI — runs on approved PCs; sensitive files stay in-house",
+      "Classify the data first — then open ChatGPT or Copilot"
+    ]
+  }
+}

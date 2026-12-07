@@ -1,0 +1,18 @@
+{
+  "id": "16-temperature-dial",
+  "title": "Temperature Dial",
+  "act": "III",
+  "flags": [
+    "core"
+  ],
+  "layout": "temperature-dial",
+  "content": {
+    "headline": "How Creative Should the Model Be?",
+    "body": "Keep it low for technical reports, safety notes, and numbers. Raise slightly for brainstorming solutions — never high for BOQ lines or protection settings.",
+    "bullets": [
+      "0.1 — steady, factual — best for reports and method statements",
+      "0.7 — more variety — ideas for layout or training examples",
+      "1.0+ — unpredictable — avoid for anything that goes on record"
+    ]
+  }
+}

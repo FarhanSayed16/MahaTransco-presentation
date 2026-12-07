@@ -1,0 +1,17 @@
+{
+  "id": "25g-data-analysis-intro",
+  "title": "From Data to Decisions",
+  "act": "VI",
+  "flags": ["core"],
+  "layout": "concept",
+  "content": {
+    "headline": "From Tables to Engineering Calls",
+    "body": "AI speeds up wording. Charts and pivot tables help you see feeder trips, downtime, or progress — but only after numbers are clean and verified.",
+    "bullets": [
+      "Ask plain questions about a sanitised outage or loading table",
+      "Spot trends, outliers, and missing dates",
+      "Turn insight into next steps for your shift or weekly review",
+      "Practice on sample data — not live SCADA or unreleased KPIs"
+    ]
+  }
+}

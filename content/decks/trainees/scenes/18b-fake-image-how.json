@@ -1,0 +1,16 @@
+{
+  "id": "18b-fake-image-how",
+  "title": "Fake Image How",
+  "act": "III",
+  "flags": ["wow", "shock"],
+  "layout": "threat-image",
+  "content": {
+    "headline": "How a Fake Site Photo Is Made",
+    "body": "These pictures are AI-made. Would you trust them as as-built or incident evidence in a diary?",
+    "bullets": [
+      "Damaged conductor scene — looks real, but is synthetic",
+      "Substation still — marked AI TRAINING DEMO",
+      "Same technique can turn a still into a talking video"
+    ]
+  }
+}

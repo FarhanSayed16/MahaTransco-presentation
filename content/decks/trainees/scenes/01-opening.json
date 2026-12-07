@@ -1,0 +1,19 @@
+{
+  "id": "01-opening",
+  "title": "AI for Young Engineers",
+  "act": "I",
+  "flags": [
+    "core"
+  ],
+  "layout": "title",
+  "content": {
+    "headline": "AI for Young Engineers at MAHATRANSCO",
+    "body": "Welcome, trainees. You have probably used ChatGPT already — today we connect that to real work: drafts, Copilot in Office, simple charts, and what Fabric is for when IT enables it.",
+    "bullets": [
+      "Use GenAI safely on site and at your desk",
+      "Copilot for reports, mail, and Excel",
+      "Charts and Fabric — same security rules as the grid"
+    ],
+    "speaker": "Akshay Ridlan"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "12-weak-vs-enterprise",
+  "title": "Weak vs Enterprise Prompt",
+  "act": "II",
+  "flags": [
+    "core"
+  ],
+  "layout": "compare",
+  "content": {
+    "headline": "Weak Prompt vs Engineer-Grade Prompt",
+    "body": "A vague ask gets generic text. A structured ask gets a draft you can check against the drawing and send to your SE.",
+    "bullets": [
+      "Weak: \"Write about substation maintenance\" → boilerplate",
+      "Strong: role, feeder, task, limits, format → usable draft",
+      "Same pattern works in ChatGPT and Copilot"
+    ]
+  }
+}

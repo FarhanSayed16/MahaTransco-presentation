@@ -1,0 +1,19 @@
+{
+  "id": "19-voice",
+  "title": "Instant Voice",
+  "act": "III",
+  "flags": [
+    "optional",
+    "wow"
+  ],
+  "layout": "voice-generation",
+  "content": {
+    "headline": "AI Voice — Safety Lines in Local Language",
+    "body": "Paste a short toolbox or outage script. Get Marathi or Hindi audio in seconds. Label it as AI-made before any field playback or share.",
+    "bullets": [
+      "Write a 20–30 second safety or shutdown script",
+      "Generate voice in ElevenLabs or similar",
+      "Label: \"This audio was made using AI\""
+    ]
+  }
+}

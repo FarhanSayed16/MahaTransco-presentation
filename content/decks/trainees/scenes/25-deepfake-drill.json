@@ -1,0 +1,19 @@
+{
+  "id": "25-deepfake-drill",
+  "title": "Deepfake Drill",
+  "act": "IV",
+  "flags": ["core", "lab"],
+  "layout": "deepfake-drill",
+  "content": {
+    "headline": "Six Steps When a Clip or Voice Note Looks Wrong",
+    "body": "Fake voice notes and \"urgent outage\" videos hit site groups and personal chats. You are often the first engineer online — use these steps before you forward.",
+    "bullets": [
+      "PAUSE — do not forward on impulse",
+      "SOURCE — official channel, known colleague, or anonymous chain?",
+      "INSPECT — lip-sync, logo errors, odd background hum",
+      "SEARCH — reverse image; check mahatransco.in and known handles",
+      "VERIFY — call control room or your SE on a saved number",
+      "ESCALATE — IT / cyber cell; avoid public debunk fights in the group"
+    ]
+  }
+}

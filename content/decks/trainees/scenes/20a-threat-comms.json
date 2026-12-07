@@ -1,0 +1,16 @@
+{
+  "id": "20a-threat-comms",
+  "title": "Fake Channels",
+  "act": "III",
+  "flags": ["optional", "lab", "shock"],
+  "layout": "threat-comms",
+  "content": {
+    "headline": "How Fakes Move on Site and Personal Chats",
+    "body": "Fake photos and clips often arrive with pressure — a project WhatsApp forward or a look-alike mail. These slides are training examples only.",
+    "bullets": [
+      "\"Act now\" and \"forward to all gangs\" are red flags",
+      "Check sender, group admin, and official mail domain — not just the text",
+      "Do not \"confirm\" by replying on the same suspicious thread"
+    ]
+  }
+}

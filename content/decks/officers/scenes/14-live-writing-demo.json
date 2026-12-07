@@ -1,0 +1,19 @@
+{
+  "id": "14-live-writing-demo",
+  "title": "Live Writing Demo",
+  "act": "III",
+  "flags": [
+    "core",
+    "wow"
+  ],
+  "layout": "live-writing",
+  "content": {
+    "headline": "One Notice, Four Versions, in Minutes",
+    "body": "Copy one outage notice. Make Marathi, Hindi, WhatsApp, and social versions in minutes. You edit the draft — you do not retype everything.",
+    "bullets": [
+      "Example: planned power cut on a transmission line",
+      "Versions: Marathi → Hindi → WhatsApp (under 40 words) → X (under 280 chars)",
+      "Ask: would you sign the cleaned English draft?"
+    ]
+  }
+}

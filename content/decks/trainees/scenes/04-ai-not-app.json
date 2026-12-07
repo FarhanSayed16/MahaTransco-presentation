@@ -1,0 +1,19 @@
+{
+  "id": "04-ai-not-app",
+  "title": "AI is not one app",
+  "act": "I",
+  "flags": [
+    "core"
+  ],
+  "layout": "concept",
+  "content": {
+    "headline": "AI Is Not One App",
+    "body": "One chat app cannot do everything. Technical reports, spec search, images, and voice often need different tools. ChatGPT is useful — not always the right one for a site diary or a BOQ check.",
+    "bullets": [
+      "Writing → ChatGPT, Claude, Gemini — reports, mails, summaries",
+      "Research with sources → Perplexity — standards, circulars",
+      "Long PDFs → NotebookLM — manuals, tender clauses",
+      "Images, video, voice → separate tools — label before you share"
+    ]
+  }
+}

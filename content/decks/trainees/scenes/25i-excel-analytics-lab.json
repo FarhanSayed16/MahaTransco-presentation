@@ -1,0 +1,11 @@
+{
+  "id": "25i-excel-analytics-lab",
+  "title": "Excel Analytics Lab",
+  "act": "VI",
+  "flags": ["core", "lab", "wow"],
+  "layout": "data-analytics-lab",
+  "content": {
+    "headline": "Excel Lab: Sample Outage Table",
+    "body": "Practice on a dummy outage sheet. Pick a question, read the chart, copy a prompt you can try in Excel Copilot on approved sample data."
+  }
+}

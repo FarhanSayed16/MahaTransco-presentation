@@ -1,0 +1,19 @@
+{
+  "id": "08-transformer-intuition",
+  "title": "How AI Thinks",
+  "act": "II",
+  "flags": [
+    "core"
+  ],
+  "layout": "concept",
+  "content": {
+    "headline": "How Does ChatGPT Answer You?",
+    "body": "Confident, polite text is not proof. By default it does not open your drawings folder or OLMS — it predicts the next token over and over.",
+    "bullets": [
+      "You type a question or paste a site note",
+      "Text splits into tokens",
+      "The model predicts the next token",
+      "You get a draft — check ratings, dates, and safety lines yourself"
+    ]
+  }
+}

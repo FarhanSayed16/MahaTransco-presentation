@@ -1,0 +1,20 @@
+{
+  "id": "13-enterprise-builder",
+  "title": "Enterprise Prompt Builder",
+  "act": "III",
+  "flags": [
+    "core",
+    "wow",
+    "lab"
+  ],
+  "layout": "enterprise-builder",
+  "content": {
+    "headline": "Build Your Own Work Prompt",
+    "body": "Fill five boxes: Role, Context, Task, Limits, Format. Copy the result into ChatGPT or Claude.",
+    "bullets": [
+      "Try an example: land records, load shedding, disaster relief, citizen charter",
+      "Tight limits: word count, tone, no invented facts",
+      "AI drafts. The signing officer is still responsible."
+    ]
+  }
+}

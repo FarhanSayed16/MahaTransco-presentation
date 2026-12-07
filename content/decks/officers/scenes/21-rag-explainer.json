@@ -1,0 +1,18 @@
+{
+  "id": "21-rag-explainer",
+  "title": "RAG Explainer",
+  "act": "IV",
+  "flags": [
+    "core"
+  ],
+  "layout": "rag-explainer",
+  "content": {
+    "headline": "RAG: Search Files, Then Answer",
+    "body": "RAG means the AI searches your uploaded files first, then answers — often with page numbers you can check.",
+    "bullets": [
+      "Upload only public policy — never confidential files",
+      "Ask for a summary, deadlines, or an FAQ from the document",
+      "Open the page cited; you still approve the final word"
+    ]
+  }
+}

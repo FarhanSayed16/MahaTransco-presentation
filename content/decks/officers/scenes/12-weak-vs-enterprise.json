@@ -1,0 +1,18 @@
+{
+  "id": "12-weak-vs-enterprise",
+  "title": "Weak vs Enterprise Prompt",
+  "act": "II",
+  "flags": [
+    "core"
+  ],
+  "layout": "compare",
+  "content": {
+    "headline": "Weak Prompt vs Clear Prompt",
+    "body": "A vague ask gets a vague answer. A structured ask gets a draft you can check and sign.",
+    "bullets": [
+      "Weak: \"Write a letter about land records\" → generic",
+      "Strong: role, context, task, limits, format → usable draft",
+      "Anyone can learn this pattern in minutes"
+    ]
+  }
+}

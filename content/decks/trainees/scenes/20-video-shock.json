@@ -1,0 +1,11 @@
+{
+  "id": "20-video-shock",
+  "title": "Live AI Video Demo",
+  "act": "III",
+  "flags": ["core", "wow", "shock"],
+  "layout": "video-shock",
+  "content": {
+    "headline": "From One Photo to a Talking Clip",
+    "body": "One clear photo plus a short script can make a face speak. Demo with a trainer image — then discuss why you must not trust random forwards on site."
+  }
+}

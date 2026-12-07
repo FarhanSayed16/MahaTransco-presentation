@@ -1,0 +1,19 @@
+{
+  "id": "10-context-window",
+  "title": "Context Window Meter",
+  "act": "II",
+  "flags": [
+    "core",
+    "optional"
+  ],
+  "layout": "concept",
+  "content": {
+    "headline": "How Much Can One Chat Hold?",
+    "body": "Every chat has a limit. For long BOQ sheets or inspection reports, tools that search your upload beat dumping the whole file in one paste.",
+    "bullets": [
+      "Small window — fine for a short mail or safety reminder",
+      "Large window — still easy to miss a clause in the middle",
+      "Spot-check numbers; never trust a blind full paste for a signed report"
+    ]
+  }
+}

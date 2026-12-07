@@ -1,16 +1,23 @@
-import { getAllScenes, getWorkshopMeta, getChapters, getAllPrompts, getTools } from "./loaders"
+import { getAllScenes, getWorkshopMeta, getChapters, getAllPrompts, getTools, getDeckResources } from "./loaders"
+import { DECK_IDS } from "./deck"
 
 console.log("Starting content validation...")
 
 try {
-  const meta = getWorkshopMeta()
-  console.log("✅ Meta validated:", meta.title)
+  for (const deck of DECK_IDS) {
+    const meta = getWorkshopMeta(deck)
+    console.log(`✅ [${deck}] Meta validated:`, meta.title)
 
-  const chapters = getChapters()
-  console.log("✅ Chapters validated:", Object.keys(chapters).length)
+    const chapters = getChapters(deck)
+    console.log(`✅ [${deck}] Chapters validated:`, Object.keys(chapters).length)
 
-  const scenes = getAllScenes()
-  console.log(`✅ Scenes validated: ${scenes.length}`)
+    const scenes = getAllScenes(deck)
+    console.log(`✅ [${deck}] Scenes validated: ${scenes.length}`)
+    if (scenes.length < 1) throw new Error(`No scenes for deck ${deck}`)
+
+    const resources = getDeckResources(deck)
+    console.log(`✅ [${deck}] Resources: ${resources.items.length} items`)
+  }
 
   const prompts = getAllPrompts()
   console.log(`✅ Prompts validated: ${prompts.length}`)

@@ -1,0 +1,19 @@
+{
+  "id": "14-live-writing-demo",
+  "title": "Live Writing Demo",
+  "act": "III",
+  "flags": [
+    "core",
+    "wow"
+  ],
+  "layout": "live-writing",
+  "content": {
+    "headline": "One Outage Notice, Four Formats, Fast",
+    "body": "Start from one planned transmission outage text. Spin Marathi, Hindi, site WhatsApp, and social versions in minutes — you edit; you do not retype from scratch.",
+    "bullets": [
+      "Example: planned shutdown on a 220 kV line / substation bay",
+      "Versions: Marathi → Hindi → WhatsApp (under 40 words) → X (under 280 chars)",
+      "Ask: would you send the cleaned English version to your SE?"
+    ]
+  }
+}

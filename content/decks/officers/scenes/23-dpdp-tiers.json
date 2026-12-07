@@ -1,0 +1,21 @@
+{
+  "id": "23-dpdp-tiers",
+  "title": "DPDP Tiers",
+  "act": "IV",
+  "flags": [
+    "core",
+    "lab"
+  ],
+  "layout": "dpdp-tiers",
+  "content": {
+    "headline": "Check the Data, Then Pick the AI",
+    "body": "Treat free online AI like an open phone line. Before you paste: would you be fine if this text appeared on a public website tomorrow?",
+    "bullets": [
+      "Never paste: IDs, FIR/evidence, Cabinet drafts, health data, tenders, unpublished budgets, or citizen names",
+      "Public data — approved online AI is usually OK",
+      "Internal data — only enterprise AI your IT approves",
+      "Confidential data — local AI on your premises only",
+      "Classified data — no internet AI at all"
+    ]
+  }
+}

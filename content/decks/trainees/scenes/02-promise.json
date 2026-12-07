@@ -1,0 +1,19 @@
+{
+  "id": "02-promise",
+  "title": "The Promise",
+  "act": "I",
+  "flags": [
+    "core"
+  ],
+  "layout": "concept",
+  "content": {
+    "headline": "What You Will Take Away",
+    "body": "No coding. Sharper prompts, a Copilot try-out, reading a simple chart, and a clear picture of Fabric — all tied to reports, site notes, and drawings you already handle.",
+    "bullets": [
+      "Used ChatGPT or similar for college or personal tasks?",
+      "Tried Copilot on a laptop when your office has it?",
+      "Built a chart in Excel from outage or loading data?",
+      "Today: how it works → safety → Copilot → data → Fabric"
+    ]
+  }
+}

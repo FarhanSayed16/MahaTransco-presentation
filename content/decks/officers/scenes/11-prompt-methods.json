@@ -1,0 +1,20 @@
+{
+  "id": "11-prompt-methods",
+  "title": "Prompt Methods",
+  "act": "II",
+  "flags": [
+    "core"
+  ],
+  "layout": "prompt-methods",
+  "content": {
+    "headline": "Five Ways to Write a Better Prompt",
+    "body": "Short, clear prompts work best. Say who you are, what you need, and any limits.",
+    "bullets": [
+      "Direct ask — one question, no setup. Fast, often generic.",
+      "Role — \"Act as a senior officer drafting a public notice\"",
+      "Examples — paste 1–3 samples of the format you want",
+      "Limits — word count, tone, what to leave out",
+      "Steps first — ask for steps before the final answer (good for numbers)"
+    ]
+  }
+}

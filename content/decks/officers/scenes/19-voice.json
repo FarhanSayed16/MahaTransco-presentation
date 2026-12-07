@@ -1,0 +1,19 @@
+{
+  "id": "19-voice",
+  "title": "Instant Voice",
+  "act": "III",
+  "flags": [
+    "optional",
+    "wow"
+  ],
+  "layout": "voice-generation",
+  "content": {
+    "headline": "AI Voice — Quick Advisories in Any Language",
+    "body": "Paste a short advisory script. Get Marathi or Hindi audio in seconds. Label it as AI-made before any official use.",
+    "bullets": [
+      "Write a 20–30 second script",
+      "Make voice in ElevenLabs or similar",
+      "Label: \"This audio was made using AI\""
+    ]
+  }
+}

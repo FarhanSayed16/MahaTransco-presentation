@@ -1,0 +1,18 @@
+{
+  "id": "25d-copilot-refine",
+  "title": "Refine and Verify",
+  "act": "VI",
+  "flags": ["core"],
+  "layout": "checklist",
+  "content": {
+    "headline": "Refine the Draft — Then Verify on Drawings",
+    "body": "First Copilot output is a draft. Follow-ups plus your technical review make it fit for a site report or mail to the contractor.",
+    "bullets": [
+      "Follow up: shorter, more formal, or add a safety checklist",
+      "Paste one example row from your Excel or diary format",
+      "Say what to skip — guessed ratings, fake quantities, personal data",
+      "Check figures against OLMS, drawings, or approved samples",
+      "You send — you stay accountable to your SE and safety rules"
+    ]
+  }
+}

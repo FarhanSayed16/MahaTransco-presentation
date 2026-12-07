@@ -6,17 +6,30 @@ import { SceneSchema } from "@/lib/content/schemas"
 import { Button } from "@/components/ui/Button"
 import { openInTool } from "@/lib/tools/openInTool"
 import toolsData from "@/content/tools.json"
+import { useDeck } from "@/lib/deck/DeckContext"
 
-const RULES =
+const RULES_OFFICER =
   "You help a District Magistrate. Use clear formal Indian government tone. Turn jargon into action points. Mark unsure facts as [VERIFY]. Never invent numbers."
 
+const RULES_TRAINEE =
+  "You help a junior MAHATRANSCO engineer. Use clear formal utility English. Turn jargon into action points for AE/SE. Mark unsure facts as [VERIFY]. Never invent feeder names, quantities, or phone numbers."
+
 export function PersonaLab({ scene }: { scene: z.infer<typeof SceneSchema> }) {
+  const { deck } = useDeck()
+  const RULES = deck === "trainees" ? RULES_TRAINEE : RULES_OFFICER
   const [copied, setCopied] = React.useState(false)
-  const steps = [
-    "Open Google AI Studio → New Prompt → System Instructions",
-    "Paste the Base Rules on the right",
-    "Set Temperature to 0.15 → Save as “DM Desk”",
-  ]
+  const steps =
+    deck === "trainees"
+      ? [
+          "Open Google AI Studio → New Prompt → System Instructions",
+          "Paste the Base Rules on the right",
+          "Set Temperature to 0.15 → Save as “Engineer Desk”",
+        ]
+      : [
+          "Open Google AI Studio → New Prompt → System Instructions",
+          "Paste the Base Rules on the right",
+          "Set Temperature to 0.15 → Save as “DM Desk”",
+        ]
 
   return (
     <div className="flex flex-col w-full max-w-7xl">

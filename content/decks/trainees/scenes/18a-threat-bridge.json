@@ -1,0 +1,16 @@
+{
+  "id": "18a-threat-bridge",
+  "title": "Threat Bridge",
+  "act": "III",
+  "flags": ["optional", "shock"],
+  "layout": "concept",
+  "content": {
+    "headline": "Same Apps. Help or Hoax.",
+    "body": "The tools you use to draft a report can also fake photos, voice notes, and clips. Site WhatsApp groups spread both — know the signs.",
+    "bullets": [
+      "Helpful drafts and scams use the same consumer apps",
+      "Trainees and field staff see fakes first — not only leadership",
+      "Fake photo, fake voice note, fake \"urgent\" forward"
+    ]
+  }
+}

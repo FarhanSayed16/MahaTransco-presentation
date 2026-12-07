@@ -1,0 +1,18 @@
+{
+  "id": "24-it-rules",
+  "title": "IT Rules",
+  "act": "IV",
+  "flags": ["core"],
+  "layout": "it-rules",
+  "content": {
+    "headline": "Rules for AI-Made Media",
+    "body": "IT Rules call AI-made photos, audio, and video SGI (synthetic / computer-generated). Label it clearly before you share or publish official content.",
+    "bullets": [
+      "Show a clear label on AI-altered media",
+      "Mark synthetic origin in the file when you can",
+      "Platforms must remove many non-consensual deepfakes quickly",
+      "A person must review sensitive uses (IndiaAI Guidelines)",
+      "Do not forward unverified viral clips; label what your office makes with AI"
+    ]
+  }
+}

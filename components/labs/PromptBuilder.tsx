@@ -3,11 +3,10 @@
 import { useState, useEffect } from "react"
 import { openInTool } from "@/lib/tools/openInTool"
 import toolsData from "@/content/tools.json"
-import landRecords from "@/content/labs/enterprise-scenarios/land-records.json"
-import loadShedding from "@/content/labs/enterprise-scenarios/load-shedding.json"
-import disasterRelief from "@/content/labs/enterprise-scenarios/disaster-relief.json"
-import citizenCharter from "@/content/labs/enterprise-scenarios/citizen-charter.json"
+import officerScenarios from "@/content/decks/officers/labs/enterprise-scenarios.json"
+import traineeScenarios from "@/content/decks/trainees/labs/enterprise-scenarios.json"
 import { Button } from "@/components/ui/Button"
+import { useDeck } from "@/lib/deck/DeckContext"
 
 type Scenario = {
   id: string
@@ -19,9 +18,9 @@ type Scenario = {
   format: string
 }
 
-const SCENARIOS = [landRecords, loadShedding, disasterRelief, citizenCharter] as Scenario[]
-
 export function PromptBuilder() {
+  const { deck } = useDeck()
+  const scenarios = (deck === "trainees" ? traineeScenarios : officerScenarios) as Scenario[]
   const [role, setRole] = useState("")
   const [context, setContext] = useState("")
   const [task, setTask] = useState("")
@@ -37,8 +36,10 @@ export function PromptBuilder() {
   }
 
   useEffect(() => {
-    if (SCENARIOS[0]) loadScenario(SCENARIOS[0])
-  }, [])
+    if (scenarios[0]) loadScenario(scenarios[0])
+    // Reload when deck changes
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [deck])
 
   const assembledPrompt = [
     role ? `[ROLE]\n${role}` : "",
@@ -56,7 +57,7 @@ export function PromptBuilder() {
         Pattern: <strong className="text-navy">Role · Context · Task · Rules · Format</strong>
       </p>
       <div className="flex flex-wrap gap-1.5">
-        {SCENARIOS.map((s) => (
+        {scenarios.map((s) => (
           <Button
             key={s.id}
             variant="secondary"

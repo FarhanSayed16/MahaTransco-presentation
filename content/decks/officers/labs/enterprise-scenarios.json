@@ -1,0 +1,38 @@
+[
+  {
+    "id": "land-records",
+    "title": "Digital Land Records",
+    "role": "Executive Assistant to the District Magistrate",
+    "context": "A digital land records digitisation drive is rolling out across three blocks. Tehsildars report uneven mutation backlog, citizen queues at CSC centres, and confusion between certified copies and e-records. Senior leadership needs a clear guidance note for SDMs — not a legal treatise.",
+    "task": "Draft a formal guidance note for SDMs covering rollout phases, daily monitoring metrics, citizen communication rules, and escalation when mutation disputes arise.",
+    "constraints": "Maximum 350 words. Imperative tone. Formal Indian administrative English. No legal preamble. Do not invent scheme names, budgets, or section numbers. Mark unknowns as [VERIFY].",
+    "format": "Bulleted action points grouped by priority: (1) This week, (2) This month, (3) Escalation triggers. End with a one-line accountability reminder."
+  },
+  {
+    "id": "load-shedding",
+    "title": "Load Shedding Advisory",
+    "role": "Public Information Officer, state transmission utility (coordination with DISCOM field offices)",
+    "context": "Planned maintenance on a 220 kV bay may cause supply interruptions in selected areas tonight between 22:00 and 02:00 IST. Hospitals and critical installations are being informed via circle offices. Rumours are already circulating on WhatsApp with wrong timings.",
+    "task": "Draft a citizen-facing public advisory suitable for website, press note, and official WhatsApp broadcast. Clarify that updates come only from official channels.",
+    "constraints": "Under 180 words. Calm, non-alarmist tone. No invented feeder names or phone numbers. Distinguish TRANSco planned work vs any DISCOM distribution messaging using placeholders if needed. Include [VERIFY] for any missing fact.",
+    "format": "Short paragraphs: What / When / Why / What citizens should do / Official update source / Apology line."
+  },
+  {
+    "id": "disaster-relief",
+    "title": "Disaster Relief Staging",
+    "role": "Control Room Desk Officer supporting the District Disaster Management Authority",
+    "context": "Heavy rainfall has triggered a flood-alert window for the next 48 hours. Relief staging areas are being prepared with boats, medical kits, and power backup for shelters. Field reports are incomplete; social media claims of \"total blackout\" are unverified. Leadership needs an internal action brief for taluka control rooms.",
+    "task": "Produce an internal 48-hour staging brief: priorities, coordination checklist, citizen messaging dos/don'ts, and a rumour-control line for official channels.",
+    "constraints": "Maximum 400 words. No invented casualty counts, GPS pins, or stock levels. Separate confirmed vs [VERIFY]. Tone: urgent but orderly. Do not paste personal citizen data.",
+    "format": "Sections: Situation (known) | Immediate actions (0–6h) | Next 48h | Communications rules | Escalation contacts as [PLACEHOLDER]."
+  },
+  {
+    "id": "citizen-charter",
+    "title": "Citizen Charter Rewrite",
+    "role": "Nodal Officer for Citizen Services / Grievance Redressal",
+    "context": "The existing citizen charter is dense, jargon-heavy, and mixes TRANSco transmission responsibilities with DISCOM retail supply issues. Citizens and junior counter staff both misroute complaints. Leadership wants a plain-language rewrite for Class-10 readability while preserving mandatory service commitments already published.",
+    "task": "Rewrite the charter excerpt into a clear public-facing version: what we do, what we don't, how to apply/complain, indicative timelines from the source, and where to get updates.",
+    "constraints": "Do not invent SLAs, fees, or helpline numbers. If the source is silent, write \"Not specified in the provided charter.\" Keep under 450 words. Formal but plain. Flag ambiguities as [VERIFY].",
+    "format": "1) One-line purpose 2) Services we provide (bullets) 3) Services outside our remit 4) How to raise a request/complaint 5) What we will communicate back 6) Official channels only."
+  }
+]

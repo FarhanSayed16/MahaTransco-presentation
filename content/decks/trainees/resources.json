@@ -1,0 +1,9 @@
+{
+  "title": "Young Engineers Toolkit",
+  "items": [
+    { "name": "Trainee Handout (takeaways + prompts)", "url": "/viewer?file=/resources/trainee-handout.md", "type": "download" },
+    { "name": "Prompt Playground", "url": "/playground", "type": "internal" },
+    { "name": "Never-Upload Checklist", "url": "/viewer?file=/resources/never-upload.md", "type": "download" },
+    { "name": "Verification Checklist", "url": "/viewer?file=/resources/verification.md", "type": "download" }
+  ]
+}

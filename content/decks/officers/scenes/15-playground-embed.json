@@ -1,0 +1,19 @@
+{
+  "id": "15-playground-embed",
+  "title": "Prompt Playground",
+  "act": "III",
+  "flags": [
+    "core",
+    "lab"
+  ],
+  "layout": "playground",
+  "content": {
+    "headline": "Prompts to Take Home",
+    "body": "Ready prompts for writing, research, translation, meetings, citizen replies, media, and safety. Copy and paste into your AI tool.",
+    "bullets": [
+      "Browse by category",
+      "Copy, then open ChatGPT, Claude, or Perplexity",
+      "Save the ones that work for your desk"
+    ]
+  }
+}

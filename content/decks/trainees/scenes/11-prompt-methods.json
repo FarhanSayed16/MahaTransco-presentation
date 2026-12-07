@@ -1,0 +1,20 @@
+{
+  "id": "11-prompt-methods",
+  "title": "Prompt Methods",
+  "act": "II",
+  "flags": [
+    "core"
+  ],
+  "layout": "prompt-methods",
+  "content": {
+    "headline": "Five Ways to Sharpen a Work Prompt",
+    "body": "Short, structured prompts beat one vague line. Say your role, the asset or feeder, and the output format you need.",
+    "bullets": [
+      "Direct ask — one question. Fast, often generic.",
+      "Role — \"Act as a junior engineer drafting a site diary entry\"",
+      "Examples — paste 1–3 samples of your report or BOQ layout",
+      "Limits — word count, tone, no invented MW or cable sizes",
+      "Steps first — ask for steps before the final table (good for calculations)"
+    ]
+  }
+}
