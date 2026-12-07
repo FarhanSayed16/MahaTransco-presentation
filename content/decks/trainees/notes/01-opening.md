@@ -1,13 +1,15 @@
 # Presenter notes — Opening (01)
 
-**Audience:** ~24-year-old civil/electrical trainees; many have already used ChatGPT.
+**Audience:** ~24, civil/electrical trainees. They already use ChatGPT — do not re-teach chatbots.
 
-**Tone:** Peer-professional, not lecture-from-officer. You are giving them workplace literacy, not “intro to computers.”
+**Do not:** “What is AI?”, “Have you used ChatGPT?”, or officer-style soft intro.
+
+**Go straight to:** headline — GenAI that survives a drawing check; pillars preview (classify · prompt · verify).
 
 **Tips:**
-- Ask for a show of hands: ChatGPT for college/personal → Copilot on office laptop → Excel chart for a report. Acknowledge experience.
-- Name their world early: substation, feeder, site diary, outage message — not district administration.
-- Copilot / Fabric: “when IT enables it” — avoids promising tools they may not have on day one.
-- Keep slides on screen 30–45 seconds; read headline only, expand verbally.
+- Open with a failure story: fluent outage times wrong vs OLMS — verification is the job.
+- Name their artefacts: bay clearance, feeder register, BOQ mail, site diary, gang WhatsApp.
+- Copilot/Fabric: “when IT enables” — stack fluency, not day-one promise for every laptop.
+- 30–45 s on slide; expand verbally.
 
-**Do not:** Re-teach “what is the internet” or talk down about age.
+**Tone:** Sharp peer engineer, not trainer talking down.

@@ -7,12 +7,12 @@
   ],
   "layout": "hallucination-clinic",
   "content": {
-    "headline": "When the Draft Sounds Right but Is Wrong",
-    "body": "AI can write smooth technical text with wrong ratings, dates, or clause numbers. You sign the site diary and the mail — check against source drawings and OLMS.",
+    "headline": "False Confidence — When the Spec Sounds Perfect",
+    "body": "Models nail tone and miss ampacity, date windows, or clause numbers. Fluency triggers engineer false-confidence — your signature is on the diary and mail.",
     "bullets": [
-      "Cross-check figures, equipment names, and safety steps with your files",
-      "Answers without a page cite are riskier than answers with one",
-      "Human engineer approves — AI only accelerates the first draft"
+      "Red-team every table: ratings, bay IDs, safety sequence vs source",
+      "No page cite → higher risk than answer with manual section ref",
+      "AI accelerates draft zero — you are the checking engineer"
     ]
   }
 }

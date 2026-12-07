@@ -1,10 +1,14 @@
 # Presenter notes — Closing (28)
 
-**Goal:** Leave confidence + responsibility, not fear of AI.
+**Goal:** Edge = **verification + stack fluency** — not fear, not hype.
+
+**Do not:** “AI will replace engineers” or beginner ChatGPT encouragement.
+
+**Go straight to:** read quote — pause 2 s — one concrete next step.
 
 **Tips:**
-- Read the quote slowly; let it sit 2 seconds.
-- Callback: opening hands → they already knew ChatGPT; now they know **why it hallucinates** and **what never to paste**.
-- End with one concrete next step: “This week, one sanitized prompt for a site diary — verify with your SE.”
+- Callback opening: they knew chatbots; now they know tiers, RAG cites, deepfake pause, Copilot path.
+- Homework: one **sanitised** site-diary prompt → SE verify before send.
+- Quote on slide: “Draft fast. Check drawings slow…”
 
-**Avoid:** “AI will take your jobs.” The slide quote is about **discipline**, not hype.
+**End on discipline — room should feel capable, not overwhelmed.**

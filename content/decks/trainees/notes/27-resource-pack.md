@@ -1,10 +1,13 @@
 # Presenter notes — Resource Pack (27)
 
-**Goal:** Physical or PDF handout — tie every bullet to something they can open after training.
+**Goal:** Point to **engineer handout** — classify · prompt · verify + stack + never-upload.
+
+**Do not:** Walk every link; trainees ignore long packs.
+
+**Go straight to:** hold one-pager (print or QR); map scene 23 ↔ never-upload, scene 26 ↔ playbook, 25i ↔ Excel pipeline.
 
 **Tips:**
-- Hold up the trainee one-pager if printed; if digital, show QR or Teams folder path your org uses.
-- Map: never-upload list ↔ scene 23; playbook ↔ scene 26; Ask→Clean→Chart→Verify ↔ Excel lab.
-- Fabric summary: “read before your first Power BI townhall” — not exam material.
+- Fabric summary = “read before first Power BI townhall,” not exam cram.
+- Remind: playground prompts need sanitised context pasted in.
 
-**Young engineers:** They will ignore long PDFs. Point to **one page** and **saved prompts** only.
+**Young engineers:** one page + saved prompts beats 20-slide PDF.

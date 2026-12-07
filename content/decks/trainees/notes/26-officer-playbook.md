@@ -1,17 +1,16 @@
 # Presenter notes — Engineer Desk Playbook (26)
 
-**Note:** File id remains `26-officer-playbook`; slide title is **Engineer Desk Playbook**.
+**Note:** Scene id `26-officer-playbook`; title **Engineer Desk Playbook**.
 
-**Goal:** One slide they photograph for their phones — daily habit, not policy memorisation.
+**Goal:** One photograph slide — daily loop, not policy memorisation.
 
-**Walk through live:**
-1. Pick tool (free chat vs Copilot vs Excel).
-2. Classify paste (use DPDP tiers from earlier — quick callback).
-3. Prompt pattern — same six parts as Copilot slide.
-4. Numbers pipeline — never skip Verify.
-5. Media — label AI; deepfake pause before forward.
-6. Never-upload + escalate to SE/IT.
+**Do not:** Re-open ChatGPT intro — walk the six steps as Monday shift habit.
+
+**Go straight to:** live verbal run: tool → classify → prompt → numbers pipeline → media label → escalate.
 
 **Tips:**
-- Ask: “Where would you break the chain first?” — usually paste before classify. That’s the teaching moment.
-- Emphasise **escalate** is professional, not snitching.
+- “Where do you break first?” — almost always paste before classify.
+- Escalate to SE/IT = professional, not whistleblower framing.
+- Tie to handout section 7.
+
+**End Act V stickiness — 4 minutes max.**

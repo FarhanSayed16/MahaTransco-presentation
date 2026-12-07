@@ -1,18 +1,18 @@
 {
   "id": "12-weak-vs-enterprise",
-  "title": "Weak vs Enterprise Prompt",
+  "title": "Weak vs Engineer-Grade",
   "act": "II",
   "flags": [
     "core"
   ],
   "layout": "compare",
   "content": {
-    "headline": "Weak Prompt vs Engineer-Grade Prompt",
-    "body": "A vague ask gets generic text. A structured ask gets a draft you can check against the drawing and send to your SE.",
+    "headline": "Weak Ask vs Engineer-Grade Prompt",
+    "body": "Same model, two outcomes. Structure turns a chat toy into a first draft that survives comparison with the single-line diagram and feeder register.",
     "bullets": [
-      "Weak: \"Write about substation maintenance\" → boilerplate",
-      "Strong: role, feeder, task, limits, format → usable draft",
-      "Same pattern works in ChatGPT and Copilot"
+      "Weak: \"Write substation maintenance report\" → fluff",
+      "Strong: role + 220 kV bay + task + source drawing + table format",
+      "Pattern copies to Copilot in Word and Outlook — not only browser chat"
     ]
   }
 }

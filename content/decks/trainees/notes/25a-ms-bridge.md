@@ -1,10 +1,13 @@
-# Presenter notes — From GenAI to Copilot (25a)
+# Presenter notes — Workplace Stack Bridge (25a)
 
-**Goal:** Mental bridge from personal ChatGPT habits to M365 when licensed.
+**Goal:** Sandbox browser chat vs org M365 — same classify · prompt · verify; different data boundary.
+
+**Do not:** Re-teach ChatGPT basics before Copilot.
+
+**Go straight to:** two-column verbal: wording lab (sanitised) vs Copilot in Word/Excel with tenant rules.
 
 **Tips:**
-- Use two columns verbally: **sandbox** (ideas, wording) vs **work stack** (Copilot with IT boundaries).
-- If trainees lack Copilot licences, say clearly: “Patterns today still work in Word/Excel manually — Copilot is accelerator when it arrives.”
-- Reinforce: same classify → prompt → verify; only the data boundary changes.
+- No licence in room? Patterns still work manually — Copilot is accelerator when IT flips on.
+- Bridge from Act IV trust (DPDP) — M365 is not a paste bin for SCADA.
 
-**Common question:** “Is Copilot private?” → It follows org policy and permissions; not “more magic,” still must verify.
+**Common Q:** “Is Copilot private?” → org policy + permissions; still verify numbers.

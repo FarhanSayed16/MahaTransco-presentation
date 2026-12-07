@@ -1,19 +1,19 @@
 {
   "id": "02-promise",
-  "title": "The Promise",
+  "title": "Outcomes",
   "act": "I",
   "flags": [
     "core"
   ],
   "layout": "concept",
   "content": {
-    "headline": "What You Will Take Away",
-    "body": "No coding. Sharper prompts, a Copilot try-out, reading a simple chart, and a clear picture of Fabric — all tied to reports, site notes, and drawings you already handle.",
+    "headline": "New Workplace Skills — Not ChatGPT 101",
+    "body": "Ninety minutes of engineer-grade habit: structured prompts, RAG on manuals, DPDP tiers, deepfake hygiene on site WhatsApp, and the Copilot / Excel / Fabric stack when IT enables it.",
     "bullets": [
-      "Used ChatGPT or similar for college or personal tasks?",
-      "Tried Copilot on a laptop when your office has it?",
-      "Built a chart in Excel from outage or loading data?",
-      "Today: how it works → safety → Copilot → data → Fabric"
+      "Ship prompts for diaries, BOQ language, outage tables, contractor mail",
+      "Catch fluent wrong specs before your SE does",
+      "Use org Copilot and Excel on approved data — same verify discipline",
+      "Leave with handout + playbook you can run Monday shift"
     ]
   }
 }

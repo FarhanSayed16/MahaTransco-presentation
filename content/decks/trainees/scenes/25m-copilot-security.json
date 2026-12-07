@@ -2,17 +2,19 @@
   "id": "25m-copilot-security",
   "title": "Copilot Security",
   "act": "VI",
-  "flags": ["core"],
+  "flags": [
+    "core"
+  ],
   "layout": "checklist",
   "content": {
-    "headline": "Copilot Security for Engineers",
-    "body": "DPDP tiers and deepfake discipline apply inside Microsoft 365 too — especially on project laptops and shared drives.",
+    "headline": "M365 Copilot — Same Grid Discipline",
+    "body": "Tenant Copilot is not a bypass for DPDP tiers or deepfake hygiene. Project laptops and SharePoint paths still carry MAHATRANSCO accountability.",
     "bullets": [
-      "Use only Copilot and data paths IT approves for MAHATRANSCO",
-      "Never put grid protection, SCADA dumps, or personal IDs in unapproved AI",
-      "Practice on sanitised outage or progress samples",
-      "Check maths, units, and summaries before you brief anyone",
-      "You own what you send — same as an unsigned drawing revision"
+      "Use only IT-approved Copilot and data connections",
+      "Never route protection studies, SCADA dumps, or PII through unapproved AI",
+      "Drill on sanitised outage / progress samples in training",
+      "Check units, sums, and summary claims before briefing",
+      "Unsigned drawing rule applies to unsigned AI mail"
     ]
   }
 }

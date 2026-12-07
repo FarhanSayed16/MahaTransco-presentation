@@ -1,19 +1,19 @@
 {
   "id": "08-transformer-intuition",
-  "title": "How AI Thinks",
+  "title": "Token Loop (Optional)",
   "act": "II",
   "flags": [
-    "core"
+    "core",
+    "optional"
   ],
   "layout": "concept",
   "content": {
-    "headline": "How Does ChatGPT Answer You?",
-    "body": "Confident, polite text is not proof. By default it does not open your drawings folder or OLMS — it predicts the next token over and over.",
+    "headline": "Optional: Why Confident Text Still Lies",
+    "body": "120-minute track. Transformers repeat predict-next-token — polite wording is not evidence. That is why hallucination clinic and verification are core for you.",
     "bullets": [
-      "You type a question or paste a site note",
-      "Text splits into tokens",
-      "The model predicts the next token",
-      "You get a draft — check ratings, dates, and safety lines yourself"
+      "Paste a site note → split to tokens → predict → stream answer",
+      "No automatic bay rating or cable size from your drawing PDF",
+      "You own the technical sign-off — the model does not"
     ]
   }
 }

@@ -8,12 +8,12 @@
   ],
   "layout": "token-lab",
   "content": {
-    "headline": "How AI Reads Your Text",
-    "body": "Models read tokens, not full paragraphs. Hindi and Marathi often use more tokens than English for the same safety bullet or outage line.",
+    "headline": "Why Your Full Spec Paste Gets Truncated",
+    "body": "Models meter context in tokens — not pages. Marathi safety bullets and mixed EN/MR field notes burn window faster than English-only boilerplate.",
     "bullets": [
-      "Try one line in English, Hindi, then Marathi",
-      "Context window = how much fits in one chat",
-      "Huge PDF? Use RAG (search upload first) — e.g. NotebookLM on a manual"
+      "Compare token count: one outage line in EN vs MR vs HI",
+      "Long BOQ + drawing notes → middle clauses get lost — use RAG upload",
+      "Field docs: attach manual, ask with section cite — do not mega-paste"
     ]
   }
 }

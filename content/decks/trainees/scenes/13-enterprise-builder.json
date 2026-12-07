@@ -1,6 +1,6 @@
 {
   "id": "13-enterprise-builder",
-  "title": "Enterprise Prompt Builder",
+  "title": "Engineer Prompt Builder",
   "act": "III",
   "flags": [
     "core",
@@ -9,12 +9,12 @@
   ],
   "layout": "enterprise-builder",
   "content": {
-    "headline": "Build a Prompt for Your Desk",
-    "body": "Fill five boxes: Role, Context, Task, Limits, Format. Copy into ChatGPT, Claude, or approved Copilot.",
+    "headline": "Build a Prompt That Ships to Your Desk",
+    "body": "Five boxes: Role, Context, Task, Limits, Format. Export to approved ChatGPT, Claude, or Copilot — then verify against the drawing revision on your desk.",
     "bullets": [
-      "Try: outage note, site diary, BOQ language check, safety toolbox talk, feeder loading summary",
-      "Tight limits: no fake ratings, cite only what you pasted",
-      "AI drafts — you and your reporting officer verify before issue"
+      "Try: outage advisory, site diary, BOQ ambiguity mail, toolbox talk",
+      "Limits: cite only pasted text; flag unknown cable sizes [VERIFY]",
+      "You release to contractor or citizen channel — not the model"
     ]
   }
 }

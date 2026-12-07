@@ -8,12 +8,12 @@
   ],
   "layout": "voice-generation",
   "content": {
-    "headline": "AI Voice — Safety Lines in Local Language",
-    "body": "Paste a short toolbox or outage script. Get Marathi or Hindi audio in seconds. Label it as AI-made before any field playback or share.",
+    "headline": "AI Voice for Toolbox — Label Before Playback",
+    "body": "Optional. Paste a 20–30 s safety or shutdown script; get MR/HI audio fast. Field playback demands disclosure — not anonymous forwards.",
     "bullets": [
-      "Write a 20–30 second safety or shutdown script",
-      "Generate voice in ElevenLabs or similar",
-      "Label: \"This audio was made using AI\""
+      "Script: earthing, clearance, or planned outage citizen line",
+      "Generate in ElevenLabs or approved tool",
+      "Caption: \"Audio synthesised with AI — not a live supervisor recording\""
     ]
   }
 }

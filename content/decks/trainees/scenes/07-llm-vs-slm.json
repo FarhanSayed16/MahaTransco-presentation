@@ -7,12 +7,12 @@
   ],
   "layout": "compare",
   "content": {
-    "headline": "Cloud AI vs Local AI — Where Does Your Data Go?",
-    "body": "Before you paste a feeder list, SCADA note, or employee detail: check sensitivity, then pick the tool your IT allows.",
+    "headline": "Cloud vs On-Prem — A Data Decision",
+    "body": "Choosing a model is choosing where your paste lands. Classify the row first: public advisory text vs unpublished outage sheet vs protection snapshot.",
     "bullets": [
-      "Cloud AI — strong; your text goes to servers outside your office",
-      "Local AI — runs on approved PCs; sensitive files stay in-house",
-      "Classify the data first — then open ChatGPT or Copilot"
+      "Cloud LLM — strongest reasoning; text leaves the substation LAN",
+      "Local / on-prem SLM — IT-controlled; for sensitive drafts on approved PCs",
+      "Rule: sensitivity tier picks the tool — not whichever tab is open"
     ]
   }
 }

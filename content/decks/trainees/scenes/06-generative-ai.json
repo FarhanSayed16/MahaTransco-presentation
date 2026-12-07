@@ -1,18 +1,19 @@
 {
   "id": "06-generative-ai",
-  "title": "What is Generative AI",
+  "title": "GenAI Mechanics (Optional)",
   "act": "II",
   "flags": [
-    "core"
+    "core",
+    "optional"
   ],
   "layout": "concept",
   "content": {
-    "headline": "You Know ChatGPT — Here Is What It Is Doing",
-    "body": "Generative AI predicts text (or images) from your instructions. It is not pulling live from the grid or your drawing server — clear asks get drafts you still verify.",
+    "headline": "Optional Refresher: Prediction, Not OLMS",
+    "body": "120-minute track only. You know the UI — here is the engineer takeaway: outputs are next-token guesses, not live pulls from protection settings or your drawing server.",
     "bullets": [
-      "You prompt. It responds.",
-      "It guesses likely words — not a verified technical database.",
-      "Context + limits → drafts closer to your site or design task."
+      "Instructions in → statistically likely text out",
+      "No default access to SCADA, OLMS, or project drives",
+      "Tighter context and limits → drafts you can actually check"
     ]
   }
 }

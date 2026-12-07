@@ -8,12 +8,12 @@
   ],
   "layout": "concept",
   "content": {
-    "headline": "How Much Can One Chat Hold?",
-    "body": "Every chat has a limit. For long BOQ sheets or inspection reports, tools that search your upload beat dumping the whole file in one paste.",
+    "headline": "Context Window — When One Chat Is Not Enough",
+    "body": "Optional depth. Even large windows drop details in the middle of a 200-page spec. Engineer habit: chunk by section or RAG — then spot-check the cited page.",
     "bullets": [
-      "Small window — fine for a short mail or safety reminder",
-      "Large window — still easy to miss a clause in the middle",
-      "Spot-check numbers; never trust a blind full paste for a signed report"
+      "Short window — fine for a 40-word WhatsApp or mail polish",
+      "Large window — still blind trust fails on table row 847",
+      "Signed reports: never ship from a single unverified full paste"
     ]
   }
 }

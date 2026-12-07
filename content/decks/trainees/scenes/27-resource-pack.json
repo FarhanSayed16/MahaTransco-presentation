@@ -8,12 +8,12 @@
   "layout": "resource-pack",
   "content": {
     "headline": "Trainee Handout & Toolkit",
-    "body": "Take-home pack: one-page guide, never-upload list, Copilot prompt pattern, data checklist, Fabric summary — sized for your trainee folder or phone.",
+    "body": "Pocket pack: engineer-grade prompt pattern, never-upload list, deepfake drill, Copilot framework, Excel pipeline, Fabric one-pager — phone-friendly.",
     "bullets": [
-      "Trainee one-pager — GenAI, Copilot, privacy, site-group hygiene",
-      "Never-upload list + Engineer Desk Playbook",
-      "Copilot pattern and Ask → Clean → Chart → Verify",
-      "Fabric path — store → prepare → Power BI → Copilot (when enabled)"
+      "One-pager — classify · prompt · verify + workplace stack",
+      "Never-upload + Engineer Desk Playbook (scene 26)",
+      "Ask → Clean → Chart → Verify cheat line",
+      "Fabric path when IT connects your division dataset"
     ]
   }
 }

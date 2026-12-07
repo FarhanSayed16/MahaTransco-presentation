@@ -8,14 +8,14 @@
   "layout": "officer-playbook",
   "content": {
     "headline": "Engineer Desk Playbook",
-    "body": "Daily rhythm: pick the right tool, classify what you paste, prompt with context, verify numbers and safety lines, escalate when data is restricted or a clip looks wrong.",
+    "body": "Daily loop: tool × data class → structured prompt → verify on source → label media → escalate when restricted or when a forward smells wrong.",
     "bullets": [
-      "1. Right tool — consumer chat, Copilot, Excel, or Power BI/Fabric",
-      "2. Classify data before paste — public, internal, confidential, or no-AI",
-      "3. Prompt — role, task, feeder/site context, source, limits, format",
-      "4. Numbers — Ask → Clean → Chart → Verify on approved samples",
-      "5. Facts and media — cross-check; label AI-made photos or audio",
-      "6. Never-upload list — save good prompts; escalate doubts to IT/SE"
+      "1. Tool — consumer vs Copilot vs Excel vs Fabric/Power BI",
+      "2. Classify paste — public, internal, confidential, classified",
+      "3. Prompt — role, task, bay/feeder, source, limits, format",
+      "4. Numbers — Ask → Clean → Chart → Verify",
+      "5. Facts & media — cite or check drawing; label synthetics",
+      "6. Never-upload + saved prompts; doubts → SE / IT"
     ]
   }
 }

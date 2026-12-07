@@ -1,18 +1,18 @@
 {
   "id": "01-opening",
-  "title": "AI for Young Engineers",
+  "title": "Beyond ChatGPT",
   "act": "I",
   "flags": [
     "core"
   ],
   "layout": "title",
   "content": {
-    "headline": "AI for Young Engineers at MAHATRANSCO",
-    "body": "Welcome, trainees. You have probably used ChatGPT already — today we connect that to real work: drafts, Copilot in Office, simple charts, and what Fabric is for when IT enables it.",
+    "headline": "Beyond ChatGPT: GenAI That Survives a Drawing Check",
+    "body": "You already know chatbots. This session is what college did not teach: classify utility data, prompt like an engineer, verify every number before it hits a diary or drawing mark-up.",
     "bullets": [
-      "Use GenAI safely on site and at your desk",
-      "Copilot for reports, mail, and Excel",
-      "Charts and Fabric — same security rules as the grid"
+      "Classify before paste — SCADA and unreleased outages stay off free AI",
+      "Prompt with role, asset, source, limits — not one lazy line",
+      "Verify ratings, bays, feeder names against OLMS and drawings"
     ],
     "speaker": "Akshay Ridlan"
   }

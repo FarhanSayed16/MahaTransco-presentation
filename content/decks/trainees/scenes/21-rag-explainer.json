@@ -7,12 +7,12 @@
   ],
   "layout": "rag-explainer",
   "content": {
-    "headline": "RAG: Search Your Upload, Then Answer",
-    "body": "RAG searches the file you attached first, then answers — often with page or section references you can open in the manual or circular.",
+    "headline": "RAG: Manual In → Cited Answer Out",
+    "body": "Retrieval searches your upload first, then answers with section or page pointers — the right pattern for IS codes, OEM manuals, and public circulars.",
     "bullets": [
-      "Upload only public or IT-approved docs — never restricted grid data",
-      "Ask for a summary, clause list, or FAQ from a standard or tender",
-      "Open the cited page; you still own the technical call"
+      "Upload only IT-cleared or public PDFs — never restricted protection dumps",
+      "Ask: clause list, troubleshooting steps, FAQ from one manual",
+      "Open the cited page on the drawing check — you own the technical call"
     ]
   }
 }

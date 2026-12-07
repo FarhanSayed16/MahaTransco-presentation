@@ -8,14 +8,14 @@
   ],
   "layout": "dpdp-tiers",
   "content": {
-    "headline": "Classify the Data, Then Open the Tool",
-    "body": "Treat free online AI like shouting across a public road. Before you paste: would you be OK if this text showed up on the open internet tomorrow?",
+    "headline": "Classify Utility Data Before the Paste",
+    "body": "Free online AI is a public street. DPDP + grid discipline: tier first, tool second — same rule on personal phone and project laptop.",
     "bullets": [
-      "Never paste: employee IDs, SCADA exports, unpublished outage lists, tender internals, or contractor bank KYC",
-      "Public data — approved online AI is usually OK",
-      "Internal data — enterprise Copilot or tools IT assigns",
-      "Confidential grid or security data — on-premises AI only",
-      "Classified — no internet-connected AI"
+      "Never: SCADA exports, unreleased outage schedules, bid eval sheets, Aadhaar-linked contractor KYC",
+      "Public — gazette, press note → consumer AI usually OK",
+      "Internal — memos, drafts → enterprise Copilot / IT-assigned path",
+      "Confidential grid / citizen PII → on-prem only",
+      "Classified → no internet-connected AI"
     ]
   }
 }

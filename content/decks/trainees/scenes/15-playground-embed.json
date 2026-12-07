@@ -8,12 +8,12 @@
   ],
   "layout": "playground",
   "content": {
-    "headline": "Prompts for Trainee Toolkits",
-    "body": "Ready prompts for site diaries, spec lookups, translations, meeting notes, contractor mails, and safety reminders. Copy into your approved AI tool.",
+    "headline": "Copy-Paste Starters for Trainee Work",
+    "body": "Curated prompts: diaries, spec paraphrase, contractor chase-up, safety reminders, meeting MoM. Open playground — paste into IT-approved tool only.",
     "bullets": [
-      "Browse by category",
-      "Copy, then open ChatGPT, Claude, or Perplexity",
-      "Save what works for your division and project phase"
+      "Filter by civil vs electrical vs comms task",
+      "Copy block → paste → add your sanitised feeder/site context",
+      "Save winners to your playbook — ditch prompts that hallucinate quantities"
     ]
   }
 }

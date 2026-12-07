@@ -1,10 +1,14 @@
-# Presenter notes — The Promise (02)
+# Presenter notes — Outcomes (02)
 
-**Goal:** Set expectations: no coding, lots of verify-before-send, practical takeaways.
+**Goal:** Contract for 90 minutes — new workplace skills, not GenAI 101.
+
+**Do not:** Poll “who used ChatGPT” as the main hook — they all have; skip to outcomes list.
+
+**Go straight to:** structured prompts, RAG, DPDP tiers, deepfake drill, Copilot/Excel/Fabric path.
 
 **Tips:**
-- Frame the day as a stack: mechanics (tokens) → prompts → safety → Copilot/Fabric optional layer.
-- If the room is quiet, pair-share for 60s: “One task you already used AI for” — then harvest 2–3 examples (assignment, mail, translation).
-- Promise the **trainee handout** at the end so they stay engaged through compliance sections.
+- Map day arc in one breath: Act I constraints → prompts → ship work → trust → stack → playbook.
+- Promise **engineer handout** (scene 27) — one page + never-upload, not a policy manual.
+- Under 3 minutes; bridge into pillars (03).
 
-**Pacing:** This scene bridges energy from opening into Act II — keep it under 3 minutes.
+**Pacing:** Energy from opening lands here — be concrete (diary, drawing check, Excel verify).

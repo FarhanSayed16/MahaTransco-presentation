@@ -5,8 +5,6 @@ import { z } from "zod"
 import { SceneSchema } from "@/lib/content/schemas"
 import {
   FileText,
-  Search,
-  Video,
   ArrowRight,
   Hand,
   type LucideIcon,
@@ -15,18 +13,27 @@ import { SceneIconBadge } from "@/components/visuals/SceneIcon"
 import { GenAILoop } from "@/components/visuals/diagrams/GenAILoop"
 import { TransformerSteps } from "@/components/visuals/diagrams/TransformerSteps"
 import { CategoryConstellation } from "@/components/visuals/diagrams/CategoryConstellation"
+import { useDeck } from "@/lib/deck/DeckContext"
 
 const BULLET_ICONS: Record<string, LucideIcon[]> = {
   "02-promise": [Hand, Hand, Hand, FileText],
 }
 
-const POLL_QUESTIONS = [
+const OFFICER_POLL = [
   "Who has used ChatGPT or a similar AI chatbot at least once?",
   "Who has generated an image with AI?",
   "Who has used AI for official work — a draft, translation, or summary?",
 ]
 
+/** Advanced room pulse — not “have you heard of ChatGPT?” */
+const TRAINEE_POLL = [
+  "Who has used AI on a real college project, internship, or site report — not just chatting?",
+  "Who has caught AI inventing a number, clause, or citation?",
+  "Who has used Copilot / Excel AI / NotebookLM on work-like documents?",
+]
+
 export function ConceptSplit({ scene }: { scene: z.infer<typeof SceneSchema> }) {
+  const { deck } = useDeck()
   const bulletIcons = BULLET_ICONS[scene.id]
   const showGenAI = scene.id === "06-generative-ai"
   const showTransformer = scene.id === "08-transformer-intuition"
@@ -34,6 +41,11 @@ export function ConceptSplit({ scene }: { scene: z.infer<typeof SceneSchema> }) 
   const showPoll = scene.id === "02-promise"
   const showDiagram = showGenAI || showTransformer || showConstellation
   const [pollStep, setPollStep] = React.useState(0)
+  const pollQuestions = deck === "trainees" ? TRAINEE_POLL : OFFICER_POLL
+  const pollCloser =
+    deck === "trainees"
+      ? "Personal ChatGPT skill is common. What is rare: engineer-grade prompts, verified numbers, and the Microsoft stack at work. That is today."
+      : "That gap — personal use high, official use low — is exactly what this workshop closes."
 
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl w-full items-center">
@@ -67,13 +79,13 @@ export function ConceptSplit({ scene }: { scene: z.infer<typeof SceneSchema> }) 
         {showPoll && (
           <div className="bg-surface rounded-2xl p-8 border border-line shadow-sm accent-border-left">
             <p className="text-xs font-bold uppercase tracking-widest text-accent mb-4">
-              Quick show of hands
+              {deck === "trainees" ? "Room pulse" : "Quick show of hands"}
             </p>
             <p className="text-2xl font-display font-bold text-navy mb-6 leading-snug">
-              {POLL_QUESTIONS[pollStep]}
+              {pollQuestions[pollStep]}
             </p>
             <div className="flex gap-2 mb-6">
-              {POLL_QUESTIONS.map((_, i) => (
+              {pollQuestions.map((_, i) => (
                 <button
                   key={i}
                   type="button"
@@ -95,22 +107,15 @@ export function ConceptSplit({ scene }: { scene: z.infer<typeof SceneSchema> }) 
               <button
                 type="button"
                 className="px-4 py-2 rounded-xl bg-navy text-white text-sm font-bold disabled:opacity-50"
-                onClick={() => setPollStep((s) => Math.min(s + 1, POLL_QUESTIONS.length - 1))}
-                disabled={pollStep >= POLL_QUESTIONS.length - 1}
+                onClick={() => setPollStep((s) => Math.min(s + 1, pollQuestions.length - 1))}
+                disabled={pollStep >= pollQuestions.length - 1}
               >
-                Next question
+                Next
               </button>
             </div>
-            {pollStep === POLL_QUESTIONS.length - 1 && (
-              <div className="mt-6 border-t border-line pt-4 animate-in fade-in slide-in-from-bottom-2">
-                <p className="text-ink font-semibold mb-3">
-                  That gap — personal use high, official use low — is exactly what this workshop closes.
-                </p>
-                {scene.content.bullets && scene.content.bullets.length > 3 && (
-                  <p className="text-sm text-ink-muted bg-surface-muted p-3 rounded-xl border border-line">
-                    {scene.content.bullets[3]}
-                  </p>
-                )}
+            {pollStep === pollQuestions.length - 1 && (
+              <div className="mt-6 border-t border-line pt-4">
+                <p className="text-ink font-semibold mb-3 leading-snug">{pollCloser}</p>
               </div>
             )}
           </div>

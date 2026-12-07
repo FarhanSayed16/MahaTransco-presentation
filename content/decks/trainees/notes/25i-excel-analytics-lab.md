@@ -1,11 +1,14 @@
 # Presenter notes — Excel Analytics Lab (25i)
 
-**Goal:** Hands-on confidence with **sample** outage data — not live grid exports.
+**Goal:** Hands-on on **dummy** feeder/outage sheet — Ask → Clean → Chart → Verify.
+
+**Do not:** Paste live grid exports into consumer AI for the demo.
+
+**Go straight to:** one question (“most trips this month?”) → chart → manual row check.
 
 **Tips:**
-- Run one question aloud (“Which feeder had most trips this month?”) and show chart + prompt copy.
-- Stress **Verify**: totals must match manual sum on 2–3 rows — engineers trust calculators, not vibes.
-- Invite someone to suggest a follow-up question — shows Copilot/Excel is iterative.
-- If lab embed fails, have a static screenshot backup on the slide deck.
+- Two-row manual sum — engineers trust calculation, not chart sparkle.
+- Invite one follow-up question from room — shows iterative Copilot/Excel.
+- Static screenshot backup if embed fails.
 
-**Safety:** Remind: paste only sanitised tables in consumer AI; use approved Copilot path for internal samples.
+**Callback:** data pipeline slide (25h) and Fabric intro — same verify habit at org scale.

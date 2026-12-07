@@ -7,14 +7,14 @@
   ],
   "layout": "prompt-methods",
   "content": {
-    "headline": "Five Ways to Sharpen a Work Prompt",
-    "body": "Short, structured prompts beat one vague line. Say your role, the asset or feeder, and the output format you need.",
+    "headline": "Five Levers for Engineering Deliverables",
+    "body": "Vague asks give generic HSE boilerplate. Name your role, asset, drawing or circular ref, and the table or note format your AE expects.",
     "bullets": [
-      "Direct ask — one question. Fast, often generic.",
-      "Role — \"Act as a junior engineer drafting a site diary entry\"",
-      "Examples — paste 1–3 samples of your report or BOQ layout",
-      "Limits — word count, tone, no invented MW or cable sizes",
-      "Steps first — ask for steps before the final table (good for calculations)"
+      "Direct — one question; fast, often shallow for BOQ checks",
+      "Role — civil trainee drafting bay clearance for SE review",
+      "Few-shot — paste one approved diary row or notice layout",
+      "Limits — no invented kV, lengths, or outage windows; mark [VERIFY]",
+      "Chain-of-thought — steps first for load calcs; you audit the maths"
     ]
   }
 }

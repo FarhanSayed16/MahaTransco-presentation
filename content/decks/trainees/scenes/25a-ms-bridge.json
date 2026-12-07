@@ -1,16 +1,18 @@
 {
   "id": "25a-ms-bridge",
-  "title": "From GenAI to Copilot",
+  "title": "Workplace Stack Bridge",
   "act": "VI",
-  "flags": ["core"],
+  "flags": [
+    "core"
+  ],
   "layout": "concept",
   "content": {
-    "headline": "From ChatGPT at Home to Copilot at Work",
-    "body": "Personal GenAI is your sandbox. When IT enables it, Copilot is the day-one workplace stack inside Word, Outlook, Excel — with permissions and audit rules.",
+    "headline": "Sandbox Chat → Org Copilot / Fabric",
+    "body": "Browser GenAI hones wording on sanitised text. When MAHATRANSCO enables M365, Copilot and Fabric become day-one desk tools — same classify · prompt · verify.",
     "bullets": [
-      "Consumer chat — try wording; not for restricted grid paste",
-      "Work Copilot — drafts inside apps you already use on project laptops",
-      "Same engineer habits: classify data, prompt clearly, verify numbers"
+      "Consumer chat — phrasing lab; not for restricted grid paste",
+      "Work Copilot — inside Word, Outlook, Excel with permissions",
+      "Fabric / Power BI — trusted datasets for KPI — not copy-paste into free chat"
     ]
   }
 }

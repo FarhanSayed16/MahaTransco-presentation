@@ -2,15 +2,19 @@
   "id": "20a-threat-comms",
   "title": "Fake Channels",
   "act": "III",
-  "flags": ["optional", "lab", "shock"],
+  "flags": [
+    "optional",
+    "lab",
+    "shock"
+  ],
   "layout": "threat-comms",
   "content": {
-    "headline": "How Fakes Move on Site and Personal Chats",
-    "body": "Fake photos and clips often arrive with pressure — a project WhatsApp forward or a look-alike mail. These slides are training examples only.",
+    "headline": "How Hoaxes Ride Site and Personal Chats",
+    "body": "Optional lab. Synthetic media arrives with pressure — gang forward, look-alike domain, spoofed SE name. Training examples; verify on saved numbers.",
     "bullets": [
-      "\"Act now\" and \"forward to all gangs\" are red flags",
-      "Check sender, group admin, and official mail domain — not just the text",
-      "Do not \"confirm\" by replying on the same suspicious thread"
+      "\"Forward to all gangs\" + emotional urgency = stop",
+      "Match sender to official mahatransco.in / known mobile — not display name",
+      "Never \"confirm\" by replying inside the suspicious thread"
     ]
   }
 }

@@ -2,16 +2,18 @@
   "id": "25b-meet-copilot",
   "title": "Meet Microsoft Copilot",
   "act": "VI",
-  "flags": ["core"],
+  "flags": [
+    "core"
+  ],
   "layout": "concept",
   "content": {
-    "headline": "Meet Microsoft Copilot",
-    "body": "Copilot is generative AI inside Microsoft 365. IT controls licence, which sites it sees, and what you may attach — treat it like any official system.",
+    "headline": "Copilot — GenAI Inside M365 Boundaries",
+    "body": "Licence, tenant, and file permissions gate what Copilot sees. It drafts inside apps you already use — you still verify MW, dates, and feeder names.",
     "bullets": [
-      "Personal Copilot chat — general answers; no automatic project file access",
-      "Work Copilot — can use files you are already allowed to open",
-      "It summarises and drafts — you decide what leaves your desk",
-      "Verify MW, dates, and names before mail or report goes out"
+      "Personal Copilot chat — general; no automatic project drive access",
+      "Work Copilot — documents you may already open on SharePoint / OneDrive",
+      "Summaries and drafts — outbound mail and reports need your sign-off",
+      "Same never-upload list as browser tools"
     ]
   }
 }

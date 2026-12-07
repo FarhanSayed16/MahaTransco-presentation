@@ -1,6 +1,6 @@
 {
   "id": "18-image",
-  "title": "Instant Image",
+  "title": "Synthetic Site Media",
   "act": "III",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "image-generation",
   "content": {
-    "headline": "Is This Field Photo Real?",
-    "body": "AI can fabricate a substation or damage scene in seconds. Useful for training slides — dangerous if someone treats it as as-built evidence.",
+    "headline": "Would You Stamp This Photo as As-Built?",
+    "body": "Generators can fake conductor damage or bay views in seconds. Fine for training slides — fatal if a progress report treats it as survey evidence.",
     "bullets": [
-      "Would you accept this as proof in a progress report?",
-      "Demo: generic bay / cable trench (no real colleague faces)",
-      "Gemini, Midjourney, or ChatGPT Images — human check before any share"
+      "Progress report test: real photo vs AI still — which goes to SE?",
+      "Demo: generic trench / bay — no real colleague faces",
+      "Human check + IT label before any project WhatsApp share"
     ]
   }
 }

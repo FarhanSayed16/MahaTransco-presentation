@@ -7,12 +7,12 @@
   ],
   "layout": "temperature-dial",
   "content": {
-    "headline": "How Creative Should the Model Be?",
-    "body": "Keep it low for technical reports, safety notes, and numbers. Raise slightly for brainstorming solutions — never high for BOQ lines or protection settings.",
+    "headline": "Temperature for Official Drafts",
+    "body": "Low for anything on record: method statements, safety notes, outage timings. Slightly higher only for brainstorming layout or training examples — never for protection settings.",
     "bullets": [
-      "0.1 — steady, factual — best for reports and method statements",
-      "0.7 — more variety — ideas for layout or training examples",
-      "1.0+ — unpredictable — avoid for anything that goes on record"
+      "~0.1 — stable wording for reports and contractor letters",
+      "~0.5–0.7 — ideation for slide structure or alternate phrasing",
+      "1.0+ — off for BOQ lines, ampacities, and signed checklists"
     ]
   }
 }

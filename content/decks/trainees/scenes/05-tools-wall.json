@@ -7,13 +7,13 @@
   ],
   "layout": "tools-wall",
   "content": {
-    "headline": "AI Tools — Engineer Quick Map",
-    "body": "Which tool fits which job — and what never goes into a free chat. Click a tool for MAHATRANSCO-style examples: outages, substations, site notes.",
+    "headline": "Engineer Quick Map — Tool × Data Class",
+    "body": "Tap a tool for MAHATRANSCO-style jobs: bay clearance notes, outage advisories, drawing checklists. Red paths = never paste restricted grid or PII.",
     "bullets": [
-      "Writing → ChatGPT, Claude — daily reports and mails",
-      "Research → Perplexity, NotebookLM — specs and long PDFs",
-      "Media → image/voice/video tools — demos only; verify always",
-      "Slides and notes → Gamma, Notion AI — training decks, handouts"
+      "Writing stack — reports, mails, Marathi/Hindi notices",
+      "Research stack — manuals, IS codes, long tender PDFs (public only)",
+      "Media stack — training visuals only; label before any site forward",
+      "Work stack — M365 Copilot, Excel, Fabric when your licence allows"
     ]
   }
 }

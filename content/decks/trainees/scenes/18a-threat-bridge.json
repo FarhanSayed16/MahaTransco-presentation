@@ -2,15 +2,18 @@
   "id": "18a-threat-bridge",
   "title": "Threat Bridge",
   "act": "III",
-  "flags": ["optional", "shock"],
+  "flags": [
+    "optional",
+    "shock"
+  ],
   "layout": "concept",
   "content": {
-    "headline": "Same Apps. Help or Hoax.",
-    "body": "The tools you use to draft a report can also fake photos, voice notes, and clips. Site WhatsApp groups spread both — know the signs.",
+    "headline": "Same Stack Drafts Your Report — and Fakes the Forward",
+    "body": "Optional shock bridge. Consumer GenAI that helped your diary can fabricate voice notes and clips others forward to gang WhatsApp before you see OLMS.",
     "bullets": [
-      "Helpful drafts and scams use the same consumer apps",
-      "Trainees and field staff see fakes first — not only leadership",
-      "Fake photo, fake voice note, fake \"urgent\" forward"
+      "Helpful draft and hoax share one app ecosystem",
+      "Trainees on site groups see fakes first — not only HQ",
+      "Fake still → fake voice → fake \"urgent outage\" clip"
     ]
   }
 }

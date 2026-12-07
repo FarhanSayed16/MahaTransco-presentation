@@ -1,19 +1,19 @@
 {
   "id": "04-ai-not-app",
-  "title": "AI is not one app",
+  "title": "Tool Selection",
   "act": "I",
   "flags": [
     "core"
   ],
   "layout": "concept",
   "content": {
-    "headline": "AI Is Not One App",
-    "body": "One chat app cannot do everything. Technical reports, spec search, images, and voice often need different tools. ChatGPT is useful — not always the right one for a site diary or a BOQ check.",
+    "headline": "Pick the Tool Under Engineering Constraints",
+    "body": "One chat app cannot replace spec search, signed reports, or KPI dashboards. Match the job — and the data class — before you paste a feeder list or tender clause.",
     "bullets": [
-      "Writing → ChatGPT, Claude, Gemini — reports, mails, summaries",
-      "Research with sources → Perplexity — standards, circulars",
-      "Long PDFs → NotebookLM — manuals, tender clauses",
-      "Images, video, voice → separate tools — label before you share"
+      "Drafts & translation → ChatGPT, Claude, Copilot — sanitised text only",
+      "Standards & circulars with cites → Perplexity, NotebookLM on public PDFs",
+      "Desk numbers → Excel + Copilot on IT-approved or dummy tables",
+      "Org KPIs → Power BI / Fabric when connected — never consumer chat for live grid"
     ]
   }
 }
