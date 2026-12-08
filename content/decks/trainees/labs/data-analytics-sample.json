@@ -1,0 +1,84 @@
+{
+  "title": "Sample 220 kV Line & Substation Package Tracker (Sanitised)",
+  "subtitle": "Training dataset only — Civil + Electrical project control metrics.",
+  "columns": ["Package", "CivilPct", "ErectionPct", "BayTestPct", "OpenSnags", "DelayDays"],
+  "rows": [
+    { "Package": "Pkg-North (220 kV)", "CivilPct": 92, "ErectionPct": 85, "BayTestPct": 70, "OpenSnags": 6, "DelayDays": 8 },
+    { "Package": "Pkg-West (220 kV)", "CivilPct": 74, "ErectionPct": 48, "BayTestPct": 20, "OpenSnags": 19, "DelayDays": 27 },
+    { "Package": "Pkg-Central (400 kV)", "CivilPct": 96, "ErectionPct": 94, "BayTestPct": 88, "OpenSnags": 3, "DelayDays": 2 },
+    { "Package": "Pkg-South (132 kV)", "CivilPct": 86, "ErectionPct": 79, "BayTestPct": 52, "OpenSnags": 11, "DelayDays": 15 }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "label": "Where is the steepest Civil -> Erection handoff bottleneck?",
+      "answer": "Pkg-West: Civil foundation is at 74% while Erection lags at 48% (26-point gap) with 27 delay days — likely curing/stub hold or crane mobilisation.",
+      "chart": "delay-days"
+    },
+    {
+      "id": "q2",
+      "label": "Which package is closest to commissioning readiness?",
+      "answer": "Pkg-Central leads Bay Testing at 88% with only 3 open snags and 2 delay days — ready for final pre-commissioning sign-off checks.",
+      "chart": "bay-testing"
+    },
+    {
+      "id": "q3",
+      "label": "Where should testing & QA engineers deploy first this week?",
+      "answer": "Pkg-West (19 open snags) and Pkg-South (11 snags, Bay Testing at 52%) represent 77% of all open punch-list items.",
+      "chart": "open-snags"
+    }
+  ],
+  "charts": {
+    "delay-days": {
+      "title": "Schedule Delay Days by Package (Lower is better)",
+      "bars": [
+        { "label": "Pkg-North", "value": 8 },
+        { "label": "Pkg-West", "value": 27 },
+        { "label": "Pkg-Central", "value": 2 },
+        { "label": "Pkg-South", "value": 15 }
+      ]
+    },
+    "bay-testing": {
+      "title": "Electrical Bay Testing Completion % (Higher is better)",
+      "bars": [
+        { "label": "Pkg-North", "value": 70 },
+        { "label": "Pkg-West", "value": 20 },
+        { "label": "Pkg-Central", "value": 88 },
+        { "label": "Pkg-South", "value": 52 }
+      ]
+    },
+    "open-snags": {
+      "title": "Open Civil + Electrical Punch-List Snags",
+      "bars": [
+        { "label": "Pkg-North", "value": 6 },
+        { "label": "Pkg-West", "value": 19 },
+        { "label": "Pkg-Central", "value": 3 },
+        { "label": "Pkg-South", "value": 11 }
+      ]
+    }
+  },
+  "excelPrompt": "Using this table (Package, CivilPct, ErectionPct, BayTestPct, OpenSnags, DelayDays): (1) write an Excel formula column calculating Civil_to_Erection_Gap (=B2-C2), (2) identify the top bottleneck package, and (3) suggest a clustered bar chart for the EE weekly review. Do not invent rows.",
+  "findings": [
+    {
+      "title": "Pkg-West civil-to-erection bottleneck",
+      "evidence": "26-point gap (74% Civil vs 48% Erection), 19 open snags, and 27 delay days.",
+      "action": "Joint Civil + Erection review on stub alignment, cube results, and RoW crane access."
+    },
+    {
+      "title": "Pkg-South testing readiness lag",
+      "evidence": "Erection at 79% but Bay Testing lags at 52% with 11 open snags.",
+      "action": "Prioritise relay panel wiring & CT/PT pre-commissioning clearance before monsoon."
+    },
+    {
+      "title": "Pkg-Central is the commissioning benchmark",
+      "evidence": "88% Bay Testing complete, 3 snags, only 2 delay days.",
+      "action": "Replicate Pkg-Central's punch-list closure cadence across North and South."
+    }
+  ],
+  "kpis": [
+    { "label": "Peak Delay", "value": "27d", "hint": "Pkg-West" },
+    { "label": "Total Open Snags", "value": "39", "hint": "77% in West+South" },
+    { "label": "Best Test %", "value": "88%", "hint": "Pkg-Central" },
+    { "label": "Biggest Handoff Gap", "value": "26%", "hint": "Civil vs Erection" }
+  ]
+}

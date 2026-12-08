@@ -1,38 +1,38 @@
 [
   {
-    "id": "bay-clearance",
-    "title": "Bay Clearance Note",
-    "role": "Junior electrical engineer supporting the circle maintenance desk at a state transmission utility",
-    "context": "A 220 kV bay is scheduled for planned maintenance tonight 22:00–02:00 IST. Field teams need a short readiness note for the control room. Hospitals and critical loads are being informed via circle offices. Wrong timings are already circulating on WhatsApp.",
-    "task": "Draft a concise internal readiness note for the shift engineer and a 2-line citizen advisory line that field staff can share only after SE approval.",
-    "constraints": "Under 180 words. Calm tone. No invented feeder names or phone numbers. Mark unknowns as [VERIFY]. Do not invent outage statistics.",
-    "format": "Internal note: What / When / Why / Field checklist (3 bullets) / Citizen line (2 sentences) / Official update source."
+    "id": "tripping-brief",
+    "title": "220 kV Tripping Brief",
+    "role": "Electrical graduate trainee at a 220 kV MahaTransco substation assisting the Shift Engineer / AE (Testing)",
+    "context": "A 220 kV bay tripped on distance zone-1 protection at 14:18 IST during light drizzle. Relay target shows R-Y fault flag; patrol team is en route. Training scenario with sanitised values — no real feeder IDs or fault kA.",
+    "task": "Structure a crisp preliminary tripping note for the AE/EE covering sequence of events, immediate field verification checks, and pending evidence items.",
+    "constraints": "Max 180 words. Use SI/kV electrical terminology accurately. Do not invent CT ratios, relay settings, or fault current values. Mark every missing measurement as [VERIFY].",
+    "format": "Table: Parameter / Status / Evidence Source + 3 numbered immediate verification actions."
   },
   {
-    "id": "site-diary",
-    "title": "Site Diary Summary",
-    "role": "Civil trainee engineer writing the daily site diary for a tower foundation package",
-    "context": "Today: excavation completed for two locations, concrete pour delayed 3 hours due to rain, one safety observation on PPE near the crane. Package target is still this week. This is training data — no real package IDs.",
-    "task": "Draft a clear site-diary summary for the AE / site-in-charge, plus three follow-up actions for tomorrow.",
-    "constraints": "Max 220 words. Plain engineering English. No invented quantities or vendor names. Mark unknowns as [VERIFY].",
-    "format": "Headings: Work done / Delays / Safety / Tomorrow actions (bullets)."
+    "id": "foundation-ncr",
+    "title": "Foundation DPR & Cube NCR",
+    "role": "Civil graduate trainee supervising tower foundation and substation plinth works on a transmission line package",
+    "context": "Today: excavation completed at 2 tower locations; M25 concrete pour delayed 3 hours due to batching plant transit slump variance; 14-day cube set from Location X-04 tested below target strength margin; 1 PPE guardrail snag near crane outrigger. Sanitised training log.",
+    "task": "Draft a daily site summary for the AE (Civil) plus a formal Non-Conformance Report (NCR) hold note for the low-strength cube batch.",
+    "constraints": "Max 200 words. Plain engineering English. Do not fabricate IS-456 clause numbers or concrete MPa readings not given above. Tag missing cube MPa and mix batch IDs as [VERIFY].",
+    "format": "Headings: Progress / Concrete Quality Hold (NCR) / Safety Snag / Mandatory Checks Tomorrow."
   },
   {
-    "id": "load-shedding",
-    "title": "Outage Advisory Draft",
-    "role": "Trainee supporting public information coordination with DISCOM field offices",
-    "context": "Planned maintenance on a 220 kV bay may cause supply interruptions in selected areas tonight between 22:00 and 02:00 IST. Rumours with wrong timings are circulating on WhatsApp.",
-    "task": "Draft a citizen-facing advisory suitable for website and official WhatsApp broadcast. Stress official channels only.",
-    "constraints": "Under 180 words. Calm tone. No invented feeder names or phone numbers. Include [VERIFY] for missing facts.",
-    "format": "Short paragraphs: What / When / Why / What citizens should do / Official update source."
+    "id": "gtp-boq-rfi",
+    "title": "GTP / BOQ Clarification",
+    "role": "Graduate engineer supporting the MahaTransco project & tender cell on technical-commercial review",
+    "context": "Contractor submitted a vendor Guaranteed Technical Particulars (GTP) sheet for 220 kV isolator supports and asked whether temporary hard-standing crane pads are payable under a separate BOQ item or deemed included in civil erection rates. Training example only.",
+    "task": "Draft a formal clarification reply citing placeholder NIT/BOQ sections, highlighting the technical parameter checks needed against the specification, without conceding extra commercial claims.",
+    "constraints": "Max 150 words. Strictly neutral and contract-safe. Never invent BOQ rates, IS standards, or commercial approvals. Use [NIT CLAUSE / VERIFY] placeholders.",
+    "format": "Subject line + 3 crisp paragraphs (Reference, Technical Check, Commercial Boundary) + Sign-off."
   },
   {
-    "id": "boq-clarify",
-    "title": "BOQ Clarification Mail",
-    "role": "Junior engineer helping the tender desk with a clarification reply",
-    "context": "A bidder asked whether temporary approach road items are included in the quoted BOQ for a foundation package. Answer must stay within published tender language. Training example only.",
-    "task": "Draft a short clarification email to the bidder that points them to the relevant BOQ section placeholders and does not invent commercial terms.",
-    "constraints": "Under 120 words. Formal. No new rates. Use [VERIFY] / [SECTION] placeholders. Do not award or prefer any bidder.",
-    "format": "Subject + 3 short paragraphs + closing."
+    "id": "ptw-clearance",
+    "title": "PTW & Bay Clearance",
+    "role": "Trainee engineer coordinating planned bay maintenance readiness between substation shift staff and line crew",
+    "context": "Planned maintenance window is 22:00–02:00 IST on a 220 kV bus-coupler bay. Line crew requires Permit-to-Work (PTW) isolation, earthing switch closure, and LOTO confirmation before work begins. Unverified timings are circulating in a contractor WhatsApp group.",
+    "task": "Draft a structured shift-handover readiness checklist for the control room and a 2-line instruction reminding crews to accept PTW clearance only through official signed logs.",
+    "constraints": "Max 160 words. Safety-first tone. Do not invent feeder names, breaker IDs, or phone numbers. Mark missing tag numbers as [VERIFY].",
+    "format": "Pre-PTW Isolation Checklist (bullets) + Control Room Verification Gate + Crew Communication Rule."
   }
 ]

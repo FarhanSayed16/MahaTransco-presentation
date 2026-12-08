@@ -1,36 +1,36 @@
 {
-  "title": "MAHATRANSCO trainee task — Copilot prompt",
+  "title": "Copilot in Word / Outlook — Technical Escalation Pattern",
   "fields": [
     {
       "key": "role",
       "label": "Role",
-      "value": "You help a junior MAHATRANSCO engineer draft clear desk notes for the circle office."
+      "value": "You support a MahaTransco graduate engineer preparing an internal technical review note for the AE / EE."
     },
     {
       "key": "task",
       "label": "Task",
-      "value": "Draft a short note asking field units to confirm planned maintenance readiness for tonight."
+      "value": "Summarise the referenced @DPR_Log and draft a crisp escalation mail flagging civil-to-electrical handoff delays and open PTW readiness checks."
     },
     {
       "key": "context",
       "label": "Context",
-      "value": "Maintenance window is tonight 10 PM–2 AM on selected feeders. Citizens must use official channels only. Training example with sanitised details."
+      "value": "Planned 220 kV bay commissioning is scheduled next week. Two plinth anchor-bolt tolerances need civil re-verification before equipment erection starts. Training scenario with sanitised data."
     },
     {
       "key": "source",
-      "label": "Source",
-      "value": "Use only the facts in this prompt. Do not invent feeder names, phone numbers, or outage statistics."
+      "label": "Grounding Source",
+      "value": "Reference only the attached @file table and facts in this prompt. Never invent feeder names, tolerances, or phone numbers."
     },
     {
       "key": "constraints",
       "label": "Constraints",
-      "value": "Clear formal tone. Max 120 words. No confidential or personal data. Mark unknowns as [VERIFY]."
+      "value": "Max 140 words. Direct engineering English. Use SI/mm/kV units only where stated. Tag every missing datum as [VERIFY]."
     },
     {
       "key": "output",
       "label": "Output",
-      "value": "Return: (1) subject line (2) note body (3) three follow-up checklist items for the trainee engineer."
+      "value": "Return: (1) crisp email Subject, (2) 3-row Blocker Table (Item | Discipline | Owner), and (3) 3 pre-commissioning checks before sign-off."
     }
   ],
-  "disclaimer": "Features depend on Microsoft 365 Copilot licensing and IT permissions. Use approved/sanitised examples only."
+  "disclaimer": "Ground with @file inside your MahaTransco M365 tenant — verify outputs against drawings before sending."
 }

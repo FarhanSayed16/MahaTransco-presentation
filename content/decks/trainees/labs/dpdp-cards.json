@@ -1,0 +1,11 @@
+[
+  { "id": "t1", "label": "Published Tender (NIT)", "tier": 1 },
+  { "id": "t2", "label": "Indian Standard (IS-456) / CEA Code", "tier": 1 },
+  { "id": "t3", "label": "Public Safety Poster", "tier": 1 },
+  { "id": "t4", "label": "Sanitised Daily Progress Report (DPR)", "tier": 2 },
+  { "id": "t5", "label": "Weekly Package Review", "tier": 2 },
+  { "id": "t6", "label": "Unpublished Bill of Quantities (BOQ) L1/L2", "tier": 3 },
+  { "id": "t7", "label": "Labour Aadhaar & Bank Roll", "tier": 3 },
+  { "id": "t8", "label": "220 kV Single Line Diagram (SLD) & Relay Settings", "tier": 4 },
+  { "id": "t9", "label": "Live SLDC / SCADA Telemetry", "tier": 4 }
+]

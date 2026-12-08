@@ -1,0 +1,88 @@
+{
+  "apps": [
+    {
+      "id": "word",
+      "name": "Word",
+      "helps": [
+        "Draft method statements, NCRs, and AE technical notes from bullet logs",
+        "Restructure messy inspection notes against an @file template",
+        "Check consistency of units (kV, MPa, mm) and highlight missing [VERIFY] gaps"
+      ],
+      "avoid": [
+        "Referencing live SCADA topologies or restricted substation coordinates",
+        "Approving generated technical clauses without checking IS/IEC/NIT PDFs"
+      ],
+      "example": "Turn @Site_Log bullets into a structured M25 Cube NCR note."
+    },
+    {
+      "id": "outlook",
+      "name": "Outlook",
+      "helps": [
+        "Draft crisp contractor RFI follow-ups and delay notices",
+        "Summarise 30-mail vendor/testing threads into open issues and owners",
+        "Extract contractual deadlines and pending test witnesses from correspondence"
+      ],
+      "avoid": [
+        "Sending commercial commitments or EOT concessions without EE approval",
+        "Attaching unpublished L1/L2 BOQ evaluations to external threads"
+      ],
+      "example": "Summarise this contractor RFI chain into open actions and overdue dates."
+    },
+    {
+      "id": "teams",
+      "name": "Teams",
+      "helps": [
+        "Convert commissioning review calls into Civil vs Electrical snag trackers",
+        "Identify unresolved blockers and assign owners with due dates",
+        "Draft shift-handover recap notes straight from meeting decisions"
+      ],
+      "avoid": [
+        "Treating AI meeting recaps as signed PTW or statutory clearance records",
+        "Sharing sensitive site security discussions in open cross-vendor channels"
+      ],
+      "example": "Turn today's snag review call into a Category-A/B punch-list table."
+    },
+    {
+      "id": "excel",
+      "name": "Excel",
+      "helps": [
+        "Generate XLOOKUP, SUMIFS, and Power Query steps to clean contractor DPRs",
+        "Flag BOQ quantity variances, delay hotspots, and civil-to-electrical bottlenecks",
+        "Build pivot summaries and clean bar/trend visuals for weekly reviews"
+      ],
+      "avoid": [
+        "Accepting generated formulas without auditing 2–3 edge rows (#N/A, units)",
+        "Using unverified AI-calculated numbers in JMR billing sheets"
+      ],
+      "example": "Write a SUMIFS formula comparing DPR poured volume vs BOQ target by tower."
+    },
+    {
+      "id": "powerpoint",
+      "name": "PowerPoint",
+      "helps": [
+        "Build monthly SE/CE package review decks from an approved Word/Excel brief",
+        "Generate clean executive takeaways: Bottleneck -> Root Cause -> Recovery Plan",
+        "Draft crisp speaker notes for technical review presentations"
+      ],
+      "avoid": [
+        "Letting AI invent completion % or project milestones on management slides",
+        "Pasting unredacted vendor prices onto shared review decks"
+      ],
+      "example": "Create a 5-slide monthly substation package progress review from @Summary."
+    },
+    {
+      "id": "powerbi",
+      "name": "Power BI",
+      "helps": [
+        "Slice governed Fabric/OneLake circle & package KPIs in real time",
+        "Ask Copilot plain-English questions over certified semantic models",
+        "Spot recurring tripping feeders, delayed bays, and contractor NCR trends"
+      ],
+      "avoid": [
+        "Publishing uncertified pilot tables as official MIS performance",
+        "Exposing contractor PII or confidential rates in shared workspace views"
+      ],
+      "example": "Rank transmission packages by Civil-to-Erection handoff lag this quarter."
+    }
+  ]
+}

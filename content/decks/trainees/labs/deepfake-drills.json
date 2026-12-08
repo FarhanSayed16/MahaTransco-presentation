@@ -1,0 +1,26 @@
+[
+  {
+    "step": "PAUSE",
+    "desc": "* Stop before executing any urgent switching, PTW, or payment instruction.\n* \"Do it now before the system locks\" or \"paper PTW will follow\" are classic social-engineering traps.\n* Never rush safety or commercial actions."
+  },
+  {
+    "step": "SOURCE",
+    "desc": "* Check the transport channel and sender domain.\n* Is it official ERP/SAP, verified company email, or a forwarded WhatsApp audio/external lookalike domain?\n* Anonymous forwards and personal numbers fail immediately."
+  },
+  {
+    "step": "INSPECT",
+    "desc": "* Inspect site photos for lighting mismatches, missing EXIF/GPS tags, or duplicated concrete/tower textures.\n* Check emails for `.pdf.xlsm` double extensions or altered bank mandates.\n* Check audio/video for flat cadence or unnatural pauses."
+  },
+  {
+    "step": "SEARCH",
+    "desc": "* Cross-check against official MahaTransco portals, NIT portals, and your circle review schedule.\n* Reverse-search suspicious field/substation incident clips.\n* Unverified claims stay quarantined until confirmed."
+  },
+  {
+    "step": "VERIFY",
+    "desc": "* Call the Control Room, SLDC desk, AE, or EE on a known directory number — never reply on the same suspicious thread.\n* Confirm PTW numbers, relay changes, or CPRI lab certificates on official logs."
+  },
+  {
+    "step": "ESCALATE",
+    "desc": "* Do not forward unverified clips in contractor or site WhatsApp groups.\n* Preserve screenshots/headers and report immediately to your AE/SE and MahaTransco IT / Cyber Cell."
+  }
+]

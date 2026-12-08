@@ -1,0 +1,22 @@
+[
+  {
+    "id": "extract-limits",
+    "label": "Limits + Clauses",
+    "prompt": "From the uploaded standard/manual, extract every mandatory engineering tolerance, test value, or minimum clearance into a table: Parameter | Required Value & Unit | Exact Clause & Page Number. Do not paraphrase numbers."
+  },
+  {
+    "id": "precomm-checklist",
+    "label": "Commissioning Checklist",
+    "prompt": "Build a step-by-step pre-commissioning or inspection checklist strictly from this document. Include the exact section/page reference next to every step and mark any missing test acceptance value as [VERIFY IN OEM MANUAL]."
+  },
+  {
+    "id": "gtp-gap",
+    "label": "Spec vs GTP Gaps",
+    "prompt": "Identify the 8 most critical compliance requirements in this specification that a vendor's Guaranteed Technical Particulars (GTP) or contractor method statement must satisfy, citing page numbers for each."
+  },
+  {
+    "id": "ae-memo",
+    "label": "AE Technical Memo",
+    "prompt": "Draft a one-page technical brief for the Assistant Engineer / Executive Engineer summarising compliance obligations, hold points, and test witnesses required in this document. List explicitly what the uploaded PDF does not cover."
+  }
+]

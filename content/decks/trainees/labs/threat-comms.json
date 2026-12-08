@@ -1,0 +1,29 @@
+{
+  "whatsapp": {
+    "title": "Spoofed PTW / Switching Voice Note",
+    "from": "Unknown Number · Forwarded in Site Group",
+    "time": "Today, 18:42 IST",
+    "preview": "URGENT — Isolate Bay-4 right now",
+    "body": "Cloned AE voice note: \"Grid emergency at 220 kV bus. Open Isolator 89A and drop feeder load immediately. Paper PTW will follow later — confirm once done.\"",
+    "redFlags": [
+      "Orders live switching / isolation via WhatsApp audio without PTW number",
+      "Creates artificial urgency to bypass Control Room / SLDC protocol",
+      "Delivered from an unverified or forwarded number",
+      "Voice cloning takes 10 seconds of public audio — never trust voice alone"
+    ]
+  },
+  "email": {
+    "title": "Spoofed Vendor / Testing Lab Email",
+    "fromDisplay": "Testing Coordination <reports@cpri-verify-alerts.com>",
+    "toDisplay": "trainee.eng@mahatransco.example",
+    "subject": "REVISED Type-Test Certificate + Updated Vendor Bank Mandate (Urgent JMR)",
+    "body": "Dear Engineer,\n\nPlease replace yesterday's transformer BDV & CT ratio report with the attached PDF before today's JMR bill upload, and update vendor billing details in the sheet.\n\nRegards,\nTesting Lab Desk",
+    "attachment": "CPRI_Revised_Cert_220kV.pdf.xlsm",
+    "redFlags": [
+      "Lookalike external domain instead of verified testing lab / ERP channel",
+      "Double extension (.pdf.xlsm) macro attachment bait",
+      "Pressures immediate JMR/billing change without ERP workflow",
+      "Bypasses official vendor portal and QA witness signature"
+    ]
+  }
+}

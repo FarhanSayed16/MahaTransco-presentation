@@ -1,0 +1,22 @@
+[
+  {
+    "step": "1. Zero-shot (Baseline)",
+    "prompt": "Check this concrete and substation bay update and write a report."
+  },
+  {
+    "step": "2. Domain Role + Scope",
+    "prompt": "Act as a Civil/Electrical Graduate Trainee at MahaTransco preparing a weekly review note for the Executive Engineer on a 220 kV substation package. Write a concise technical status summary."
+  },
+  {
+    "step": "3. Few-Shot Output Schema",
+    "prompt": "Act as a MahaTransco Graduate Engineer preparing a package status note.\n\nFollow this exact structure:\n- Discipline: [Civil / Electrical]\n- Completed vs Target: [numeric % only if given]\n- Critical Blocker: [1 line]\n- Next Gate: [test / clearance required]\n\nConvert these raw notes into that schema: 'Foundation plinth M25 poured at Bay-2; earth mat continuity pending; cable trench covers short by 14 units.'"
+  },
+  {
+    "step": "4. Hard Engineering Guardrails",
+    "prompt": "Act as a MahaTransco Graduate Engineer.\n\nRules:\n- Keep under 120 words.\n- Use exact SI units (kV, mm, MPa, ohm) only where present in source.\n- Never interpolate missing test readings or IS-code numbers.\n- Tag any unverified quantity or date as [VERIFY].\n\nConvert these notes into a 4-row table (Activity | Status | Blocker | Verification Gate): 'Foundation plinth M25 poured at Bay-2; earth mat continuity pending; cable trench covers short by 14 units.'"
+  },
+  {
+    "step": "5. Chain-of-Verification",
+    "prompt": "Act as a MahaTransco Graduate Engineer.\n\nInput notes: 'Foundation plinth M25 poured at Bay-2; earth mat continuity pending; cable trench covers short by 14 units.'\n\nStep 1: List every physical quantity, unit, and dependency explicitly present vs missing.\nStep 2: Identify the Civil-to-Electrical handoff risk before bay erection.\nStep 3: Output the final AE-ready table (Activity | Status | Blocker | [VERIFY] Tag). Zero invented standards or dates."
+  }
+]
