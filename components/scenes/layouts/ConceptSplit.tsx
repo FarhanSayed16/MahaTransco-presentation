@@ -25,11 +25,11 @@ const OFFICER_POLL = [
   "Who has used AI for official work - a draft, translation, or summary?",
 ]
 
-/** Room pulse for AI-familiar young engineers */
+/** Room pulse for AI-fluent Civil & Electrical graduate engineers */
 const TRAINEE_POLL = [
-  "Who has used AI on a real project or site report?",
-  "Who has caught AI inventing a wrong number?",
-  "Who has tried Copilot, Excel AI, or NotebookLM?",
+  "Who already uses AI for technical reading, Excel formulas, or reports?",
+  "Who has caught AI inventing an IS/IEC clause, unit, or formula?",
+  "Who can list what MahaTransco data is illegal to paste into public AI?",
 ]
 
 export function ConceptSplit({ scene }: { scene: z.infer<typeof SceneSchema> }) {
@@ -44,7 +44,7 @@ export function ConceptSplit({ scene }: { scene: z.infer<typeof SceneSchema> }) 
   const pollQuestions = deck === "trainees" ? TRAINEE_POLL : OFFICER_POLL
   const pollCloser =
     deck === "trainees"
-      ? "Most of you already use ChatGPT. Today we focus on safer work prompts, checking numbers, and Copilot at the office."
+      ? "Speed without verification is liability. Today we lock down data tiers, high-precision engineering prompts, grounded RAG, and Copilot + Fabric."
       : "That gap - personal use high, official use low - is exactly what this workshop closes."
 
   return (

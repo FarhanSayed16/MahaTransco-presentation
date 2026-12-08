@@ -79,7 +79,8 @@
 .act-tint-II,
 .act-tint-III,
 .act-tint-IV,
-.act-tint-V {
+.act-tint-V,
+.act-tint-VI {
   /* Act tint sits under the image via background color peeking at edges */
 }
 
@@ -88,6 +89,7 @@
 .act-tint-III { background-color: var(--act-iii); }
 .act-tint-IV { background-color: var(--act-iv); }
 .act-tint-V { background-color: var(--act-v); }
+.act-tint-VI { background-color: var(--act-v); }
 
 .scene-stage {
   position: relative;

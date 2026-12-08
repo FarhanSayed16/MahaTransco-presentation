@@ -1,13 +1,14 @@
-﻿"use client"
+"use client"
 
 import * as React from "react"
 import { usePresentation } from "@/lib/navigation/PresentationContext"
+import { useDeck } from "@/lib/deck/DeckContext"
 import { openInTool } from "@/lib/tools/openInTool"
 import toolsData from "@/content/tools.json"
 
 type Tool = { id: string; name: string; url: string; category: string }
 
-const SCENE_DEMOS: Record<string, { label: string; toolId: string; text: string }[]> = {
+const OFFICER_DEMOS: Record<string, { label: string; toolId: string; text: string }[]> = {
   "14-live-writing-demo": [
     {
       label: "Open ChatGPT",
@@ -67,14 +68,70 @@ const SCENE_DEMOS: Record<string, { label: string; toolId: string; text: string 
   ],
 }
 
+const TRAINEE_DEMOS: Record<string, { label: string; toolId: string; text: string }[]> = {
+  "14-live-writing-demo": [
+    {
+      label: "Open ChatGPT",
+      toolId: "chatgpt",
+      text: "Convert these raw field notes into a structured Daily Progress Report (DPR) table with columns: Activity | Discipline (Civil/Electrical) | Status | Delay/Blocker | Action Owner. Mark missing values as [VERIFY].",
+    },
+    {
+      label: "Open Claude",
+      toolId: "claude",
+      text: "Convert these raw field notes into a structured Daily Progress Report (DPR) table with columns: Activity | Discipline (Civil/Electrical) | Status | Delay/Blocker | Action Owner. Mark missing values as [VERIFY].",
+    },
+  ],
+  "18-image": [
+    {
+      label: "Open Gemini",
+      toolId: "gemini",
+      text: "Create a clean instructional safety poster showing PPE and Lockout-Tagout (LOTO) barriers near an outdoor 220 kV substation bay. Clear labels, documentary lighting, no real faces or company logos.",
+    },
+  ],
+  "17-persona-lab": [
+    {
+      label: "Copy Engineer Rules",
+      toolId: "chatgpt",
+      text: "Act as a senior technical assistant to a MahaTransco Project Engineer (Civil/Electrical). Enforce SI/kV/MPa/MT units, separate verified facts from [VERIFY] gaps, never interpolate missing BOQ or test ratings, and cite only clause numbers present in the supplied document.",
+    },
+  ],
+  "21-rag-explainer": [
+    {
+      label: "Open NotebookLM",
+      toolId: "perplexity",
+      text: "Extract all mandatory test tolerances, protection settings, or concrete/earthing limits from the uploaded standard with exact clause and page numbers. List gaps not specified in the text.",
+    },
+  ],
+  "20-video-shock": [
+    {
+      label: "Open HeyGen",
+      toolId: "heygen",
+      text: "Safety reminder for the substation team: never isolate a bay or change protection settings based on a WhatsApp voice note or video. Always verify via official PTW and control room log. AI training demo.",
+    },
+  ],
+  default: [
+    {
+      label: "Open ChatGPT",
+      toolId: "chatgpt",
+      text: "Act as a MahaTransco Project Engineer assistant (Civil/Electrical). Keep answers concise, use SI units, cite only supplied context, never invent ratings or clause numbers, and tag missing inputs as [VERIFY].",
+    },
+    {
+      label: "Open Copilot",
+      toolId: "copilot",
+      text: "Summarise this sanitised project note into (1) key technical findings, (2) civil/electrical handoff dependencies, and (3) owner-tagged next actions. Mark gaps as [VERIFY].",
+    },
+  ],
+}
+
 export function DemoTray() {
   const { showDemoTray, currentSceneData, toggleDemoTray } = usePresentation()
+  const { deck } = useDeck()
   const tools = toolsData as Tool[]
 
   if (!showDemoTray) return null
 
-  const demos =
-    (currentSceneData?.id && SCENE_DEMOS[currentSceneData.id]) || SCENE_DEMOS.default
+  const map = deck === "trainees" ? TRAINEE_DEMOS : OFFICER_DEMOS
+  const demos = (currentSceneData?.id && map[currentSceneData.id]) || map.default
 
   return (
     <div className="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 bg-navy border border-white/20 rounded-2xl shadow-2xl p-6 flex flex-wrap gap-4 backdrop-blur-xl max-w-[90vw] justify-center">

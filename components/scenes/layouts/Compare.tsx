@@ -12,7 +12,7 @@ import { LlmSlmSplit } from "@/components/visuals/diagrams/LlmSlmSplit"
 import { useDeck } from "@/lib/deck/DeckContext"
 
 const WEAK_OFFICER = "Write a letter about land records."
-const WEAK_TRAINEE = "Write a letter about the outage."
+const WEAK_TRAINEE = "Summarise this substation fault and concrete issue for my senior."
 
 const STRONG_OFFICER = `[ROLE]
 You help a District Magistrate with clear official notes.
@@ -32,21 +32,20 @@ Draft a short guidance note for SDMs on rollout phases.
 Bulleted actions, most important first.`
 
 const STRONG_TRAINEE = `[ROLE]
-You help a junior MAHATRANSCO engineer write clear desk notes.
+Junior Project Engineer (220 kV Substation & Civil Package) briefing the AE / EE.
 
 [CONTEXT]
-Planned maintenance on a 220 kV bay tonight 22:00-02:00.
+Bay-2 tripped on Zone-1 R-Y flag (14:18 IST); M25 plinth cube test from Loc X-04 showed low 14-day margin.
 
 [TASK]
-Draft a short readiness note for the shift engineer, plus 2 lines for citizens (SE must approve).
+Structure a preliminary technical escalation separating verified facts from field checks needed.
 
 [RULES]
-- Max 180 words
-- Calm and clear
-- Do not invent feeder names or phone numbers - mark gaps as [VERIFY]
+- SI units only (kV, MPa, mm) — never invent CT ratios or IS-456 clause numbers
+- Tag missing test readings as [VERIFY]
 
 [FORMAT]
-Short note headings + 2 citizen lines`
+Markdown table: Stream | Observation | Pending Check | Owner`
 
 export function Compare({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   const { deck } = useDeck()
@@ -93,7 +92,11 @@ export function Compare({ scene }: { scene: z.infer<typeof SceneSchema> }) {
             <p className="font-mono text-xs mb-2 bg-surface-muted p-2.5 rounded-lg">
               &ldquo;{WEAK}&rdquo;
             </p>
-            <p className="text-sm text-ink-muted">Result: vague essay - nobody would sign it.</p>
+            <p className="text-sm text-ink-muted">
+              {deck === "trainees"
+                ? "Result: generic prose — hides missing ratings and mixes Civil/Electrical accountability."
+                : "Result: vague essay - nobody would sign it."}
+            </p>
           </div>
           <div className="bg-good/5 border-2 border-good/30 p-4 rounded-xl">
             <div className="flex items-center gap-2 mb-2">
@@ -103,7 +106,11 @@ export function Compare({ scene }: { scene: z.infer<typeof SceneSchema> }) {
             <pre className="font-mono text-[11px] whitespace-pre-wrap mb-2 bg-surface-muted p-2.5 rounded-lg leading-snug line-clamp-8">
               {showStrong ? STRONG : STRONG.slice(0, 160) + "…"}
             </pre>
-            <p className="text-sm text-ink-muted mb-2">Result: clear actions you can edit and sign.</p>
+            <p className="text-sm text-ink-muted mb-2">
+              {deck === "trainees"
+                ? "Result: structured engineering table with explicit [VERIFY] gaps ready for AE review."
+                : "Result: clear actions you can edit and sign."}
+            </p>
             <div className="flex flex-wrap gap-2">
               <Button
                 variant="secondary"
