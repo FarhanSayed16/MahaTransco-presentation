@@ -16,8 +16,9 @@ import { PresenterCue } from "@/components/presenter/PresenterCue"
 import { Button } from "@/components/ui/Button"
 import { openInTool } from "@/lib/tools/openInTool"
 import toolsData from "@/content/tools.json"
+import { useDeck } from "@/lib/deck/DeckContext"
 
-const STEPS = [
+const OFFICER_STEPS = [
   {
     id: "onelake",
     title: "OneLake",
@@ -50,7 +51,43 @@ const STEPS = [
   },
 ]
 
+const TRAINEE_STEPS = [
+  {
+    id: "onelake",
+    title: "OneLake",
+    body: "Single enterprise data lake connecting SAP, package logs, and asset registers.",
+    icon: Database,
+  },
+  {
+    id: "store",
+    title: "Lakehouse / Warehouse",
+    body: "Cleansed, schema-enforced Civil, Electrical & Testing tables — zero VLOOKUP chaos.",
+    icon: Warehouse,
+  },
+  {
+    id: "pipelines",
+    title: "Dataflows / Pipelines",
+    body: "Automated scheduled refresh from site sheets and enterprise feeds.",
+    icon: Workflow,
+  },
+  {
+    id: "powerbi",
+    title: "Power BI Semantic Model",
+    body: "Certified KPI dashboards tracking circle delays, snags, and tripping metrics.",
+    icon: BarChart3,
+  },
+  {
+    id: "copilot",
+    title: "Copilot in Fabric",
+    body: "Query certified models in natural language or generate DAX/SQL — respecting workspace ACLs.",
+    icon: Sparkles,
+  },
+]
+
 export function FabricArchitecture({ scene }: { scene: z.infer<typeof SceneSchema> }) {
+  const { deck } = useDeck()
+  const isTrainees = deck === "trainees"
+  const STEPS = isTrainees ? TRAINEE_STEPS : OFFICER_STEPS
   const [step, setStep] = React.useState(0)
   const tools = toolsData as Array<{ id: string; name: string; url: string; category: string }>
   const active = STEPS[step]
@@ -107,10 +144,14 @@ export function FabricArchitecture({ scene }: { scene: z.infer<typeof SceneSchem
 
         <div className="bg-surface border border-line rounded-xl p-4 shadow-sm flex flex-col justify-center gap-2">
           <p className="text-base font-semibold text-navy">
-            Trusted data → clean tables → dashboards → ask in plain words.
+            {isTrainees
+              ? "Standardised site inputs -> Lakehouse -> Power BI -> Copilot queries."
+              : "Trusted data → clean tables → dashboards → ask in plain words."}
           </p>
           <p className="text-xs text-ink-muted">
-            Excel is for quick samples. Fabric is for shared, governed organisation data.
+            {isTrainees
+              ? "Excel handles single-package checks; your MahaTransco Fabric workspace scales governed analytics across circles."
+              : "Excel is for quick samples. Fabric is for shared, governed organisation data."}
           </p>
           <div className="flex flex-wrap gap-2 pt-1">
             <Button

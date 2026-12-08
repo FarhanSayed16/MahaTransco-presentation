@@ -3,12 +3,14 @@
 import * as React from "react"
 import { z } from "zod"
 import { SceneSchema } from "@/lib/content/schemas"
-import drillsData from "@/content/labs/deepfake-drills.json"
+import officerDrills from "@/content/labs/deepfake-drills.json"
+import traineeDrills from "@/content/decks/trainees/labs/deepfake-drills.json"
 import { Pause, Radio, ScanEye, Search, ShieldCheck, Megaphone } from "lucide-react"
 import { SceneIconBadge } from "@/components/visuals/SceneIcon"
 import type { LucideIcon } from "lucide-react"
 import ReactMarkdown from "react-markdown"
 import { PresenterCue } from "@/components/presenter/PresenterCue"
+import { useDeck } from "@/lib/deck/DeckContext"
 
 type Drill = { step: string; desc: string }
 
@@ -31,7 +33,8 @@ const COLORS = [
 ]
 
 export function DeepfakeDrill({ scene }: { scene: z.infer<typeof SceneSchema> }) {
-  const drills = drillsData as Drill[]
+  const { deck } = useDeck()
+  const drills = (deck === "trainees" ? traineeDrills : officerDrills) as Drill[]
   const [activeStep, setActiveStep] = React.useState(0)
   const active = drills[activeStep]
   const ActiveIcon = ICONS[active.step] || ShieldCheck

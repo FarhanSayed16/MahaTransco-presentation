@@ -3,7 +3,9 @@
 import * as React from "react"
 import { z } from "zod"
 import { SceneSchema } from "@/lib/content/schemas"
-import lab from "@/content/labs/copilot-office-map.json"
+import officerLab from "@/content/labs/copilot-office-map.json"
+import traineeLab from "@/content/decks/trainees/labs/copilot-office-map.json"
+import { useDeck } from "@/lib/deck/DeckContext"
 import {
   FileText,
   Mail,
@@ -26,6 +28,8 @@ const ICONS: Record<string, LucideIcon> = {
 }
 
 export function CopilotOfficeMap({ scene }: { scene: z.infer<typeof SceneSchema> }) {
+  const { deck } = useDeck()
+  const lab = deck === "trainees" ? traineeLab : officerLab
   const [activeId, setActiveId] = React.useState(lab.apps[0]?.id ?? "word")
   const active = lab.apps.find((a) => a.id === activeId) ?? lab.apps[0]
   const ActiveIcon = ICONS[active.id] || FileText

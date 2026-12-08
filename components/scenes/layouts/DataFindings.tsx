@@ -3,14 +3,18 @@
 import * as React from "react"
 import { z } from "zod"
 import { SceneSchema } from "@/lib/content/schemas"
-import lab from "@/content/labs/data-analytics-sample.json"
+import officerLab from "@/content/labs/data-analytics-sample.json"
+import traineeLab from "@/content/decks/trainees/labs/data-analytics-sample.json"
 import { SceneIconBadge } from "@/components/visuals/SceneIcon"
 import { PresenterCue } from "@/components/presenter/PresenterCue"
 import { ArrowRight } from "lucide-react"
+import { useDeck } from "@/lib/deck/DeckContext"
 
 export function DataFindings({ scene }: { scene: z.infer<typeof SceneSchema> }) {
+  const { deck } = useDeck()
+  const lab = deck === "trainees" ? traineeLab : officerLab
   const [active, setActive] = React.useState(0)
-  const finding = lab.findings[active]
+  const finding = lab.findings[active] ?? lab.findings[0]
 
   return (
     <div className="flex flex-col w-full max-w-7xl">

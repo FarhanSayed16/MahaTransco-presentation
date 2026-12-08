@@ -3,24 +3,38 @@
 import * as React from "react"
 import { z } from "zod"
 import { SceneSchema } from "@/lib/content/schemas"
-import lab from "@/content/labs/data-analytics-sample.json"
+import officerLab from "@/content/labs/data-analytics-sample.json"
+import traineeLab from "@/content/decks/trainees/labs/data-analytics-sample.json"
 import { Button } from "@/components/ui/Button"
 import { openInTool } from "@/lib/tools/openInTool"
 import toolsData from "@/content/tools.json"
 import { Copy, Table2 } from "lucide-react"
 import { SceneIconBadge } from "@/components/visuals/SceneIcon"
 import { PresenterCue } from "@/components/presenter/PresenterCue"
+import { useDeck } from "@/lib/deck/DeckContext"
 
-/** March-only rows — keeps the table short on the projector */
-const MARCH_ROWS = lab.rows.filter((r) => r.Month === "Mar")
+const OFFICER_MARCH_ROWS = officerLab.rows.filter((r) => r.Month === "Mar")
+
+const TRAINEE_HEADERS: { key: keyof (typeof traineeLab.rows)[number]; label: string; suffix?: string }[] = [
+  { key: "Package", label: "Package" },
+  { key: "CivilPct", label: "Civil", suffix: "%" },
+  { key: "ErectionPct", label: "Erection", suffix: "%" },
+  { key: "BayTestPct", label: "Bay Test", suffix: "%" },
+  { key: "OpenSnags", label: "Snags" },
+  { key: "DelayDays", label: "Delay", suffix: "d" },
+]
 
 export function DataAnalyticsLab({ scene }: { scene: z.infer<typeof SceneSchema> }) {
+  const { deck } = useDeck()
+  const isTrainees = deck === "trainees"
+  const lab = isTrainees ? traineeLab : officerLab
   const [qId, setQId] = React.useState(lab.questions[0]?.id ?? "q1")
   const [copied, setCopied] = React.useState(false)
   const tools = toolsData as Array<{ id: string; name: string; url: string; category: string }>
 
   const question = lab.questions.find((q) => q.id === qId) ?? lab.questions[0]
-  const chart = lab.charts[question.chart as keyof typeof lab.charts]
+  const charts = lab.charts as Record<string, { title: string; bars: Array<{ label: string; value: number }> }>
+  const chart = charts[question.chart] ?? Object.values(charts)[0]
   const maxBar = Math.max(...chart.bars.map((b) => b.value), 1)
 
   const copyPrompt = async () => {
@@ -44,35 +58,71 @@ export function DataAnalyticsLab({ scene }: { scene: z.infer<typeof SceneSchema>
       <p className="text-sm text-ink-muted mb-2">{scene.content.body}</p>
 
       <PresenterCue className="mb-2" title="Lab">
-        Click a question. Show the chart. Copy the Excel prompt only if you will demo live.
+        {isTrainees
+          ? "Walk the Civil -> Erection -> Bay Test bottlenecks, then copy the formula prompt."
+          : "Click a question. Show the chart. Copy the Excel prompt only if you will demo live."}
       </PresenterCue>
 
       <div className="grid lg:grid-cols-2 gap-3">
         <div className="bg-surface border border-line rounded-xl p-3 shadow-sm">
           <p className="text-[10px] font-bold uppercase tracking-widest text-ink-muted mb-2 flex items-center gap-1.5">
-            <Table2 size={12} /> Sample — March only (training data)
+            <Table2 size={12} />{" "}
+            {isTrainees
+              ? "Sanitised Package Progress & Snag Log (Training Data)"
+              : "Sample — March only (training data)"}
           </p>
-          <table className="w-full text-left border-collapse">
-            <thead>
-              <tr className="border-b border-line">
-                {["Circle", "OutageHours", "Incidents", "RestoredSameDayPct"].map((c) => (
-                  <th key={c} className="py-1.5 pr-2 font-bold text-navy text-[10px] uppercase">
-                    {c === "RestoredSameDayPct" ? "Restored %" : c}
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {MARCH_ROWS.map((row) => (
-                <tr key={row.Circle} className="border-b border-line/50">
-                  <td className="py-1.5 pr-2 text-sm font-semibold text-navy">{row.Circle}</td>
-                  <td className="py-1.5 pr-2 text-sm font-mono text-ink">{row.OutageHours}</td>
-                  <td className="py-1.5 pr-2 text-sm font-mono text-ink">{row.Incidents}</td>
-                  <td className="py-1.5 pr-2 text-sm font-mono text-ink">{row.RestoredSameDayPct}%</td>
+          {isTrainees ? (
+            <table className="w-full text-left border-collapse">
+              <thead>
+                <tr className="border-b border-line">
+                  {TRAINEE_HEADERS.map((h) => (
+                    <th key={h.key} className="py-1.5 pr-2 font-bold text-navy text-[10px] uppercase">
+                      {h.label}
+                    </th>
+                  ))}
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {traineeLab.rows.map((row) => (
+                  <tr key={row.Package} className="border-b border-line/50">
+                    {TRAINEE_HEADERS.map((h, i) => (
+                      <td
+                        key={h.key}
+                        className={`py-1.5 pr-2 ${
+                          i === 0 ? "text-xs md:text-sm font-semibold text-navy" : "text-xs md:text-sm font-mono text-ink"
+                        }`}
+                      >
+                        {row[h.key]}
+                        {h.suffix ?? ""}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          ) : (
+            <table className="w-full text-left border-collapse">
+              <thead>
+                <tr className="border-b border-line">
+                  {["Circle", "OutageHours", "Incidents", "RestoredSameDayPct"].map((c) => (
+                    <th key={c} className="py-1.5 pr-2 font-bold text-navy text-[10px] uppercase">
+                      {c === "RestoredSameDayPct" ? "Restored %" : c}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {OFFICER_MARCH_ROWS.map((row) => (
+                  <tr key={row.Circle} className="border-b border-line/50">
+                    <td className="py-1.5 pr-2 text-sm font-semibold text-navy">{row.Circle}</td>
+                    <td className="py-1.5 pr-2 text-sm font-mono text-ink">{row.OutageHours}</td>
+                    <td className="py-1.5 pr-2 text-sm font-mono text-ink">{row.Incidents}</td>
+                    <td className="py-1.5 pr-2 text-sm font-mono text-ink">{row.RestoredSameDayPct}%</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
         </div>
 
         <div className="flex flex-col gap-2">
@@ -119,7 +169,7 @@ export function DataAnalyticsLab({ scene }: { scene: z.infer<typeof SceneSchema>
           <div className="flex flex-wrap gap-2">
             <Button onClick={copyPrompt} className="!py-1.5 !text-xs">
               <Copy size={12} />
-              {copied ? "Copied" : "Copy Excel prompt"}
+              {copied ? "Copied" : isTrainees ? "Copy Excel / Formula Prompt" : "Copy Excel prompt"}
             </Button>
             <Button
               variant="secondary"

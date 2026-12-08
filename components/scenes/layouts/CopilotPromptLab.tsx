@@ -5,6 +5,7 @@ import { z } from "zod"
 import { SceneSchema } from "@/lib/content/schemas"
 import officerLab from "@/content/decks/officers/labs/copilot-prompt.json"
 import traineeLab from "@/content/decks/trainees/labs/copilot-prompt.json"
+import traineeLab25e from "@/content/decks/trainees/labs/copilot-lab-25e.json"
 import { Button } from "@/components/ui/Button"
 import { openInTool } from "@/lib/tools/openInTool"
 import toolsData from "@/content/tools.json"
@@ -15,7 +16,12 @@ import { useDeck } from "@/lib/deck/DeckContext"
 
 export function CopilotPromptLab({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   const { deck } = useDeck()
-  const lab = deck === "trainees" ? traineeLab : officerLab
+  const lab =
+    deck === "trainees"
+      ? scene.id === "25e-copilot-lab"
+        ? traineeLab25e
+        : traineeLab
+      : officerLab
   const [copied, setCopied] = React.useState(false)
   const tools = toolsData as Array<{ id: string; name: string; url: string; category: string }>
   const assembled = lab.fields.map((f) => `${f.label}: ${f.value}`).join("\n\n")
@@ -78,7 +84,9 @@ export function CopilotPromptLab({ scene }: { scene: z.infer<typeof SceneSchema>
         >
           Open ChatGPT
         </Button>
-        <span className="text-[10px] text-ink-muted">Needs licence / IT access</span>
+        <span className="text-[10px] text-ink-muted">
+          {deck === "trainees" ? lab.disclaimer : "Needs licence / IT access"}
+        </span>
       </div>
     </div>
   )

@@ -5,8 +5,12 @@ import { SceneSchema } from "@/lib/content/schemas"
 import { AlertOctagon, CheckCircle, ArrowRight } from "lucide-react"
 import { SceneIconBadge } from "@/components/visuals/SceneIcon"
 import { VerifyLoop } from "@/components/visuals/diagrams/VerifyLoop"
+import { useDeck } from "@/lib/deck/DeckContext"
 
 export function HallucinationClinic({ scene }: { scene: z.infer<typeof SceneSchema> }) {
+  const { deck } = useDeck()
+  const isTrainees = deck === "trainees"
+
   return (
     <div className="flex flex-col w-full max-w-5xl items-center">
       <div className="flex items-center gap-2 mb-1">
@@ -24,19 +28,27 @@ export function HallucinationClinic({ scene }: { scene: z.infer<typeof SceneSche
         <div className="bg-bad/5 border border-bad/20 rounded-xl p-3">
           <div className="flex items-center gap-2 mb-1">
             <AlertOctagon size={16} className="text-bad" />
-            <h3 className="font-bold text-bad text-sm">Ungrounded answer</h3>
+            <h3 className="font-bold text-bad text-sm">
+              {isTrainees ? "Ungrounded engineering claim" : "Ungrounded answer"}
+            </h3>
           </div>
           <p className="text-sm text-ink leading-snug">
-            Sounds sure. May invent sections or budget numbers. No real source.
+            {isTrainees
+              ? "Fluent prose inventing Indian Standard (IS-456) cover thickness, 220 kV Current Transformer (CT) burden, or relay pickup limits with zero source."
+              : "Sounds sure. May invent sections or budget numbers. No real source."}
           </p>
         </div>
         <div className="bg-good/5 border border-good/20 rounded-xl p-3">
           <div className="flex items-center gap-2 mb-1">
             <CheckCircle size={16} className="text-good" />
-            <h3 className="font-bold text-good text-sm">Answer with sources</h3>
+            <h3 className="font-bold text-good text-sm">
+              {isTrainees ? "Clause-cited verification" : "Answer with sources"}
+            </h3>
           </div>
           <p className="text-sm text-ink leading-snug">
-            Uses your document. Shows page numbers. Still check — safer start.
+            {isTrainees
+              ? "Grounded in uploaded OEM/IS PDF with page citations, plus direct calculation check before Assistant Engineer (AE) sign-off."
+              : "Uses your document. Shows page numbers. Still check — safer start."}
           </p>
         </div>
       </div>
