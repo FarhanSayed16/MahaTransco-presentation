@@ -12,20 +12,25 @@ import { useDeck } from "@/lib/deck/DeckContext"
 const ICONS: Record<string, LucideIcon> = {
   "Officer Handout (takeaways + prompts)": FileText,
   "Trainee Handout (takeaways + prompts)": FileText,
+  "Civil & Electrical Field AI Handout": FileText,
   "Prompt Playground": BookOpen,
+  "Engineering Prompt Library": BookOpen,
   "Never-Upload Checklist": ShieldAlert,
+  "CII & Utility Never-Upload Matrix": ShieldAlert,
   "Officer OS Playbook": ListChecks,
   "DM Persona Rules": UserCog,
   "Verification Checklist": ShieldAlert,
+  "Drawing & Spec Verification Gate": ShieldAlert,
   "One-page Cheat Sheet": FileText,
   "Participant Notes": FileText,
   "All Prompts (one file)": FileText,
 }
 
 export function ResourcePack({ scene }: { scene: z.infer<typeof SceneSchema> }) {
-  const { resources } = useDeck()
+  const { deck, resources } = useDeck()
   const items = resources.items
-  const liveUrl = useLiveSiteUrl("/playground")
+  const playgroundPath = deck === "trainees" ? "/playground?deck=trainees" : "/playground"
+  const liveUrl = useLiveSiteUrl(playgroundPath)
   const host = liveSiteDisplayHost(liveUrl)
 
   return (
@@ -61,14 +66,17 @@ export function ResourcePack({ scene }: { scene: z.infer<typeof SceneSchema> }) 
           <a href={liveUrl} target="_blank" rel="noopener noreferrer" title={liveUrl}>
             <QRCode value={liveUrl} size={100} />
           </a>
-          <span className="text-[10px] font-bold text-navy uppercase tracking-widest">Playground</span>
+          <span className="text-[10px] font-bold text-navy uppercase tracking-widest">
+            {deck === "trainees" ? "Engineer Playground" : "Playground"}
+          </span>
           <a
             href={liveUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="text-accent text-xs font-mono hover:underline break-all text-center"
           >
-            {host}/playground
+            {host}
+            {playgroundPath}
           </a>
         </div>
       </div>

@@ -21,7 +21,7 @@ const PRIMARY_IDS = [
   "fabric",
 ]
 
-const HINTS: Record<string, { use: string; avoid: string }> = {
+const OFFICER_HINTS: Record<string, { use: string; avoid: string }> = {
   chatgpt: { use: "Drafts, rewrites, brainstorming", avoid: "Secret or personal data" },
   claude: { use: "Long careful documents", avoid: "Classified or secret files" },
   gemini: { use: "Draft + image in one place", avoid: "Confidential uploads" },
@@ -37,8 +37,21 @@ const HINTS: Record<string, { use: string; avoid: string }> = {
   gamma: { use: "Slide outlines", avoid: "Unreviewed official decks" },
 }
 
+const TRAINEE_HINTS: Record<string, { use: string; avoid: string }> = {
+  chatgpt: { use: "Python/VBA scripts, Daily Progress Reports (DPR), technical rewrites", avoid: "Single Line Diagrams (SLD), relay settings, SCADA, or tender rates" },
+  claude: { use: "Method statements, Non-Conformance Reports (NCR), Request for Information (RFI)", avoid: "Unpublished tender evaluations or confidential specifications" },
+  gemini: { use: "Safety training posters & visual communication drafts", avoid: "CAD drawings, Single Line Diagrams (SLD), or confidential site photos" },
+  copilot: { use: "M365 tenant Word, Outlook & Teams drafts via @file grounding", avoid: "Skipping manual verification against drawings & Indian Standards (IS)" },
+  perplexity: { use: "Equipment standards & precedent lookups with live source links", avoid: "Treating web summaries as Indian Standards (IS) / IEC / CEA authority" },
+  notebooklm: { use: "Page-cited Q&A across public Indian Standards (IS), IEC, CEA & tender NIT PDFs", avoid: "Uploading restricted grid/substation PDFs or unpublished bids" },
+  excel: { use: "Copilot XLOOKUP, SUMIFS, Power Query & Bill of Quantities (BOQ) cleanup", avoid: "Certifying Joint Measurement Records (JMR) without auditing edge rows" },
+  powerbi: { use: "Circle & package Key Performance Indicators (KPI) over certified Fabric models", avoid: "Publishing pilot visuals as official MIS performance" },
+  fabric: { use: "OneLake, Lakehouse & Dataflows unifying package/ERP data", avoid: "Bypassing workspace Access Control Lists (ACL) or unverified inputs" },
+}
+
 export function ToolsWall({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   const { deck } = useDeck()
+  const HINTS = deck === "trainees" ? TRAINEE_HINTS : OFFICER_HINTS
   const all = toolsData as Tool[]
   const tools = all.filter((t) => PRIMARY_IDS.includes(t.id))
   const [selected, setSelected] = React.useState<Tool | null>(tools[0] ?? null)
@@ -56,7 +69,7 @@ export function ToolsWall({ scene }: { scene: z.infer<typeof SceneSchema> }) {
       </h2>
       <p className="text-sm text-ink-muted mb-4">
         {deck === "trainees"
-          ? "Tap a tool. See when to use it and when to avoid it."
+          ? scene.content.body || "Click a tool to inspect its engineering fit and utility data boundary."
           : scene.content.body}
       </p>
 

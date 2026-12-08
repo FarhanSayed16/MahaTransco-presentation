@@ -6,25 +6,34 @@ import {
   PenLine,
   Search,
   Image,
-  Video,
-  Mic,
+  Table2,
   Workflow,
   BookOpen,
-  type LucideIcon,
 } from "lucide-react"
+import { useDeck } from "@/lib/deck/DeckContext"
 
-const NODES = [
+const OFFICER_NODES = [
   { icon: PenLine, label: "Writing", use: "Circulars, D.O. letters & Summaries", tools: "ChatGPT, Claude 3.5" },
   { icon: Search, label: "Research", use: "Policy & deep-dive research", tools: "Perplexity, NotebookLM" },
   { icon: Image, label: "Image", use: "Campaign & social media visuals", tools: "Midjourney, DALL-E 3" },
-  { icon: Video, label: "Video", use: "Training shorts & outreach", tools: "HeyGen, Runway" },
-  { icon: Mic, label: "Voice", use: "Explainers & automated IVR", tools: "ElevenLabs, Bhashini" },
-  { icon: Workflow, label: "Automate", use: "Linking tools together", tools: "Make.com, Zapier" },
   { icon: BookOpen, label: "Knowledge", use: "Chat with your private files", tools: "Enterprise RAG setups" },
+  { icon: Workflow, label: "Automate", use: "Linking tools together", tools: "Make.com, Zapier" },
+  { icon: Table2, label: "Data & BI", use: "Excel tables & dashboards", tools: "Excel, Power BI, Fabric" },
+]
+
+const TRAINEE_NODES = [
+  { icon: PenLine, label: "Field Docs", use: "Daily Progress Reports (DPR), Non-Conformance (NCR) & Permit-to-Work (PTW)", tools: "Copilot Word, Claude, ChatGPT" },
+  { icon: BookOpen, label: "Specs RAG", use: "Query public Indian Standards (IS), IEC, CEA & Tender (NIT) PDFs", tools: "NotebookLM (page citations)" },
+  { icon: Table2, label: "Excel & Code", use: "Bill of Quantities (BOQ) XLOOKUP, Power Query, Python & BI", tools: "Excel Copilot, Fabric, Power BI" },
+  { icon: Search, label: "Standards", use: "Verified engineering precedent search & OEM datasheets", tools: "Perplexity + OEM manuals" },
+  { icon: Image, label: "Visual Audit", use: "PPE safety posters & fake site-photo detection (no CAD/SLD)", tools: "Gemini" },
+  { icon: Workflow, label: "Automate", use: "Teams commissioning snag trackers & action alerts", tools: "Teams Copilot, Power Automate" },
 ]
 
 export function CategoryConstellation() {
   const reduce = useReducedMotion()
+  const { deck } = useDeck()
+  const NODES = deck === "trainees" ? TRAINEE_NODES : OFFICER_NODES
   const [active, setActive] = React.useState(0)
   const ActiveIcon = NODES[active].icon
 

@@ -11,10 +11,13 @@ import lab from "@/content/labs/threat-image.json"
 import { Copy, ImagePlus, ArrowRight } from "lucide-react"
 import { SceneIconBadge } from "@/components/visuals/SceneIcon"
 import { PresenterCue } from "@/components/presenter/PresenterCue"
+import { useDeck } from "@/lib/deck/DeckContext"
 
 type Tab = "utility" | "trump"
 
 export function ThreatImage({ scene }: { scene: z.infer<typeof SceneSchema> }) {
+  const { deck } = useDeck()
+  const isTrainees = deck === "trainees"
   const [tab, setTab] = React.useState<Tab>("utility")
   const [copied, setCopied] = React.useState(false)
   const tools = toolsData as Array<{ id: string; name: string; url: string; category: string }>
@@ -107,7 +110,9 @@ export function ThreatImage({ scene }: { scene: z.infer<typeof SceneSchema> }) {
           </div>
           <p className="text-sm text-ink flex items-start gap-2">
             <ArrowRight size={14} className="text-accent shrink-0 mt-0.5" />
-            {demo.teach}
+            {isTrainees && tab === "utility"
+              ? "Would you certify a JMR billing milestone from a forwarded photo without GPS/EXIF metadata and physical witness logs?"
+              : demo.teach}
           </p>
         </div>
       </div>

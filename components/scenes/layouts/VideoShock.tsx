@@ -1,4 +1,4 @@
-﻿"use client"
+"use client"
 
 import * as React from "react"
 import { z } from "zod"
@@ -9,10 +9,12 @@ import lab from "@/content/labs/video-shock.json"
 import { Button } from "@/components/ui/Button"
 import { Video, Copy, User, Landmark, Play } from "lucide-react"
 import { PresenterCue } from "@/components/presenter/PresenterCue"
+import { useDeck } from "@/lib/deck/DeckContext"
 
 type DemoKey = "presenter" | "trump"
 
 export function VideoShock({ scene }: { scene: z.infer<typeof SceneSchema> }) {
+  const { deck } = useDeck()
   const [active, setActive] = React.useState<DemoKey>("presenter")
   const [copied, setCopied] = React.useState(false)
   const [backupOk, setBackupOk] = React.useState(false)
@@ -133,7 +135,9 @@ export function VideoShock({ scene }: { scene: z.infer<typeof SceneSchema> }) {
                 <li>3. Play full-screen for the room</li>
               </ol>
               <p className="text-xs text-ink-muted border-t border-line pt-2 mt-1">
-                {lab.closingLine}
+                {deck === "trainees"
+                  ? "Never bypass PTW, switching, or vendor ERP controls based on a video or voice clip — verify out-of-band."
+                  : lab.closingLine}
               </p>
             </div>
           )}

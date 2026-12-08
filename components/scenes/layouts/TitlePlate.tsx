@@ -11,14 +11,17 @@ import { PresenterCue } from "@/components/presenter/PresenterCue"
 import { useDeck } from "@/lib/deck/DeckContext"
 
 export function TitlePlate({ scene }: { scene: z.infer<typeof SceneSchema> }) {
-  const { joinPath } = useDeck()
+  const { deck, joinPath } = useDeck()
   const liveUrl = useLiveSiteUrl(joinPath === "/" ? "" : joinPath)
   const host = liveSiteDisplayHost(liveUrl)
 
   return (
     <div className="relative mx-auto flex max-w-6xl w-full flex-col md:flex-row items-center justify-between gap-6 px-2">
       <div className="flex-1 text-left flex flex-col items-start min-w-0">
-        <LogoLockup align="left" />
+        <LogoLockup
+          align="left"
+          subtitle={deck === "trainees" ? "Civil & Electrical Graduate Cohort" : "Administrative Leadership"}
+        />
         <h1 className="mb-3 font-display text-3xl font-bold leading-[1.15] text-navy md:text-4xl lg:text-5xl max-w-3xl">
           {scene.content.headline}
         </h1>

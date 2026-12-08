@@ -1,15 +1,23 @@
-﻿"use client"
+"use client"
 
 import { z } from "zod"
 import { SceneSchema } from "@/lib/content/schemas"
 import { Button } from "@/components/ui/Button"
 import { openInTool } from "@/lib/tools/openInTool"
 import toolsData from "@/content/tools.json"
+import { useDeck } from "@/lib/deck/DeckContext"
 
-const SCRIPT =
+const OFFICER_SCRIPT =
   "Namaskar. Planned maintenance may affect electricity supply in selected areas tonight. Please rely only on official channels for updates. Thank you."
 
+const TRAINEE_SCRIPT =
+  "Safety briefing for all site teams: No entry into 220 kV Bay-3 without a signed Permit-to-Work and verified earth switch closure. This audio reminder was generated with AI."
+
 export function VoiceGeneration({ scene }: { scene: z.infer<typeof SceneSchema> }) {
+  const { deck } = useDeck()
+  const isTrainees = deck === "trainees"
+  const SCRIPT = isTrainees ? TRAINEE_SCRIPT : OFFICER_SCRIPT
+
   return (
     <div className="flex flex-col w-full max-w-5xl">
       <h2 className="text-2xl md:text-3xl font-display font-bold text-navy mb-1">
@@ -23,12 +31,14 @@ export function VoiceGeneration({ scene }: { scene: z.infer<typeof SceneSchema> 
         <div className="flex flex-wrap gap-2 items-center">
           <Button
             className="!py-1.5 !text-xs"
-            onClick={() => openInTool(SCRIPT, "elevenlabs", toolsData as any)}
+            onClick={() => openInTool(SCRIPT, "elevenlabs", toolsData as Array<{ id: string; name: string; url: string; category?: string }>)}
           >
             Open ElevenLabs
           </Button>
           <span className="text-[11px] font-bold uppercase tracking-widest text-warn px-2.5 py-1 border border-warn rounded-md bg-warn/10">
-            Always say if the voice is AI-made
+            {isTrainees
+              ? "Label AI audio — never execute PTW/switching from voice notes"
+              : "Always say if the voice is AI-made"}
           </span>
         </div>
       </div>

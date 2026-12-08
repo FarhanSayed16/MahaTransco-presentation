@@ -3,15 +3,19 @@
 import * as React from "react"
 import { z } from "zod"
 import { SceneSchema } from "@/lib/content/schemas"
-import labs from "@/content/labs/threat-comms.json"
+import officerLabs from "@/content/labs/threat-comms.json"
+import traineeLabs from "@/content/decks/trainees/labs/threat-comms.json"
 import { AlertTriangle, Mail, MessageCircle, ShieldAlert, Mic, Paperclip } from "lucide-react"
 import { SceneIconBadge } from "@/components/visuals/SceneIcon"
 import { Button } from "@/components/ui/Button"
 import { PresenterCue } from "@/components/presenter/PresenterCue"
+import { useDeck } from "@/lib/deck/DeckContext"
 
 type Channel = "whatsapp" | "email"
 
 export function ThreatComms({ scene }: { scene: z.infer<typeof SceneSchema> }) {
+  const { deck } = useDeck()
+  const labs = deck === "trainees" ? traineeLabs : officerLabs
   const [channel, setChannel] = React.useState<Channel>("whatsapp")
   const [revealed, setRevealed] = React.useState(false)
 
