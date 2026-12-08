@@ -3,15 +3,16 @@
 import * as React from "react"
 import { motion, useReducedMotion } from "framer-motion"
 import { FileWarning, SearchCheck, Stamp, ArrowRight } from "lucide-react"
-
-const STEPS = [
-  { icon: FileWarning, label: "Draft", sub: "AI sounds sure" },
-  { icon: SearchCheck, label: "Verify", sub: "Check a source" },
-  { icon: Stamp, label: "Sign", sub: "Officer owns it" },
-]
+import { useDeck } from "@/lib/deck/DeckContext"
 
 export function VerifyLoop() {
   const reduce = useReducedMotion()
+  const { deck } = useDeck()
+  const steps = [
+    { icon: FileWarning, label: "Draft", sub: "AI sounds sure" },
+    { icon: SearchCheck, label: "Verify", sub: deck === "trainees" ? "Check SLD / IS code" : "Check a source" },
+    { icon: Stamp, label: "Sign", sub: deck === "trainees" ? "Engineer owns sign-off" : "Officer owns it" },
+  ]
 
   return (
     <div className="w-full bg-surface border border-line rounded-2xl p-5 mb-6 shadow-sm">
@@ -19,7 +20,7 @@ export function VerifyLoop() {
         Verification loop
       </p>
       <div className="flex flex-wrap items-center justify-center gap-2">
-        {STEPS.map((s, i) => (
+        {steps.map((s, i) => (
           <React.Fragment key={s.label}>
             <motion.div
               className="flex flex-col items-center gap-1 min-w-[88px]"
@@ -33,7 +34,7 @@ export function VerifyLoop() {
               <span className="font-bold text-navy text-sm">{s.label}</span>
               <span className="text-[10px] text-ink-muted">{s.sub}</span>
             </motion.div>
-            {i < STEPS.length - 1 && (
+            {i < steps.length - 1 && (
               <ArrowRight size={16} className="text-ink-muted hidden sm:block mb-4" />
             )}
           </React.Fragment>

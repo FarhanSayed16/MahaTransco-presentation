@@ -1,8 +1,8 @@
 {
-  "title": "Beyond ChatGPT - Work AI for Young Engineers",
+  "title": "AI Engineering Masterclass — MahaTransco Trainees",
   "presenter": "Akshay Ridlan",
   "profiles": [60, 90, 120],
-  "liveUrl": "https://maha-transco-presentation.vercel.app",
+  "liveUrl": "https://the-ai-master-class.vercel.app",
   "basePath": "/trainees",
   "audience": "trainees"
 }

@@ -1,8 +1,8 @@
 {
-  "I": "Start",
-  "II": "Better Prompts",
-  "III": "Real Work",
-  "IV": "Trust",
-  "VI": "Office Tools",
-  "V": "Take Home"
+  "I": "Engineering Baseline",
+  "II": "Mechanics & Prompting",
+  "III": "Workflows & Media Risk",
+  "IV": "RAG, Verification & CII",
+  "V": "Copilot, Excel & Fabric",
+  "VI": "Day-1 Engineer OS"
 }

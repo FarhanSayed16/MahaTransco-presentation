@@ -1,0 +1,26 @@
+{
+  "demoName": "One Field Input -> Four Project Deliverables",
+  "basePrompt": "Raw Field & Shift Log (Sanitised Training Sample):\n- Tower Loc T-14: M25 foundation concreting completed (18 m3); 7-day cube test due next Tue.\n- 220 kV Bay-3: SF6 breaker timing test pending OEM kit arrival; PTW NOT issued yet.\n- Delay: 2.5 hrs rain hold on crane boom assembly; trench cover delivery short by 12 slabs.\n- Safety snag: 1 helper observed inside barricade without chin-strap helmet near excavator.\n\nTask: Convert these raw notes into a clean Daily Progress Report (DPR) table for the AE with columns: Asset/Location | Stream (Civil/Electrical/Safety) | Work Done | Delay/Shortfall | [VERIFY] Action Needed. Keep strictly factual; mark missing IDs as [VERIFY].",
+  "steps": [
+    {
+      "id": "dpr-table",
+      "label": "1. Structured DPR",
+      "prompt": "Raw Field & Shift Log (Sanitised Training Sample):\n- Tower Loc T-14: M25 foundation concreting completed (18 m3); 7-day cube test due next Tue.\n- 220 kV Bay-3: SF6 breaker timing test pending OEM kit arrival; PTW NOT issued yet.\n- Delay: 2.5 hrs rain hold on crane boom assembly; trench cover delivery short by 12 slabs.\n- Safety snag: 1 helper observed inside barricade without chin-strap helmet near excavator.\n\nTask: Convert these raw notes into a clean Daily Progress Report (DPR) table for the AE with columns: Asset/Location | Stream (Civil/Electrical/Safety) | Work Done | Delay/Shortfall | [VERIFY] Action Needed. Keep strictly factual; mark missing IDs as [VERIFY]."
+    },
+    {
+      "id": "rfi-mail",
+      "label": "2. AE / EE Escalation",
+      "prompt": "Using the exact facts from the DPR above, draft a concise formal email (max 110 words) to the AE / Contractor PM requesting immediate dispatch of the 12 missing trench slabs and confirming the OEM timing-kit date before PTW scheduling. Do not invent contract numbers or penalties."
+    },
+    {
+      "id": "toolbox-mr",
+      "label": "3. Bilingual Crew Brief",
+      "prompt": "Convert the safety observation and PTW rule from those notes into a 60-second morning Toolbox Talk for site workers in simple English plus Marathi (Devanagari): PPE chin-strap compliance near heavy machinery and strict no-entry on Bay-3 without signed PTW."
+    },
+    {
+      "id": "csv-row",
+      "label": "4. Excel / CSV Export",
+      "prompt": "Extract those exact facts as clean CSV rows (no prose) with header: Date,Location,Discipline,Qty_or_Status,Delay_Hours,Open_Action,Verify_Flag — so I can paste straight into my package Excel tracker. Use [VERIFY] for missing Date."
+    }
+  ]
+}

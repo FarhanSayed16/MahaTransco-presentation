@@ -1,0 +1,36 @@
+{
+  "title": "Lab: Teams Commissioning & Snag-Review MOM → Action Matrix",
+  "fields": [
+    {
+      "key": "role",
+      "label": "Role",
+      "value": "Act as a Project Control Assistant converting raw Microsoft Teams commissioning meeting notes into an actionable snag-closure tracker."
+    },
+    {
+      "key": "task",
+      "label": "Task",
+      "value": "Extract all civil and electrical punch-list items, assign discipline ownership, and flag items blocking bay energisation."
+    },
+    {
+      "key": "context",
+      "label": "Context",
+      "value": "35-minute Teams review covering control room trench covers, CT marshalling box gland sealing, earth-pit resistance re-test, and JMR sign-off. Training sample only."
+    },
+    {
+      "key": "source",
+      "label": "Grounding Source",
+      "value": "Use only statements captured in the Teams transcript / recap. Do not extrapolate test values, contractor penalties, or target dates."
+    },
+    {
+      "key": "constraints",
+      "label": "Constraints",
+      "value": "Zero fluff. Flag ambiguous speaker commitments as [OWNER / DATE VERIFY]. Separate Category-A (energisation blocker) from Category-B snags."
+    },
+    {
+      "key": "output",
+      "label": "Output",
+      "value": "Markdown table: Sl. | Snag Item | Stream (Civil/Elec) | Priority (A/B) | Owner | Due Date | Verification Needed."
+    }
+  ],
+  "disclaimer": "Run inside M365 Teams / Copilot with tenant permissions — confirm owners before circulating MOM."
+}

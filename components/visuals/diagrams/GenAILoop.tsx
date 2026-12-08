@@ -3,6 +3,7 @@
 import * as React from "react"
 import { motion, useReducedMotion } from "framer-motion"
 import { MessageSquare, Cpu, Sparkles, ArrowRight } from "lucide-react"
+import { useDeck } from "@/lib/deck/DeckContext"
 
 const STEPS = [
   { icon: MessageSquare, label: "Prompt", sub: "Your instruction" },
@@ -12,6 +13,7 @@ const STEPS = [
 
 export function GenAILoop() {
   const reduce = useReducedMotion()
+  const { deck } = useDeck()
 
   return (
     <div className="w-full bg-surface border border-line rounded-2xl p-6 md:p-8 shadow-sm">
@@ -38,7 +40,9 @@ export function GenAILoop() {
         ))}
       </div>
       <p className="mt-6 text-center text-sm text-ink-muted">
-        It predicts likely text — it does not look up a government database.
+        {deck === "trainees"
+          ? "LLMs predict probable tokens — they do not solve load-flow, short-circuit, or structural math."
+          : "It predicts likely text — it does not look up a government database."}
       </p>
     </div>
   )
