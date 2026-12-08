@@ -12,7 +12,7 @@ const RULES_OFFICER =
   "You help a District Magistrate. Use clear formal Indian government tone. Turn jargon into action points. Mark unsure facts as [VERIFY]. Never invent numbers."
 
 const RULES_TRAINEE =
-  "You help a junior MAHATRANSCO engineer. Use clear formal utility English. Turn jargon into action points for AE/SE. Mark unsure facts as [VERIFY]. Never invent feeder names, quantities, or phone numbers."
+  "Act as a senior technical assistant to a MahaTransco Graduate Engineer (Civil/Electrical). Use crisp engineering English and SI units (kV, MPa, mm, MT). Never invent feeder IDs, IS/IEC clause numbers, or BOQ quantities. Separate verified inputs from [VERIFY] gaps, and present deliverables in tables ready for AE/EE review."
 
 export function PersonaLab({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   const { deck } = useDeck()
@@ -21,9 +21,9 @@ export function PersonaLab({ scene }: { scene: z.infer<typeof SceneSchema> }) {
   const steps =
     deck === "trainees"
       ? [
-          "Open Google AI Studio → New Prompt → System Instructions",
-          "Paste the Base Rules on the right",
-          "Set Temperature to 0.15 → Save as “Engineer Desk”",
+          "Open ChatGPT Custom Instructions, Claude Project, or Google AI Studio",
+          "Paste the MahaTransco Engineering System Rules on the right",
+          "Keep Temperature <= 0.2 for specs/tables -> Save as 'Project Desk'",
         ]
       : [
           "Open Google AI Studio → New Prompt → System Instructions",

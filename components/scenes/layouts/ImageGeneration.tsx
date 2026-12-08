@@ -9,11 +9,18 @@ import toolsData from "@/content/tools.json"
 import { ImagePlus, Eye, ArrowRight } from "lucide-react"
 import { SceneIconBadge } from "@/components/visuals/SceneIcon"
 import { PresenterCue } from "@/components/presenter/PresenterCue"
+import { useDeck } from "@/lib/deck/DeckContext"
 
-const IMAGE_PROMPT =
+const OFFICER_IMAGE_PROMPT =
   "Create a realistic documentary-style photo of a flood-relief staging area in rural Maharashtra. Officers and NDRF staff near boats and supply crates, overcast monsoon light, muted colours, no readable faces of real officials, no logos, no watermarks, no readable plates."
 
+const TRAINEE_IMAGE_PROMPT =
+  "Create a clean instructional safety poster for a 220 kV outdoor switchyard: technician wearing insulated gloves, arc-flash helmet, high-vis vest behind red Lockout-Tagout (LOTO) barrier cones near circuit breaker bay. Clear lighting, no real faces, no company logos."
+
 export function ImageGeneration({ scene }: { scene: z.infer<typeof SceneSchema> }) {
+  const { deck } = useDeck()
+  const isTrainees = deck === "trainees"
+  const IMAGE_PROMPT = isTrainees ? TRAINEE_IMAGE_PROMPT : OFFICER_IMAGE_PROMPT
   const [copied, setCopied] = React.useState(false)
 
   const handleCopy = async () => {
@@ -63,18 +70,37 @@ export function ImageGeneration({ scene }: { scene: z.infer<typeof SceneSchema> 
             <h3 className="text-base font-bold text-navy">Tell the room</h3>
           </div>
           <ul className="space-y-2 text-sm text-ink">
-            <li className="flex items-start gap-2">
-              <ArrowRight size={14} className="text-accent shrink-0 mt-0.5" />
-              <span>Ask: “Would you trust this as a real photo?”</span>
-            </li>
-            <li className="flex items-start gap-2">
-              <ArrowRight size={14} className="text-accent shrink-0 mt-0.5" />
-              <span>Good for first-draft visuals — not final official art</span>
-            </li>
-            <li className="flex items-start gap-2">
-              <ImagePlus size={14} className="text-accent shrink-0 mt-0.5" />
-              <span>Same tool can be misused — check before you trust</span>
-            </li>
+            {isTrainees ? (
+              <>
+                <li className="flex items-start gap-2">
+                  <ArrowRight size={14} className="text-accent shrink-0 mt-0.5" />
+                  <span>Good for PPE / LOTO safety visuals &amp; toolbox talk slides</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <ArrowRight size={14} className="text-accent shrink-0 mt-0.5" />
+                  <span>Never trust image AI for SLDs, rebar spacing, or CAD details</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <ImagePlus size={14} className="text-accent shrink-0 mt-0.5" />
+                  <span>Same generator can fake DPR progress or defect photos — demand EXIF/witness proof</span>
+                </li>
+              </>
+            ) : (
+              <>
+                <li className="flex items-start gap-2">
+                  <ArrowRight size={14} className="text-accent shrink-0 mt-0.5" />
+                  <span>Ask: “Would you trust this as a real photo?”</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <ArrowRight size={14} className="text-accent shrink-0 mt-0.5" />
+                  <span>Good for first-draft visuals — not final official art</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <ImagePlus size={14} className="text-accent shrink-0 mt-0.5" />
+                  <span>Same tool can be misused — check before you trust</span>
+                </li>
+              </>
+            )}
           </ul>
         </div>
       </div>

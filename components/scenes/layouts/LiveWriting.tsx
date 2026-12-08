@@ -6,13 +6,17 @@ import { SceneSchema } from "@/lib/content/schemas"
 import { Button } from "@/components/ui/Button"
 import { openInTool } from "@/lib/tools/openInTool"
 import toolsData from "@/content/tools.json"
-import cascade from "@/content/demos/writing/cascade.json"
+import officerCascade from "@/content/demos/writing/cascade.json"
+import traineeCascade from "@/content/decks/trainees/demos/writing-cascade.json"
 import { SceneIconBadge } from "@/components/visuals/SceneIcon"
 import { PresenterCue } from "@/components/presenter/PresenterCue"
+import { useDeck } from "@/lib/deck/DeckContext"
 
 type Step = { id: string; label: string; prompt: string }
 
 export function LiveWriting({ scene }: { scene: z.infer<typeof SceneSchema> }) {
+  const { deck } = useDeck()
+  const cascade = deck === "trainees" ? traineeCascade : officerCascade
   const steps = cascade.steps as Step[]
   const [idx, setIdx] = React.useState(0)
   const current = steps[idx]
@@ -28,7 +32,9 @@ export function LiveWriting({ scene }: { scene: z.infer<typeof SceneSchema> }) {
       <p className="text-sm text-ink-muted mb-2">{scene.content.body}</p>
 
       <PresenterCue className="mb-2" title="Writing">
-        Copy → open ChatGPT → paste. Keep the same chat open.
+        {deck === "trainees"
+          ? "Copy Step 1 -> paste in Copilot/ChatGPT -> run Steps 2-4 in the same thread."
+          : "Copy → open ChatGPT → paste. Keep the same chat open."}
       </PresenterCue>
 
       <div className="flex flex-wrap gap-1.5 mb-2">
@@ -81,13 +87,24 @@ export function LiveWriting({ scene }: { scene: z.infer<typeof SceneSchema> }) {
           </div>
         </div>
         <div className="bg-surface border border-line rounded-xl p-3 flex flex-col justify-center shadow-sm">
-          <h3 className="font-bold text-navy text-sm mb-2">What to say</h3>
-          <ol className="list-decimal list-inside space-y-1.5 text-sm text-ink">
-            <li>Paste step 1 — let the room watch the draft</li>
-            <li>Same chat: Marathi → Hindi → WhatsApp → social</li>
-            <li>One notice, many audiences — officer still decides</li>
-            <li>Ask: “Would you sign a cleaned English version?”</li>
-          </ol>
+          <h3 className="font-bold text-navy text-sm mb-2">
+            {deck === "trainees" ? "Engineering workflow rule" : "What to say"}
+          </h3>
+          {deck === "trainees" ? (
+            <ol className="list-decimal list-inside space-y-1.5 text-sm text-ink">
+              <li>Paste messy field notes once — verify zero invented ratings</li>
+              <li>Same thread: DPR table → AE RFI mail → Marathi toolbox brief → CSV</li>
+              <li>One log feeds 4 deliverables without manual retyping</li>
+              <li>Engineer verifies every quantity &amp; PTW gate before sign-off</li>
+            </ol>
+          ) : (
+            <ol className="list-decimal list-inside space-y-1.5 text-sm text-ink">
+              <li>Paste step 1 — let the room watch the draft</li>
+              <li>Same chat: Marathi → Hindi → WhatsApp → social</li>
+              <li>One notice, many audiences — officer still decides</li>
+              <li>Ask: “Would you sign a cleaned English version?”</li>
+            </ol>
+          )}
         </div>
       </div>
     </div>

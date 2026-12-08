@@ -3,9 +3,11 @@ import Image from "next/image"
 export function LogoLockup({
   compact = false,
   align = "center",
+  subtitle = "Administrative Leadership",
 }: {
   compact?: boolean
   align?: "center" | "left"
+  subtitle?: string
 }) {
   const isLeft = align === "left"
 
@@ -51,7 +53,7 @@ export function LogoLockup({
           isLeft ? "text-left" : "text-center"
         }`}
       >
-        Administrative Leadership
+        {subtitle}
       </p>
     </div>
   )

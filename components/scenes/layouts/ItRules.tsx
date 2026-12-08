@@ -6,14 +6,24 @@ import { Scale, AlertTriangle, Clock, Tag, Shield } from "lucide-react"
 import { SceneIconBadge } from "@/components/visuals/SceneIcon"
 import ReactMarkdown from "react-markdown"
 import { PresenterCue } from "@/components/presenter/PresenterCue"
+import { useDeck } from "@/lib/deck/DeckContext"
 
-const HIGHLIGHTS = [
+const OFFICER_HIGHLIGHTS = [
   { icon: Tag, title: "Keep the label", text: "Synthetic / AI media must stay labelled" },
   { icon: Clock, title: "Act fast", text: "Harmful deepfakes need quick takedown steps" },
   { icon: Shield, title: "Human check", text: "Sensitive work always needs officer judgment" },
 ]
 
+const TRAINEE_HIGHLIGHTS = [
+  { icon: Shield, title: "CEA Cyber Security", text: "Central Electricity Authority rules: SLDs & SCADA are Critical Information Infrastructure (CII)" },
+  { icon: Scale, title: "DPDP Act 2023", text: "Digital Personal Data Protection Act: strict care for contractor, worker & citizen PII" },
+  { icon: Tag, title: "IT Rules (SGI)", text: "Synthetically Generated Information: keep AI labels persistent & escalate fakes fast" },
+]
+
 export function ItRules({ scene }: { scene: z.infer<typeof SceneSchema> }) {
+  const { deck } = useDeck()
+  const HIGHLIGHTS = deck === "trainees" ? TRAINEE_HIGHLIGHTS : OFFICER_HIGHLIGHTS
+
   return (
     <div className="flex flex-col w-full max-w-5xl items-center">
       <div className="flex items-center gap-2 mb-1">

@@ -3,17 +3,20 @@
 import * as React from "react"
 import { z } from "zod"
 import { SceneSchema } from "@/lib/content/schemas"
-import methodsData from "@/content/labs/prompt-methods.json"
+import officerMethods from "@/content/labs/prompt-methods.json"
+import traineeMethods from "@/content/decks/trainees/labs/prompt-methods.json"
 import { openInTool } from "@/lib/tools/openInTool"
 import toolsData from "@/content/tools.json"
 import { Button } from "@/components/ui/Button"
 import { SceneIconBadge } from "@/components/visuals/SceneIcon"
 import { PromptLadder } from "@/components/visuals/diagrams/PromptLadder"
+import { useDeck } from "@/lib/deck/DeckContext"
 
 type Method = { step: string; prompt: string }
 
 export function PromptMethods({ scene }: { scene: z.infer<typeof SceneSchema> }) {
-  const methods = methodsData as Method[]
+  const { deck } = useDeck()
+  const methods = (deck === "trainees" ? traineeMethods : officerMethods) as Method[]
   const [idx, setIdx] = React.useState(0)
   const display = methods[idx]
 
