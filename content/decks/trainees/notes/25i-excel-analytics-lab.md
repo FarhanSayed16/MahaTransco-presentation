@@ -1,14 +1,5 @@
-# Presenter notes - Excel Analytics Lab (25i)
+# Presenter Notes - 25i Excel Lab (220 kV Package & Commissioning Tracker)
 
-**Goal:** Hands-on on **dummy** feeder/outage sheet - Ask → Clean → Chart → Verify.
-
-**Do not:** Paste live grid exports into consumer AI for the demo.
-
-**Go straight to:** one question (“most trips this month?”) → chart → manual row check.
-
-**Tips:**
-- Two-row manual sum - engineers trust calculation, not chart sparkle.
-- Invite one follow-up question from room - shows iterative Copilot/Excel.
-- Static screenshot backup if embed fails.
-
-**Callback:** data pipeline slide (25h) and Fabric intro - same verify habit at org scale.
+**Goal:** Walk a realistic multi-discipline project tracker combining Civil, Tower Erection, Electrical Bay Testing, Open Snags, and Delay Days.
+**Interactive:** Click all 3 questions -> point out the 26-point Civil-to-Erection handoff gap on **Pkg-West** and 77% snag concentration in West+South -> copy the Excel `SUMIFS`/formula prompt.
+**Time:** 4 minutes.

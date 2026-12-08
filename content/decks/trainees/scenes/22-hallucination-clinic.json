@@ -1,18 +1,18 @@
 {
   "id": "22-hallucination-clinic",
-  "title": "Wrong but Smooth",
+  "title": "Hallucination Clinic",
   "act": "IV",
   "flags": [
     "core"
   ],
   "layout": "hallucination-clinic",
   "content": {
-    "headline": "When AI Sounds Right but Is Wrong",
-    "body": "AI can write smooth text with wrong sizes, dates, or clause numbers. You check before you sign.",
+    "headline": "Technical Hallucination Clinic: Audit Every Spec",
+    "body": "Models routinely invent plausible Indian Standard (IS-456) concrete limits, Current Transformer (CT) burden ratios, or relay margins. Treat every ungrounded parameter as a defect.",
     "bullets": [
-      "Check every number",
-      "No source = higher risk",
-      "You own the final draft"
+      "Never accept fabricated IS, IEC, or CEA clause numbers",
+      "Cross-check every rating against approved SLD or structural drawing",
+      "Engineering credibility lives in what you verify before sign-off"
     ]
   }
 }

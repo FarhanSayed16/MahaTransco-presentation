@@ -1,6 +1,6 @@
 {
   "id": "23-dpdp-tiers",
-  "title": "Data Levels",
+  "title": "MahaTransco Data Tiers",
   "act": "IV",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "dpdp-tiers",
   "content": {
-    "headline": "Check Data Level First",
-    "body": "Sort the data. Then pick the tool. Free AI is like an open street.",
+    "headline": "Utility & CII Data Classification (4 Tiers)",
+    "body": "Classify every artifact first. Transmission Single Line Diagrams (SLDs), relay settings, and SCADA (Supervisory Control & Data Acquisition) are Critical Information Infrastructure (CII).",
     "bullets": [
-      "Public - usually OK",
-      "Internal - office AI only",
-      "Secret - do not paste"
+      "Tier 1 Public - Published Tenders (NIT), tariffs, and IS/IEC codes",
+      "Tier 2 Internal - Sanitised DPRs inside M365 Copilot tenant",
+      "Tier 3-4 Confidential/CII - Unpublished BOQs, SLDs & SCADA stay off public AI"
     ]
   }
 }

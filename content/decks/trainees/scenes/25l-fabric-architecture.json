@@ -1,19 +1,19 @@
 {
   "id": "25l-fabric-architecture",
-  "title": "Fabric Map",
-  "act": "VI",
+  "title": "Fabric Architecture",
+  "act": "V",
   "flags": [
     "core",
     "wow"
   ],
   "layout": "fabric-architecture",
   "content": {
-    "headline": "How Fabric Fits Together",
-    "body": "Trusted data in. Clean tables. Dashboards out. Then ask in plain words.",
+    "headline": "Inside Fabric: OneLake -> Lakehouse -> Power BI -> Copilot",
+    "body": "Trace your active MahaTransco analytics stack end to end. Standardize field sheets cleanly upstream so Lakehouse models and Power BI Copilot stay trustworthy downstream.",
     "bullets": [
-      "OneLake stores data",
-      "Pipelines refresh it",
-      "Power BI + Copilot show it"
+      "OneLake & Lakehouse - Governed, schema-clean asset tables",
+      "Dataflows / Pipelines - Scheduled refresh replacing manual merges",
+      "Power BI + Copilot - Natural-language Q&A over certified KPIs"
     ]
   }
 }

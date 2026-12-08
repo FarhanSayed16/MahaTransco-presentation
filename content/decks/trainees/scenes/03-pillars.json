@@ -1,18 +1,18 @@
 {
   "id": "03-pillars",
-  "title": "Three Habits",
+  "title": "3-Gate Workflow",
   "act": "I",
   "flags": [
     "core"
   ],
   "layout": "pipeline",
   "content": {
-    "headline": "Three Simple Habits",
-    "body": "Remember these three words every time you open AI.",
+    "headline": "The Engineer's 3-Gate Workflow",
+    "body": "Run every engineering AI task through three non-negotiable gates before any output reaches an Assistant Engineer (AE) or Executive Engineer (EE).",
     "bullets": [
-      "Classify - is this data safe to paste?",
-      "Prompt - say role, task, and format",
-      "Verify - check numbers before you send"
+      "Classify Data First — Separate public Indian Standards (IS) & International Electrotechnical Commission (IEC) codes from Critical Information Infrastructure (CII — Supervisory Control & Data Acquisition / SCADA) and unpublished Bills of Quantities (BOQ).",
+      "Structure Your Prompt — Lock engineering role, substation or civil asset scope, reference file, standard SI units, and explicit [VERIFY] gap tags.",
+      "Verify Before Sign-Off — Cross-check every rating, formula, and clause against Single Line Diagrams (SLDs), structural drawings, and Indian Standards (IS) / IEC limits."
     ]
   }
 }

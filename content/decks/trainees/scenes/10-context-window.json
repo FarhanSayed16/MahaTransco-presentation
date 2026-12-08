@@ -1,6 +1,6 @@
 {
   "id": "10-context-window",
-  "title": "Chat Limit",
+  "title": "Context Dilution",
   "act": "II",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "concept",
   "content": {
-    "headline": "One Chat Has a Limit",
-    "body": "When the chat gets too long, early details can drop.",
+    "headline": "Context Dilution in Long Engineering Threads",
+    "body": "Mixing four substation packages inside one long chat degrades attention and drops earlier [VERIFY] constraints.",
     "bullets": [
-      "Keep chats focused",
-      "Start a new chat for a new job",
-      "Use RAG for long manuals"
+      "Isolate one thread per package, bay, or tower section",
+      "Re-state SI unit and non-interpolation rules in system prompts",
+      "Switch to RAG whenever citing multi-page manuals or NITs"
     ]
   }
 }

@@ -1,0 +1,8 @@
+{
+  "id": "te11",
+  "title": "Teams Commissioning MOM -> Snag Matrix",
+  "category": "Data & Excel",
+  "toolId": "copilot",
+  "type": "lab",
+  "promptText": "Convert this Microsoft Teams commissioning & snag-review call transcript into a structured punch-list tracker:\n\n[REFERENCE @MEETING_TRANSCRIPT OR PASTE SANITISED NOTES]\n\nColumns:\nSl. | Snag Item | Stream (Civil / Electrical / Testing) | Priority (Cat-A Energisation Blocker / Cat-B Post-Comm) | Owner | Target Date | Verification Proof Required\n\nRules: Tag every vague owner or missing date as [OWNER / DATE VERIFY]. Never invent closure commitments."
+}

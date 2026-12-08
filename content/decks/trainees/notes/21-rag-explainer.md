@@ -1,14 +1,6 @@
-# Presenter notes - RAG (21)
+# Presenter Notes - 21 Engineering RAG (NotebookLM)
 
-**Goal:** Manuals and public circulars - search upload, cite page, open PDF - not mega-paste of full spec.
-
-**Do not:** Teach “what is a PDF” or generic search engines.
-
-**Go straight to:** NotebookLM / RAG demo on a **public** IS or OEM excerpt; show cite → open page.
-
-**Tips:**
-- Tie to token lab (09): long BOQ fails in one paste - RAG is the engineer workaround.
-- Repeat never-upload: protection studies and SCADA are not RAG fodder for consumer tools.
-- Ask: “Would you sign an answer without opening the cited page?” - must be no.
-
-**Trust act bridge:** sets up hallucination clinic (22).
+**Goal:** Solve the 200-page IS code / OEM manual / Tender NIT problem properly.
+**Action:** Step through the RAG diagram, then walk the **4 engineering prompts** (Limits + Clauses, Commissioning Checklist, Spec vs GTP Gaps, AE Technical Memo).
+**Critical Rule:** Only upload **public** IS/IEC/CEA/NIT documents; click the citation badge to inspect the actual PDF page before relying on any tolerance.
+**Time:** 4 minutes.

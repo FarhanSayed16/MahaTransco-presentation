@@ -1,18 +1,18 @@
 {
   "id": "25k-fabric-intro",
-  "title": "What Is Fabric",
-  "act": "VI",
+  "title": "Why Microsoft Fabric",
+  "act": "V",
   "flags": [
     "core"
   ],
   "layout": "concept",
   "content": {
-    "headline": "What Is Microsoft Fabric?",
-    "body": "Excel is for desk samples. Fabric is for trusted shared company data.",
+    "headline": "Beyond Single Spreadsheets: Microsoft Fabric at Scale",
+    "body": "Excel handles one package; across 100+ substations, ERP/SAP records, and testing logs, spreadsheets break on version drift. Your Fabric workspace solves scale.",
     "bullets": [
-      "Excel - quick samples",
-      "Fabric - shared trusted data",
-      "Power BI - leader charts"
+      "Excel - Fast single-package and ad-hoc engineering checks",
+      "Microsoft Fabric - Unified Lakehouse & automated pipelines",
+      "Power BI - Live certified circle and project KPIs"
     ]
   }
 }

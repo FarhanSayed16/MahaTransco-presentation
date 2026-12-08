@@ -1,14 +1,5 @@
-# Presenter notes - Closing (28)
+# Presenter Notes - 28 Closing Standard
 
-**Goal:** Edge = **verification + stack fluency** - not fear, not hype.
-
-**Do not:** “AI will replace engineers” or beginner ChatGPT encouragement.
-
-**Go straight to:** read quote - pause 2 s - one concrete next step.
-
-**Tips:**
-- Callback opening: they knew chatbots; now they know tiers, RAG cites, deepfake pause, Copilot path.
-- Homework: one **sanitised** site-diary prompt → SE verify before send.
-- Quote on slide: “Draft fast. Check drawings slow…”
-
-**End on discipline - room should feel capable, not overwhelmed.**
+**Goal:** End sharp, peer-to-peer, and memorable.
+**Delivery:** Read the closing quote cleanly, pause 2 seconds, and give one Day-1 challenge: take one raw site diary or messy package Excel sheet tomorrow, run it through the 3-Gate Workflow inside M365 Copilot/Excel, verify every number against the drawing, and ship it in half the time.
+**Time:** 1.5 minutes.

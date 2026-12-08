@@ -1,19 +1,19 @@
 {
   "id": "25j-findings-dashboard",
-  "title": "Findings to KPI",
-  "act": "VI",
+  "title": "Tracker to EE KPIs",
+  "act": "V",
   "flags": [
     "core",
     "wow"
   ],
   "layout": "data-findings",
   "content": {
-    "headline": "From Finding to KPI",
-    "body": "Turn one insight into a number leaders can track on a dashboard.",
+    "headline": "From Site Tracker to EE / SE Review KPIs",
+    "body": "Translate raw Excel discrepancies into four executive-ready project control KPIs with concrete Evidence -> Recovery Action pairs.",
     "bullets": [
-      "State the finding",
-      "Show the proof",
-      "Name the next action"
+      "Quantify Peak Delay, Open Snags, and Bay Test Readiness",
+      "Pair every KPI tile with physical site evidence",
+      "Recommend targeted Civil or Testing deployment actions"
     ]
   }
 }

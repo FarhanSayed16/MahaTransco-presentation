@@ -1,0 +1,8 @@
+{
+  "id": "te13",
+  "title": "Tender NIT vs Vendor GTP Gap Matrix",
+  "category": "Specs & Tender",
+  "toolId": "notebooklm",
+  "type": "lab",
+  "promptText": "Compare the uploaded public Tender Technical Specification (NIT/TS) against the vendor's Guaranteed Technical Particulars (GTP) summary (sanitised/public training docs only).\n\nOutput a compliance matrix:\nClause / Parameter | NIT Minimum Requirement (with Page #) | Vendor GTP Offered Value | Status (Compliant / Deviation / Missing) | Clarification Question\n\nRules: Highlight any parameter where the vendor wrote 'As per standard' without numeric commitment as [CLARIFY NUMERIC VALUE]."
+}

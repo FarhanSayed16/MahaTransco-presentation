@@ -1,10 +1,10 @@
-# Presenter notes — The Promise (02)
+# Presenter Notes - 02 Calibration Check
 
-**Goal:** Set expectations: no coding, lots of verify-before-send, practical takeaways.
+**Goal:** Run the 3-step room pulse to calibrate their real risks immediately.
+**Click through the 3 poll questions:**
+1. Everyone uses AI for reading/Excel/drafts -> validates their baseline.
+2. Almost everyone has caught AI hallucinating an IS clause or formula -> establishes the problem.
+3. Very few know exact MahaTransco CII/SCADA/BOQ boundaries -> creates immediate urgency.
 
-**Tips:**
-- Frame the day as a stack: mechanics (tokens) → prompts → safety → Copilot/Fabric optional layer.
-- If the room is quiet, pair-share for 60s: “One task you already used AI for” — then harvest 2–3 examples (assignment, mail, translation).
-- Promise the **trainee handout** at the end so they stay engaged through compliance sections.
-
-**Pacing:** This scene bridges energy from opening into Act II — keep it under 3 minutes.
+**Key Transition Line:** "Speed without verification is liability. Here is the engineering operating standard for your next 90 minutes."
+**Time:** 2 minutes.

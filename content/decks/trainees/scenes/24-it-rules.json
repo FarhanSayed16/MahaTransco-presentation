@@ -1,18 +1,18 @@
 {
   "id": "24-it-rules",
-  "title": "AI Media Rules",
+  "title": "CEA, DPDP & SGI Law",
   "act": "IV",
   "flags": [
     "core"
   ],
   "layout": "it-rules",
   "content": {
-    "headline": "Rules for AI Photos and Video",
-    "body": "If you make AI media, label it. Do not spread unchecked clips.",
+    "headline": "Governance: CEA Cyber Rules, DPDP Act 2023 & IT Rules",
+    "body": "Three frameworks bind MahaTransco engineers: Central Electricity Authority (CEA) cyber rules, Digital Personal Data Protection (DPDP) Act 2023, and IT Rules for Synthetically Generated Information (SGI).",
     "bullets": [
-      "Keep the AI label",
-      "Do not forward unknowns",
-      "Escalate if it looks harmful"
+      "CEA Cyber Guidelines - Zero cloud leakage of grid topologies & SCADA",
+      "DPDP Act 2023 - Protect contractor Aadhaar, bank & worker personal data",
+      "IT Rules (SGI) - Keep AI media labels persistent; escalate fakes fast"
     ]
   }
 }

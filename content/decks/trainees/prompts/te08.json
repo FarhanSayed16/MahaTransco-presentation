@@ -1,0 +1,8 @@
+{
+  "id": "te08",
+  "title": "Transformer Oil BDV & DGA Trend Audit",
+  "category": "Electrical",
+  "toolId": "chatgpt",
+  "type": "lab",
+  "promptText": "Act as a Substation Testing Engineer reviewing sanitised transformer oil test readings (BDV in kV, moisture ppm, DGA gas ratios).\n\nInput table:\n[PASTE SANITISED READINGS WITH DATES]\n\nTask:\n1. Summarise directional trends across dates cleanly.\n2. Flag any parameter jumping across consecutive samples for urgent AE (Testing) review.\n3. Propose 3 diagnostic follow-up checks (e.g., resampling verification, Buchholz/breather inspection, IEEE/IEC limit lookup).\n\nRules: Do NOT fabricate IEEE C57.104 or IEC 60599 gas thresholds unless provided in context; tag standard thresholds as [CHECK IEC 60599]."
+}

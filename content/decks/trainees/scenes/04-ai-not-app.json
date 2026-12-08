@@ -1,18 +1,18 @@
 {
   "id": "04-ai-not-app",
-  "title": "Pick the Right Tool",
+  "title": "Pick the Engine",
   "act": "I",
   "flags": [
     "core"
   ],
   "layout": "concept",
   "content": {
-    "headline": "Pick the Right Tool",
-    "body": "One chat app cannot do every job. Match the tool to the work.",
+    "headline": "Match the Engine to the Engineering Job",
+    "body": "One browser chat window is the wrong tool for half your workload. Route drafting, PDF standards, spreadsheets, and automation to purpose-built engines.",
     "bullets": [
-      "Writing - ChatGPT, Claude, Copilot",
-      "Long PDFs - NotebookLM",
-      "Charts - Excel / Power BI"
+      "Technical Writing - Copilot, Claude & ChatGPT (DPRs, RFIs, NCRs)",
+      "Standards & Tenders RAG - NotebookLM over public IS/IEC/CEA/NIT PDFs",
+      "Tabular Analytics - Excel Copilot, Python, Fabric & Power BI"
     ]
   }
 }

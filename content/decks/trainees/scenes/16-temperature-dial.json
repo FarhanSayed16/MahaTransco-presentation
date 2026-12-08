@@ -1,18 +1,18 @@
 {
   "id": "16-temperature-dial",
-  "title": "Temperature",
+  "title": "Temperature Control",
   "act": "III",
   "flags": [
     "core"
   ],
   "layout": "temperature-dial",
   "content": {
-    "headline": "How Creative Should AI Be?",
-    "body": "For official drafts, keep creativity low. Keep facts steady.",
+    "headline": "Temperature Control: Spec Extraction vs Ideation",
+    "body": "Sampling temperature governs hallucination risk. Keep T near zero for JSON extraction, Excel formulas, and specs; reserve higher T for risk brainstorming.",
     "bullets": [
-      "Low - notices and reports",
-      "Medium - ideas and outlines",
-      "High - not for numbers or safety"
+      "T = 0.0-0.2: Parameter extraction, tables, code, and specs",
+      "T = 0.6-0.7: FMEA failure-mode or safety-drill brainstorming",
+      "T >= 0.9: Fabricates clause numbers and electrical ratings"
     ]
   }
 }

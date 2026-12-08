@@ -1,18 +1,18 @@
 {
   "id": "12-weak-vs-enterprise",
-  "title": "Weak vs Strong",
+  "title": "Weak vs Spec-Anchored",
   "act": "II",
   "flags": [
     "core"
   ],
   "layout": "compare",
   "content": {
-    "headline": "Weak Prompt vs Strong Prompt",
-    "body": "Same AI. Better structure. Better draft.",
+    "headline": "Vague Prompt vs Spec-Anchored Prompt",
+    "body": "Same foundation model, completely different engineering utility. Structure separates missing test parameters from verified observations.",
     "bullets": [
-      "Weak: Write about the outage",
-      "Strong: role + task + rules + format",
-      "You edit - then you sign"
+      "Weak: Generic prose hiding missing cube or relay values",
+      "Strong: Stream table + SI rules + explicit [VERIFY] gaps",
+      "Identical pattern works inside Word and Teams Copilot"
     ]
   }
 }

@@ -7,12 +7,12 @@
   ],
   "layout": "compare",
   "content": {
-    "headline": "Cloud AI vs Local AI",
-    "body": "This is a data choice. Where does your text go?",
+    "headline": "Data Residency: Cloud LLMs vs Local Models",
+    "body": "Choosing a model is a data-security architecture decision. Know where prompts travel before pasting project specifications.",
     "bullets": [
-      "Public text - cloud AI is often OK",
-      "Internal drafts - use office AI if allowed",
-      "Secret data - never paste in free tools"
+      "Free Cloud Chat - Treat as public; training/logging risk",
+      "M365 Tenant Copilot - Protected inside utility enterprise boundary",
+      "Local / On-Prem SLM - Air-gapped option for sensitive specs"
     ]
   }
 }

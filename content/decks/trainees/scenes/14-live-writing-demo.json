@@ -1,6 +1,6 @@
 {
   "id": "14-live-writing-demo",
-  "title": "Live Writing",
+  "title": "1-to-4 Field Cascade",
   "act": "III",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "live-writing",
   "content": {
-    "headline": "One Notice, Four Versions",
-    "body": "Start with one English notice. Make Marathi, Hindi, WhatsApp, and social versions fast.",
+    "headline": "One Field Log -> Four Project Deliverables",
+    "body": "Watch one raw shift log transform in a single thread into a Daily Progress Report (DPR) table, AE Request for Information (RFI) mail, Marathi safety brief, and CSV tracker row.",
     "bullets": [
-      "Keep the same facts",
-      "Change only the format",
-      "You still approve the final text"
+      "Zero manual retyping across formats",
+      "Facts stay locked while audience & schema adapt",
+      "Engineer audits every measurement before dispatch"
     ]
   }
 }

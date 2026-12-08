@@ -1,6 +1,6 @@
 {
   "id": "20-video-shock",
-  "title": "AI Video",
+  "title": "Synthetic Video",
   "act": "III",
   "flags": [
     "core",
@@ -9,12 +9,12 @@
   ],
   "layout": "video-shock",
   "content": {
-    "headline": "Photo to Talking Video",
-    "body": "One photo plus a short script can make a face talk. Demo only. Then talk about WhatsApp risk.",
+    "headline": "Synthetic Video: Minutes to Clone, Seconds to Mislead",
+    "body": "One still portrait plus a 15-second script generates a realistic talking executive video. Never let synthetic media override official ERP or control-room procedures.",
     "bullets": [
-      "Useful for training",
-      "Easy to misuse",
-      "Verify before you trust"
+      "Useful only for clearly labelled training explainers",
+      "High impersonation risk in contractor & operational groups",
+      "Always verify orders through official control channels"
     ]
   }
 }

@@ -1,19 +1,19 @@
 {
   "id": "25e-copilot-lab",
-  "title": "Copilot Lab",
-  "act": "VI",
+  "title": "Teams Snag MOM Lab",
+  "act": "V",
   "flags": [
     "core",
     "lab"
   ],
   "layout": "copilot-prompt",
   "content": {
-    "headline": "Lab: Improve a Work Prompt",
-    "body": "Copy the sample. Open Copilot or ChatGPT. Use training text only.",
+    "headline": "Lab: Teams Commissioning Call -> Snag Action Matrix",
+    "body": "Convert a 35-minute Teams snag-review transcript into a prioritised Category-A/B punch-list separating Civil and Electrical blockers.",
     "bullets": [
-      "Copy sample prompt",
-      "Open the tool",
-      "Safe sample data only"
+      "Extract owners, subsystems, and energisation blockers",
+      "Tag ambiguous commitments as [OWNER / DATE VERIFY]",
+      "Verify punch-list items before publishing MOM"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "18a-threat-bridge",
-  "title": "Help or Hoax",
+  "title": "Dual-Use Reality",
   "act": "III",
   "flags": [
     "optional",
@@ -8,12 +8,12 @@
   ],
   "layout": "concept",
   "content": {
-    "headline": "Same Tools. Help or Hoax.",
-    "body": "The same apps that draft your report can also fake a forward.",
+    "headline": "Same Generative Stack: Productivity vs Fraud",
+    "body": "Every tool that accelerates your site brief can also synthesize convincing contractor claims, tampered inspection photos, and spoofed supervisor instructions.",
     "bullets": [
-      "Useful for training clips",
-      "Dangerous on WhatsApp forwards",
-      "Pause before you share"
+      "Low barrier to forge field photos and vendor documents",
+      "High urgency + WhatsApp audio bypasses normal checks",
+      "Technical verification gates stop fraud cold"
     ]
   }
 }

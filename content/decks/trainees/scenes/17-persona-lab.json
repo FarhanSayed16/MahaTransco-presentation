@@ -1,6 +1,6 @@
 {
   "id": "17-persona-lab",
-  "title": "AI Persona",
+  "title": "Engineer System Rules",
   "act": "III",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "persona-lab",
   "content": {
-    "headline": "Set Your Default AI Rules",
-    "body": "Save one set of rules: clear tone, mark unknowns, never invent sizes.",
+    "headline": "Set Your Default Engineer System Rules",
+    "body": "Configure persistent custom instructions once so every thread enforces SI units, source-only citations, and [VERIFY] gap flags automatically.",
     "bullets": [
-      "Paste rules once",
-      "Keep temperature low",
-      "Reuse every day"
+      "Enforce kV, MPa, mm, and MT units across outputs",
+      "Ban interpolation of missing test or BOQ numbers",
+      "Output AE/EE-ready tables rather than long paragraphs"
     ]
   }
 }

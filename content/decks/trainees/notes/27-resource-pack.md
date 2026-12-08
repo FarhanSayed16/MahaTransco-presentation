@@ -1,13 +1,4 @@
-# Presenter notes - Resource Pack (27)
+# Presenter Notes - 27 Young Engineer AI Toolkit
 
-**Goal:** Point to **engineer handout** - classify · prompt · verify + stack + never-upload.
-
-**Do not:** Walk every link; trainees ignore long packs.
-
-**Go straight to:** hold one-pager (print or QR); map scene 23 ↔ never-upload, scene 26 ↔ playbook, 25i ↔ Excel pipeline.
-
-**Tips:**
-- Fabric summary = “read before first Power BI townhall,” not exam cram.
-- Remind: playground prompts need sanitised context pasted in.
-
-**Young engineers:** one page + saved prompts beats 20-slide PDF.
+**Goal:** Direct trainees to scan the QR for `/playground?deck=trainees` and open the rebuilt **Civil & Electrical Field AI Handout**, **CII Never-Upload Matrix**, and **Drawing/Spec Verification Gate**.
+**Time:** 1.5 minutes.

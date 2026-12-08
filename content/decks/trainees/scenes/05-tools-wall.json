@@ -1,18 +1,18 @@
 {
   "id": "05-tools-wall",
-  "title": "Tools Map",
+  "title": "Tool Radar",
   "act": "I",
   "flags": [
     "core"
   ],
   "layout": "tools-wall",
   "content": {
-    "headline": "Quick Tools Map",
-    "body": "Tap a tool. See when to use it and when to avoid it.",
+    "headline": "Utility Tool Radar & Guardrails",
+    "body": "Select any tool to inspect its best Civil or Electrical workflow and what MahaTransco data must never touch it.",
     "bullets": [
-      "Use for drafts and research",
-      "Avoid secret or live grid data",
-      "Ask IT if you are unsure"
+      "Use public tools strictly for sanitised drafts and public Indian Standards (IS) / IEC codes",
+      "Use your MahaTransco M365 Copilot & Fabric tenant for internal project work",
+      "Keep Single Line Diagrams (SLDs), relay settings, and SCADA (Supervisory Control & Data Acquisition) air-gapped"
     ]
   }
 }

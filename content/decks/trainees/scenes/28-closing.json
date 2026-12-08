@@ -1,14 +1,14 @@
 {
   "id": "28-closing",
-  "title": "Closing",
-  "act": "V",
+  "title": "Closing Standard",
+  "act": "VI",
   "flags": [
     "core"
   ],
   "layout": "quote",
   "content": {
-    "headline": "Check Fast. Sign Slow.",
-    "body": "AI helps you draft. Your judgment keeps people and the grid safe.",
-    "quote": "Draft fast. Check the drawing. Then sign."
+    "headline": "Precision Scales. Fluency Doesn't.",
+    "body": "Use AI, Copilot, and Fabric to eliminate blank-page friction and spreadsheet drudgery - never outsource your engineering judgment.",
+    "quote": "AI drafts at the speed of chat. Engineering credibility lives in what you verify before you sign."
   }
 }

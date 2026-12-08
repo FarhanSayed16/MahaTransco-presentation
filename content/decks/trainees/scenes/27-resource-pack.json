@@ -1,18 +1,18 @@
 {
   "id": "27-resource-pack",
-  "title": "Toolkit",
-  "act": "V",
+  "title": "Engineer Toolkit",
+  "act": "VI",
   "flags": [
     "core"
   ],
   "layout": "resource-pack",
   "content": {
-    "headline": "Your Take-Home Toolkit",
-    "body": "Scan the QR. Open the handout. Keep the never-upload list handy.",
+    "headline": "Young Engineer AI Toolkit & Prompt Pack",
+    "body": "Scan the QR to open the Civil & Electrical Playground and bookmark the one-page Field Handout, CII Never-Upload Matrix, and Verification Gate.",
     "bullets": [
-      "Trainee handout",
-      "Prompt playground",
-      "Safety checklists"
+      "Civil & Electrical Prompt Library (/playground?deck=trainees)",
+      "Field AI Quick-Reference Handout",
+      "CII Never-Upload & Verification Checklists"
     ]
   }
 }

@@ -1,14 +1,10 @@
-# Presenter notes - Outcomes (02)
+# Presenter Notes - 02 Calibration Check
 
-**Goal:** Contract for 90 minutes - new workplace skills, not GenAI 101.
+**Goal:** Run the 3-step room pulse to calibrate their real risks immediately.
+**Click through the 3 poll questions:**
+1. Everyone uses AI for reading/Excel/drafts -> validates their baseline.
+2. Almost everyone has caught AI hallucinating an IS clause or formula -> establishes the problem.
+3. Very few know exact MahaTransco CII/SCADA/BOQ boundaries -> creates immediate urgency.
 
-**Do not:** Poll “who used ChatGPT” as the main hook - they all have; skip to outcomes list.
-
-**Go straight to:** structured prompts, RAG, DPDP tiers, deepfake drill, Copilot/Excel/Fabric path.
-
-**Tips:**
-- Map day arc in one breath: Act I constraints → prompts → ship work → trust → stack → playbook.
-- Promise **engineer handout** (scene 27) - one page + never-upload, not a policy manual.
-- Under 3 minutes; bridge into pillars (03).
-
-**Pacing:** Energy from opening lands here - be concrete (diary, drawing check, Excel verify).
+**Key Transition Line:** "Speed without verification is liability. Here is the engineering operating standard for your next 90 minutes."
+**Time:** 2 minutes.

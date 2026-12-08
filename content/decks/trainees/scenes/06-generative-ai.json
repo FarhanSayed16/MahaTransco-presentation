@@ -1,6 +1,6 @@
 {
   "id": "06-generative-ai",
-  "title": "Optional: How GenAI Works",
+  "title": "Probabilistic vs Math",
   "act": "II",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "concept",
   "content": {
-    "headline": "Optional: How GenAI Works",
-    "body": "AI guesses the next words. It is not your live grid system.",
+    "headline": "Probabilistic Text vs Deterministic Math",
+    "body": "LLMs predict plausible token sequences; they do not execute load-flow, short-circuit MVA, or structural bending-moment equations.",
     "bullets": [
-      "You ask - it drafts",
-      "It can sound sure and still be wrong",
-      "You must check the answer"
+      "Never ask a chatbot to do mental BOQ sums or sag math",
+      "Use AI to write Excel formulas or Python scripts instead",
+      "Always inspect formula edge cases before trusting outputs"
     ]
   }
 }

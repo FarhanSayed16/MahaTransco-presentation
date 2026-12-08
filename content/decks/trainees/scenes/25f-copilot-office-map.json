@@ -1,19 +1,19 @@
 {
   "id": "25f-copilot-office-map",
-  "title": "Copilot Map",
-  "act": "VI",
+  "title": "M365 Engineering Map",
+  "act": "V",
   "flags": [
     "core",
     "wow"
   ],
   "layout": "copilot-office-map",
   "content": {
-    "headline": "Copilot Across Office Apps",
-    "body": "Click each app. See what helps - and what to avoid.",
+    "headline": "M365 Copilot Across Engineering Apps",
+    "body": "Click each Microsoft 365 tool to see high-leverage Civil & Electrical use cases alongside the exact pitfalls to avoid.",
     "bullets": [
-      "Word and Outlook drafts",
-      "Excel questions",
-      "Teams meeting notes"
+      "Word & Outlook - NCRs, method statements, and RFI threads",
+      "Teams & Excel - Snag MOMs, XLOOKUP, and BOQ variances",
+      "PowerPoint & Power BI - Monthly EE/SE package reviews"
     ]
   }
 }

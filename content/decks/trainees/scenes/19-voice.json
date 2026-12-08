@@ -1,6 +1,6 @@
 {
   "id": "19-voice",
-  "title": "AI Voice",
+  "title": "Synthetic Voice",
   "act": "III",
   "flags": [
     "optional",
@@ -8,12 +8,12 @@
   ],
   "layout": "voice-generation",
   "content": {
-    "headline": "AI Voice - Label It",
-    "body": "Fast local-language audio for training. Always say it is AI-made.",
+    "headline": "AI Voice: Safety Briefs vs PTW Impersonation",
+    "body": "Multilingual synthetic audio helps safety briefings when clearly labelled - yet cloned supervisor voices pose acute risk if used to rush switching or clearances.",
     "bullets": [
-      "Short safety script",
-      "Label before you play",
-      "No fake supervisor voice"
+      "Label all AI-generated training audio upfront",
+      "10 seconds of public audio is enough to clone a voice",
+      "Zero switching or PTW execution from voice notes"
     ]
   }
 }

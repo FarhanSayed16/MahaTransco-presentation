@@ -1,18 +1,18 @@
 {
   "id": "01-opening",
-  "title": "Welcome",
+  "title": "Engineering with AI",
   "act": "I",
   "flags": [
     "core"
   ],
   "layout": "title",
   "content": {
-    "headline": "Beyond ChatGPT - Work AI for Engineers",
-    "body": "You already use chatbots. Today: safe data rules, better prompts, and check every number before you sign.",
+    "headline": "Engineering with AI - Built for Field Reality",
+    "body": "You already use chatbots daily. Today covers what separates a casual prompter from a MahaTransco Project Engineer: utility data boundaries, structured engineering workflows, and zero-defect verification.",
     "bullets": [
-      "Safe data first",
-      "Clear work prompts",
-      "Check numbers on drawings"
+      "Protect Critical Information Infrastructure (CII) grid topologies & tender bids",
+      "Accelerate Daily Progress Reports (DPR), Requests for Information (RFI) & Bills of Quantities (BOQ)",
+      "Verify every rating against Single Line Diagrams (SLD) and Indian Standards (IS) / IEC"
     ],
     "speaker": "Akshay Ridlan"
   }

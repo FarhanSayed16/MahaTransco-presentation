@@ -1,18 +1,18 @@
 {
   "id": "21-rag-explainer",
-  "title": "RAG",
+  "title": "Engineering RAG",
   "act": "IV",
   "flags": [
     "core"
   ],
   "layout": "rag-explainer",
   "content": {
-    "headline": "Search Your File, Then Answer",
-    "body": "Upload a public manual. Ask questions. Get answers with page numbers. Then open the page.",
+    "headline": "Engineering RAG: Query Standards with Citations",
+    "body": "Stop pasting 150-page manuals into chat. Upload public Indian Standards (IS), IEC, Central Electricity Authority (CEA), or Notice Inviting Tender (NIT) PDFs to NotebookLM and cite page numbers.",
     "bullets": [
-      "Public PDFs only",
-      "Ask for page cites",
-      "You still check the page"
+      "Upload public standards, OEM datasheets, and public NITs only",
+      "Extract tolerances, hold points & vendor GTP gaps with page cites",
+      "Click every citation to verify the original PDF clause"
     ]
   }
 }

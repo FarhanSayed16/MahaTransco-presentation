@@ -1,13 +1,5 @@
-# Presenter notes - Workplace Stack Bridge (25a)
+# Presenter Notes - 25a Consumer Chat vs MahaTransco M365 Tenant
 
-**Goal:** Sandbox browser chat vs org M365 - same classify · prompt · verify; different data boundary.
-
-**Do not:** Re-teach ChatGPT basics before Copilot.
-
-**Go straight to:** two-column verbal: wording lab (sanitised) vs Copilot in Word/Excel with tenant rules.
-
-**Tips:**
-- No licence in room? Patterns still work manually - Copilot is accelerator when IT flips on.
-- Bridge from Act IV trust (DPDP) - M365 is not a paste bin for SCADA.
-
-**Common Q:** “Is Copilot private?” → org policy + permissions; still verify numbers.
+**Goal:** Transition to **their actual live enterprise stack** - they have M365 Copilot and Microsoft Fabric access!
+**Contrast:** Public browser AI vs their authenticated MahaTransco M365 tenant (enterprise data protection, no public model training, Purview/SharePoint permissions enforced).
+**Time:** 2 minutes.

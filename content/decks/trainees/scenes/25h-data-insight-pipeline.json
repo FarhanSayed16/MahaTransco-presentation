@@ -1,19 +1,19 @@
 {
   "id": "25h-data-insight-pipeline",
-  "title": "Data Pipeline",
-  "act": "VI",
+  "title": "Ask-Clean-Compute",
+  "act": "V",
   "flags": [
     "core",
     "wow"
   ],
   "layout": "pipeline",
   "content": {
-    "headline": "Ask - Clean - Chart - Verify",
-    "body": "A simple four-step habit for Excel today and dashboards later.",
+    "headline": "Ask -> Clean -> Compute -> Verify",
+    "body": "Never ask a Large Language Model (LLM) to mentally sum 100 Bill of Quantities (BOQ) rows in prose. Ask AI to generate the formula or Python script, compute deterministically, then verify.",
     "bullets": [
-      "Ask a clear question",
-      "Clean bad rows",
-      "Chart - then verify"
+      "Ask & Clean — Frame a crisp engineering question and fix messy sheets via Power Query or formulas",
+      "Compute Deterministically — Let Excel formulas or Python calculate totals instead of prose math",
+      "Verify Edge Rows — Manually audit at least 2–3 edge rows before submitting to your Executive Engineer (EE)"
     ]
   }
 }

@@ -1,0 +1,8 @@
+{
+  "id": "te02",
+  "title": "JMR & BOQ Quantity Variance Check",
+  "category": "Civil",
+  "toolId": "claude",
+  "type": "lab",
+  "promptText": "Act as a Civil Project Engineer reviewing a contractor Joint Measurement Record (JMR) draft against the approved BOQ schedule (sanitised quantities only — no unpublished unit rates).\n\nInputs:\n[PASTE SANITISED ITEM DESCRIPTION, DESIGN QTY, EXECUTED QTY]\n\nTask:\n1. Highlight deviations >5% between design/BOQ quantity and billed measurement.\n2. List 4 physical verification proofs required before certification (e.g., BBS bar-bending check, EXIF-tagged site photos, cube register, witness sign-off).\n\nRules:\n- Never approve extra claims or invent contract clauses.\n- Flag missing drawing references as [DRAWING VERIFY]."
+}

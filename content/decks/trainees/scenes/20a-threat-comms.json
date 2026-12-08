@@ -1,20 +1,20 @@
 {
   "id": "20a-threat-comms",
-  "title": "Fake Messages",
+  "title": "PTW & Vendor Fraud",
   "act": "III",
   "flags": [
-    "optional",
+    "core",
     "lab",
     "shock"
   ],
   "layout": "threat-comms",
   "content": {
-    "headline": "How Fake Messages Spread",
-    "body": "Pressure plus forward equals risk. Check the sender and the channel.",
+    "headline": "Red-Flag Lab: Spoofed Permit-to-Work (PTW) & Vendor Mails",
+    "body": "Inspect two realistic utility attack vectors: a cloned AE voice note demanding unlogged bay isolation, and a fake testing lab mail pushing macro-laced certificates.",
     "bullets": [
-      "Urgent tone is a warning",
-      "Match official contacts",
-      "Training samples only"
+      "Spot lookalike domains, .pdf.xlsm baits, and artificial urgency",
+      "Reject unlogged WhatsApp switching or vendor bank-mandate edits",
+      "Verify out-of-band via Control Room, State Load Despatch Centre (SLDC), or ERP"
     ]
   }
 }

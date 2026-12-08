@@ -1,18 +1,18 @@
 {
   "id": "02-promise",
-  "title": "What You Will Learn",
+  "title": "Calibration Check",
   "act": "I",
   "flags": [
     "core"
   ],
   "layout": "concept",
   "content": {
-    "headline": "What You Will Learn Today",
-    "body": "Skills for real office and site work - not a ChatGPT basics class.",
+    "headline": "Where AI Fails Working Engineers",
+    "body": "Fluency is cheap; engineering reliability is scarce. In 90 minutes we upgrade casual prompting into repeatable field, testing, and Microsoft 365 Copilot workflows.",
     "bullets": [
-      "Strong work prompts",
-      "Check AI answers",
-      "Copilot, Excel, and Fabric basics"
+      "High-precision prompting with standard SI units and [VERIFY] guards",
+      "Clause-cited Retrieval-Augmented Generation (RAG) over Indian Standards (IS), IEC & Central Electricity Authority (CEA) manuals",
+      "Live M365 Copilot, Excel analytics & Microsoft Fabric workflows"
     ]
   }
 }

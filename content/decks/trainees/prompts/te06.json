@@ -1,0 +1,8 @@
+{
+  "id": "te06",
+  "title": "OEM Relay / Breaker Manual Extractor",
+  "category": "Electrical",
+  "toolId": "notebooklm",
+  "type": "lab",
+  "promptText": "Using ONLY the uploaded OEM relay or SF6 circuit breaker manual (public datasheet/manual), build a pre-commissioning parameter & interlock check table:\nColumn 1: Test / Protection Function\nColumn 2: Acceptance Tolerance / Trip Logic\nColumn 3: Mandatory Safety Interlock\nColumn 4: Exact Manual Clause & Page Number\n\nRules:\n- Never interpolate tolerances.\n- List any test required by site SOP that is absent from this manual under [CHECK OEM ANNEXURE]."
+}

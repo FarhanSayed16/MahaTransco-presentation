@@ -1,10 +1,5 @@
-# Presenter notes — Closing (28)
+# Presenter Notes - 28 Closing Standard
 
-**Goal:** Leave confidence + responsibility, not fear of AI.
-
-**Tips:**
-- Read the quote slowly; let it sit 2 seconds.
-- Callback: opening hands → they already knew ChatGPT; now they know **why it hallucinates** and **what never to paste**.
-- End with one concrete next step: “This week, one sanitized prompt for a site diary — verify with your SE.”
-
-**Avoid:** “AI will take your jobs.” The slide quote is about **discipline**, not hype.
+**Goal:** End sharp, peer-to-peer, and memorable.
+**Delivery:** Read the closing quote cleanly, pause 2 seconds, and give one Day-1 challenge: take one raw site diary or messy package Excel sheet tomorrow, run it through the 3-Gate Workflow inside M365 Copilot/Excel, verify every number against the drawing, and ship it in half the time.
+**Time:** 1.5 minutes.

@@ -1,6 +1,6 @@
 {
   "id": "18b-fake-image-how",
-  "title": "Fake Photo Steps",
+  "title": "Photo Verification",
   "act": "III",
   "flags": [
     "wow",
@@ -8,12 +8,12 @@
   ],
   "layout": "threat-image",
   "content": {
-    "headline": "How a Fake Photo Is Made",
-    "body": "A short prompt can create a convincing field picture. Learn the red flags.",
+    "headline": "Site Photo Verification: Spotting Synthetic Evidence",
+    "body": "A detailed prompt can fabricate or edit field conditions in seconds. Never certify a JMR billing milestone from a forwarded photo alone.",
     "bullets": [
-      "Looks real, no real proof",
-      "Training watermark on demos",
-      "Do not use as site evidence"
+      "Require timestamp, GPS coordinates, and witness logs",
+      "Inspect shadows, PPE gear, and repeated textures",
+      "Treat unverified field images as unconfirmed claims"
     ]
   }
 }

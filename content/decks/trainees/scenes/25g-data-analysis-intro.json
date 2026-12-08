@@ -1,18 +1,18 @@
 {
   "id": "25g-data-analysis-intro",
-  "title": "Data First",
-  "act": "VI",
+  "title": "Schema Before AI",
+  "act": "V",
   "flags": [
     "core"
   ],
   "layout": "concept",
   "content": {
-    "headline": "Tables First - Words Second",
-    "body": "Numbers drive engineering decisions. Clean the table. Then ask AI to help explain.",
+    "headline": "Schema Before AI: Cleaning Dirty Contractor Sheets",
+    "body": "Real site trackers arrive with merged headers, mixed '220kV'/'220 KV' labels, and text dates. Normalize flat tabular columns before running Excel Copilot.",
     "bullets": [
-      "Clean the sheet",
-      "Make a simple chart",
-      "Check totals by hand"
+      "Unmerge cells and enforce one header row per table",
+      "Standardize asset names, units, and ISO date formats",
+      "Use Power Query / Python scripts for repeatable cleanup"
     ]
   }
 }

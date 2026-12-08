@@ -75,8 +75,11 @@ export function getTools() {
   return z.array(ToolSchema).parse(data)
 }
 
-export function getAllPrompts() {
-  const promptsDir = path.join(contentDir, "prompts")
+export function getAllPrompts(deck?: string) {
+  const promptsDir =
+    deck === "trainees"
+      ? path.join(deckDir("trainees"), "prompts")
+      : path.join(contentDir, "prompts")
   const results: z.infer<typeof PromptSchema>[] = []
 
   if (!fs.existsSync(promptsDir)) return results

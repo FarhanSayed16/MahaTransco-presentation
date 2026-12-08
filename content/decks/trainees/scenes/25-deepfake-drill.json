@@ -1,6 +1,6 @@
 {
   "id": "25-deepfake-drill",
-  "title": "Deepfake Drill",
+  "title": "6-Step Defense SOP",
   "act": "IV",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "deepfake-drill",
   "content": {
-    "headline": "Six Steps Before You Forward",
-    "body": "Use this when a clip or voice note feels wrong.",
+    "headline": "Operational Verification Drill: 6-Step Defense SOP",
+    "body": "Run this 6-step protocol whenever an urgent WhatsApp clip, suspicious vendor certificate, or irregular switching message arrives on site.",
     "bullets": [
-      "Pause - check source",
-      "Inspect - search - verify",
-      "Escalate if needed"
+      "Pause -> Inspect Source -> Forensic Check",
+      "Cross-Search Portals -> Verify Out-of-Band (Control Room / SLDC / ERP)",
+      "Escalate to Assistant Engineer (AE)/SE & IT Cyber Cell without forwarding"
     ]
   }
 }

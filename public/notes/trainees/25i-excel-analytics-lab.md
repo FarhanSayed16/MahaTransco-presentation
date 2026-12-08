@@ -1,11 +1,5 @@
-# Presenter notes — Excel Analytics Lab (25i)
+# Presenter Notes - 25i Excel Lab (220 kV Package & Commissioning Tracker)
 
-**Goal:** Hands-on confidence with **sample** outage data — not live grid exports.
-
-**Tips:**
-- Run one question aloud (“Which feeder had most trips this month?”) and show chart + prompt copy.
-- Stress **Verify**: totals must match manual sum on 2–3 rows — engineers trust calculators, not vibes.
-- Invite someone to suggest a follow-up question — shows Copilot/Excel is iterative.
-- If lab embed fails, have a static screenshot backup on the slide deck.
-
-**Safety:** Remind: paste only sanitised tables in consumer AI; use approved Copilot path for internal samples.
+**Goal:** Walk a realistic multi-discipline project tracker combining Civil, Tower Erection, Electrical Bay Testing, Open Snags, and Delay Days.
+**Interactive:** Click all 3 questions -> point out the 26-point Civil-to-Erection handoff gap on **Pkg-West** and 77% snag concentration in West+South -> copy the Excel `SUMIFS`/formula prompt.
+**Time:** 4 minutes.

@@ -1,0 +1,8 @@
+{
+  "id": "te03",
+  "title": "Soil Bearing & Substructure Risk Brief",
+  "category": "Civil",
+  "toolId": "notebooklm",
+  "type": "lab",
+  "promptText": "From the uploaded soil investigation / geotechnical report (public or sanitised training PDF only), extract a concise foundation risk matrix for the AE (Civil):\n- Borehole / Trial Pit ID\n- Depth of hard stratum & Safe Bearing Capacity (kN/m2)\n- Water table depth & aggressive soil/sulphate notes\n- Recommended foundation type & exact page citation\n\nRules:\n- Copy units verbatim.\n- Explicitly list any borehole missing laboratory shear or sulphate parameters as [VERIFY IN LAB SHEET]."
+}

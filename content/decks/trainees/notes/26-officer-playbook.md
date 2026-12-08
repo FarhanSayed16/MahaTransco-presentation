@@ -1,16 +1,5 @@
-# Presenter notes - Engineer Desk Playbook (26)
+# Presenter Notes - 26 MahaTransco Project Engineer OS
 
-**Note:** Scene id `26-officer-playbook`; title **Engineer Desk Playbook**.
-
-**Goal:** One photograph slide - daily loop, not policy memorisation.
-
-**Do not:** Re-open ChatGPT intro - walk the six steps as Monday shift habit.
-
-**Go straight to:** live verbal run: tool → classify → prompt → numbers pipeline → media label → escalate.
-
-**Tips:**
-- “Where do you break first?” - almost always paste before classify.
-- Escalate to SE/IT = professional, not whistleblower framing.
-- Tie to handout section 7.
-
-**End Act V stickiness - 4 minutes max.**
+**Goal:** One screenshot-ready summary slide locking the entire 90-minute course into 6 daily habits.
+**Ask the room:** "Which step is easiest to skip on a busy site evening?" (Usually Step 2 Classify or Step 6 Verify against drawing).
+**Time:** 2.5 minutes.

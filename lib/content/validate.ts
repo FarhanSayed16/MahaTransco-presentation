@@ -19,8 +19,10 @@ try {
     console.log(`✅ [${deck}] Resources: ${resources.items.length} items`)
   }
 
-  const prompts = getAllPrompts()
-  console.log(`✅ Prompts validated: ${prompts.length}`)
+  const officerPrompts = getAllPrompts("officers")
+  const traineePrompts = getAllPrompts("trainees")
+  const prompts = [...officerPrompts, ...traineePrompts]
+  console.log(`✅ Prompts validated: ${officerPrompts.length} officers, ${traineePrompts.length} trainees`)
   const truncated = prompts.filter((p) => p.promptText.trim().endsWith("..."))
   if (truncated.length) {
     throw new Error(`Truncated prompts: ${truncated.map((p) => p.id).join(", ")}`)

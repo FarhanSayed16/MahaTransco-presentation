@@ -1,0 +1,8 @@
+{
+  "id": "te05",
+  "title": "220 kV Tripping Event & Fault Brief",
+  "category": "Electrical",
+  "toolId": "claude",
+  "type": "lab",
+  "promptText": "Act as an Electrical Graduate Trainee at a 220 kV substation preparing a preliminary tripping brief for the Shift Engineer / AE (Testing).\n\nInput log:\n[PASTE SANITISED SEQUENCE OF EVENTS, RELAY FLAGS, WEATHER/PATROL NOTES]\n\nTask:\n1. Output a structured timeline table: Timestamp (IST) | Equipment/Bay | Observation | Source.\n2. List 5 immediate field & relay verification checks before re-charging clearance.\n\nRules:\n- Do NOT paste live SCADA IPs or restricted relay setting files.\n- Never guess CT/PT ratios, fault kA, or line length.\n- Mark unrecorded readings as [VERIFY]."
+}

@@ -1,7 +1,7 @@
 {
   "id": "25i-excel-analytics-lab",
-  "title": "Excel Lab",
-  "act": "VI",
+  "title": "Package Tracker Lab",
+  "act": "V",
   "flags": [
     "core",
     "lab",
@@ -9,12 +9,12 @@
   ],
   "layout": "data-analytics-lab",
   "content": {
-    "headline": "Excel Lab: Sample Outage Table",
-    "body": "Pick a question. See the chart. Copy a prompt for Excel Copilot. Training data only.",
+    "headline": "Excel Lab: 220 kV Package & Commissioning Tracker",
+    "body": "Interrogate a sanitised Civil + Electrical package sheet, visualize schedule bottlenecks, and copy an Excel Copilot formula prompt.",
     "bullets": [
-      "Click a question",
-      "Read the chart",
-      "Copy the Excel prompt"
+      "Pinpoint Civil-to-Erection handoff delays across packages",
+      "Identify where open snags block Bay Testing readiness",
+      "Generate deterministic gap formulas in Excel Copilot"
     ]
   }
 }

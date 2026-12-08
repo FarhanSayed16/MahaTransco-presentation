@@ -1,0 +1,8 @@
+{
+  "id": "te01",
+  "title": "Tower Foundation DPR & Cube NCR",
+  "category": "Civil",
+  "toolId": "copilot",
+  "type": "lab",
+  "promptText": "Act as a Civil Graduate Engineer at MahaTransco preparing a Daily Progress Report (DPR) and quality hold note for the AE (Civil).\n\nInput log:\n[PASTE SANITISED SITE NOTES]\n\nTask:\n1. Structure into a clean table: Tower/Asset | Work Completed | Concrete Grade & Volume | Delay/Blocker | Action Owner.\n2. Draft a brief Non-Conformance Report (NCR) hold summary for any cube test or slump variance.\n\nRules:\n- Use SI units (m3, MPa, mm) only where explicitly stated.\n- Do not fabricate IS-456 clause numbers or concrete test readings.\n- Tag missing batch IDs, slump values, or cube ages as [VERIFY]."
+}

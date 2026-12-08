@@ -1,0 +1,8 @@
+{
+  "id": "te10",
+  "title": "Python / Power Query Dirty DPR Cleaner",
+  "category": "Data & Excel",
+  "toolId": "chatgpt",
+  "type": "lab",
+  "promptText": "Write a clean, well-commented Python (pandas) script — plus an equivalent Power Query approach — to clean a messy contractor DPR Excel sheet before loading into Power BI / Fabric.\n\nKnown issues in the raw sheet:\n- Merged top 3 title rows before column headers\n- Inconsistent voltage labels ('220kV', '220 KV', '220 kv')\n- Mixed date formats (DD/MM/YYYY and YYYY-MM-DD)\n- Blank subtotal rows scattered inside data\n\nOutput: Deterministic cleanup script that normalizes schema, drops subtotal rows, logs dropped row counts for audit, and exports clean CSV/Parquet."
+}

@@ -1,18 +1,18 @@
 {
   "id": "25m-copilot-security",
-  "title": "Copilot Security",
-  "act": "VI",
+  "title": "Tenant & ACL Security",
+  "act": "V",
   "flags": [
     "core"
   ],
   "layout": "checklist",
   "content": {
-    "headline": "Copilot and Security",
-    "body": "Office Copilot still follows permissions. Do not paste secret data into free chat.",
+    "headline": "Enterprise Permissions, SharePoint ACLs & Liability",
+    "body": "Copilot inherits your M365 SharePoint Access Control Lists (ACLs). Proper folder permissions prevent accidental tender bid leakage, and engineer sign-off remains mandatory.",
     "bullets": [
-      "Permissions still apply",
-      "Never-upload list stays",
-      "Ask IT when unsure"
+      "Lock down confidential Bill of Quantities (BOQ) folders via proper ACLs",
+      "Never move restricted SLDs or SCADA files onto open team shares",
+      "AI accelerates analysis; your engineering signature owns safety"
     ]
   }
 }

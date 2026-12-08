@@ -1,6 +1,6 @@
 {
   "id": "15-playground-embed",
-  "title": "Prompt Kit",
+  "title": "Prompt Library",
   "act": "III",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "playground",
   "content": {
-    "headline": "Ready Prompts for Your Desk",
-    "body": "Copy starter prompts for diaries, mails, and notes. Use only approved tools.",
+    "headline": "Your Civil & Electrical Prompt Library",
+    "body": "Open the curated MahaTransco Graduate Engineer pack: production-ready prompts for site logs, testing, Excel formulas, tender diffs, and safety.",
     "bullets": [
-      "Site diary",
-      "Mail follow-up",
-      "Safety reminder"
+      "Civil: Daily Progress Reports (DPR), Cube NCRs, Joint Measurement Records (JMR)",
+      "Electrical: Tripping logs, Relay manuals, Permit-to-Work (PTW) & DGA checks",
+      "Data & Tender: Excel/Python cleanup & Guaranteed Technical Particulars (GTP) diffs"
     ]
   }
 }

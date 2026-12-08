@@ -1,0 +1,8 @@
+{
+  "id": "te12",
+  "title": "Package Delay & Handoff KPI Rollup",
+  "category": "Data & Excel",
+  "toolId": "excel",
+  "type": "lab",
+  "promptText": "Using ONLY this sanitised package progress table (Package, CivilPct, ErectionPct, BayTestPct, OpenSnags, DelayDays):\n[PASTE TABLE]\n\nTask:\n1. Identify the steepest Civil -> Erection handoff bottleneck (CivilPct minus ErectionPct).\n2. Rank packages by commissioning readiness and snag density.\n3. Draft 3 concise bullet findings (Evidence -> Root-Cause Check -> EE Action) for a monthly PowerPoint/Power BI review.\n\nRules: Do not invent packages or extrapolate completion dates."
+}

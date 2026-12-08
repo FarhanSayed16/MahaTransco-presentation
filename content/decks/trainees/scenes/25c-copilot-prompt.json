@@ -1,19 +1,19 @@
 {
   "id": "25c-copilot-prompt",
-  "title": "Copilot Prompt",
-  "act": "VI",
+  "title": "Copilot Escalation Lab",
+  "act": "V",
   "flags": [
     "core",
     "lab"
   ],
   "layout": "copilot-prompt",
   "content": {
-    "headline": "Simple Copilot Prompt Pattern",
-    "body": "Use Role, Task, Source, Rules, and Format. Same idea as a strong ChatGPT prompt.",
+    "headline": "Copilot Pattern: Grounded Technical Escalation",
+    "body": "Structure Copilot prompts with @file grounding, SI unit constraints, and [VERIFY] placeholders to draft AE/EE bay-readiness escalations in seconds.",
     "bullets": [
-      "Who you are",
-      "What you need",
-      "What not to invent"
+      "Anchor strictly to @DPR_Log or approved tracker files",
+      "Demand tabular blocker output with discipline ownership",
+      "Audit every tolerance against drawing before sending"
     ]
   }
 }

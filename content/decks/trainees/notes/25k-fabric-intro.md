@@ -1,14 +1,4 @@
-# Presenter notes - Fabric Intro (25k)
+# Presenter Notes - 25k Why Microsoft Fabric at MahaTransco Scale
 
-**Goal:** Orient - Excel today on desk samples; Fabric + Power BI + Copilot when org data is governed.
-
-**Do not:** Deep admin training or portal click-path dump.
-
-**Go straight to:** four-box slide: Excel → Fabric store/prepare → Power BI → Copilot on approved datasets.
-
-**Tips:**
-- Trainees care about “will I break something?” - emphasize IT connects data; they consume dashboards first.
-- Link to Excel lab (25i): Ask → Clean → Chart → Verify is the same discipline at scale.
-- If no Fabric in org yet, “know the map before your first townhall dashboard demo.”
-
-**Security callback:** scene 25m - Fabric does not relax never-upload for browser chat.
+**Goal:** Explain why their Fabric workspace exists alongside Excel: Excel solves one package sheet; Fabric unifies data across circles, SAP/ERP feeds, and testing logs with zero version-drift chaos.
+**Time:** 2 minutes.

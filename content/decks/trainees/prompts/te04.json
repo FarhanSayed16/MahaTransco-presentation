@@ -1,0 +1,8 @@
+{
+  "id": "te04",
+  "title": "RoW & Civil-to-Erection Handoff Note",
+  "category": "Civil",
+  "toolId": "chatgpt",
+  "type": "lab",
+  "promptText": "Act as a Transmission Line Civil Engineer writing an internal escalation to the AE/EE on Right-of-Way (RoW) and crane-pad readiness.\n\nContext:\n[PASTE SANITISED TOWER LOCATIONS, CURING COMPLETION STATUS, ROW BLOCKER]\n\nOutput:\n1. Crisp subject line\n2. 3-column table: Location | Civil Readiness & Curing Age | Erection Blocker\n3. Three concrete steps needed from site/revenue coordination before tower erection crew mobilises.\n\nRules: Max 150 words. No personal landowner Aadhaar/phone details. Mark unknown dates as [VERIFY]."
+}

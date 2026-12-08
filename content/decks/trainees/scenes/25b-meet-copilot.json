@@ -1,18 +1,18 @@
 {
   "id": "25b-meet-copilot",
-  "title": "Meet Copilot",
-  "act": "VI",
+  "title": "Copilot in Engineering",
+  "act": "V",
   "flags": [
     "core"
   ],
   "layout": "concept",
   "content": {
-    "headline": "Meet Microsoft Copilot",
-    "body": "Copilot drafts inside Word, Outlook, Excel, and Teams when your licence allows it.",
+    "headline": "Microsoft Copilot Across Your Project Workflow",
+    "body": "Use Copilot natively inside Word, Outlook, Teams, Excel, and PowerPoint to eliminate formatting friction while keeping your files inside MahaTransco's tenant.",
     "bullets": [
-      "Works in Office apps",
-      "Needs IT access",
-      "You still check the draft"
+      "Reference @files directly without risky copy-paste uploads",
+      "Turn site logs and Teams calls into structured trackers",
+      "Keep human verification mandatory on every engineering output"
     ]
   }
 }

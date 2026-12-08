@@ -1,6 +1,6 @@
 {
   "id": "18-image",
-  "title": "AI Images",
+  "title": "Visuals vs CAD Proof",
   "act": "III",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "image-generation",
   "content": {
-    "headline": "Is This Photo Real?",
-    "body": "AI can make a site photo look real in seconds. Fine for training. Not for as-built proof.",
+    "headline": "AI Visuals: Useful for Safety, Useless for Drawings",
+    "body": "Generate clean substation PPE and LOTO training posters in seconds - but never trust image generators for SLDs, rebar details, or as-built proof.",
     "bullets": [
-      "Ask: would you stamp this?",
-      "No real faces in demos",
-      "Always check the source"
+      "Great for toolbox safety visuals & training briefs",
+      "Physically inaccurate on CAD, wiring, and dimensions",
+      "Same image AI can forge contractor site-progress photos"
     ]
   }
 }

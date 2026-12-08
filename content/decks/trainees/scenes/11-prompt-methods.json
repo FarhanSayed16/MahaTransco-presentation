@@ -1,18 +1,18 @@
 {
   "id": "11-prompt-methods",
-  "title": "Better Prompts",
+  "title": "5 Prompt Patterns",
   "act": "II",
   "flags": [
     "core"
   ],
   "layout": "prompt-methods",
   "content": {
-    "headline": "Five Ways to Write Better Prompts",
-    "body": "Add role, example, rules, and format. Quality goes up.",
+    "headline": "Five High-Precision Engineering Prompt Patterns",
+    "body": "Move beyond one-line chat asks. Combine domain scope, few-shot schemas, strict unit bounds, and Chain-of-Verification.",
     "bullets": [
-      "Say who you are",
-      "Give a short example",
-      "Set length and rules"
+      "Lock Role + Voltage/Civil Package Scope",
+      "Enforce Few-Shot Table/JSON Schema and SI Units",
+      "Run a Verification Pass before generating the final draft"
     ]
   }
 }

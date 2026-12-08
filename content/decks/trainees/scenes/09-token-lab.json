@@ -1,6 +1,6 @@
 {
   "id": "09-token-lab",
-  "title": "Token Lab",
+  "title": "Token & Context Lab",
   "act": "II",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "token-lab",
   "content": {
-    "headline": "Why Long Pastes Fail",
-    "body": "AI reads small pieces of text. Long files get cut. Hindi and Marathi often use more space.",
+    "headline": "Tokenization, Indic Overhead & Lost Context",
+    "body": "Models budget memory in tokens, not pages. Marathi site notices consume 2-3x more tokens, and pasting 200-page tender NITs silently drops middle clauses.",
     "bullets": [
-      "Try a short English line",
-      "Try the same in Marathi",
-      "Big PDF? Use NotebookLM, not full paste"
+      "Test English technical circulars vs Marathi / Hindi drafts",
+      "Long spec pastes trigger Lost-in-the-Middle truncation",
+      "Upload public PDFs to NotebookLM/RAG instead of mega-pasting"
     ]
   }
 }

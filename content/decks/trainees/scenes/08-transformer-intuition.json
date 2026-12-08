@@ -1,6 +1,6 @@
 {
   "id": "08-transformer-intuition",
-  "title": "Optional: Why AI Sounds Sure",
+  "title": "Fluency Bias",
   "act": "II",
   "flags": [
     "core",
@@ -8,12 +8,12 @@
   ],
   "layout": "concept",
   "content": {
-    "headline": "Optional: Why AI Sounds Sure",
-    "body": "Smooth writing does not mean correct engineering facts.",
+    "headline": "Why Confident Prose Masks Wrong Specs",
+    "body": "Transformer attention optimizes linguistic coherence, not physical accuracy - so fabricated IS-456 limits read just as smoothly as real clauses.",
     "bullets": [
-      "Good English is not proof",
-      "Check dates, sizes, and names",
-      "Trust drawings and official records"
+      "Confident tone never validates ratings or clearances",
+      "Cross-check units, bay numbers, and clause citations",
+      "Tolerances come from drawings and OEM manuals, never memory"
     ]
   }
 }

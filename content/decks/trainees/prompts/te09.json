@@ -1,0 +1,8 @@
+{
+  "id": "te09",
+  "title": "Excel XLOOKUP & SUMIFS BOQ Formula Builder",
+  "category": "Data & Excel",
+  "toolId": "excel",
+  "type": "lab",
+  "promptText": "Act as an Excel & Project Controls specialist. I have two tables in Excel:\n- Sheet1 'BOQ_Master': Col A = Item_Code, Col B = Description, Col C = Sanctioned_Qty, Col D = Unit\n- Sheet2 'DPR_Log': Col A = Date, Col B = Package, Col C = Item_Code, Col D = Executed_Qty\n\nTask:\n1. Write exact modern Excel formulas (SUMIFS and XLOOKUP) to calculate total Executed_Qty per Item_Code, % Completion, and Variance.\n2. Wrap errors cleanly with IFERROR and flag unit mismatches or >100% over-execution via a conditional formula.\n3. List 2 edge cases I must verify manually before accepting the totals."
+}

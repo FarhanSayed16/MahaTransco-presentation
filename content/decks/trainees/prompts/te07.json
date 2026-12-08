@@ -1,0 +1,8 @@
+{
+  "id": "te07",
+  "title": "PTW & Bay Shutdown Handover Checklist",
+  "category": "Electrical",
+  "toolId": "copilot",
+  "type": "lab",
+  "promptText": "Draft an internal Permit-to-Work (PTW) shift readiness checklist for planned maintenance on an EHV bay using ONLY the sanitised facts below.\n\nContext:\n[PASTE SANITISED BAY TYPE, MAINTENANCE WINDOW, WORK SCOPE]\n\nOutput:\n1. Pre-isolation verification gates (CB open, Isolators open, Earth switch closed, LOTO tags, Discharge rod checks)\n2. Control Room & SLDC confirmation reminder\n3. 2-line rule forbidding any switching based on WhatsApp voice notes.\n\nRules: Never invent breaker/feeder tag IDs; use [TAG VERIFY] placeholders."
+}

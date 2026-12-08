@@ -1,14 +1,8 @@
-# Presenter notes - Hallucination Clinic (22)
+# Presenter Notes - 22 Technical Hallucination Clinic
 
-**Goal:** **False confidence** - fluent wrong ampacity, dates, clause IDs - engineer’s signature risk.
-
-**Do not:** Define hallucination like a textbook; they have seen wrong chat answers.
-
-**Go straight to:** one believable wrong technical line (invented rating or outage window) + fix path on drawing/OLMS.
-
-**Tips:**
-- “Sounds like my SE wrote it” is the danger phrase.
-- Answers without cites vs with manual section - rank risk aloud.
-- Callback pillars: verify is non-optional for signed diaries and contractor mail.
-
-**Pacing:** 4-5 minutes; this is core for 90-minute profile.
+**Goal:** Inoculate trainees against the #1 career trap: signing off on fluent wrong technical numbers.
+**Give Concrete Examples:**
+- Civil: AI fabricating M25 slump or clear cover mm from "IS-456 Clause 26.x".
+- Electrical: AI swapping 220 kV CT core burden or misstating transformer BDV acceptance threshold.
+**Closing Line:** "Your AE doesn't care how fast ChatGPT wrote it - your signature owns the reading."
+**Time:** 3 minutes.

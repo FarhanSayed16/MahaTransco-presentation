@@ -1,18 +1,18 @@
 {
   "id": "25d-copilot-refine",
-  "title": "Refine and Check",
-  "act": "VI",
+  "title": "Iterate & Formula Audit",
+  "act": "V",
   "flags": [
     "core"
   ],
   "layout": "checklist",
   "content": {
-    "headline": "Improve the Draft - Then Check",
-    "body": "Ask follow-up questions. Then check numbers on your source sheet or drawing.",
+    "headline": "Iterate & Generate Excel/Python Logic - Then Audit",
+    "body": "Use follow-up prompts inside Copilot to tighten tone, split Civil vs Electrical actions, or write XLOOKUP/Power Query formulas - then audit edge rows.",
     "bullets": [
-      "Iterate in the same chat",
-      "Check key numbers",
-      "You stay responsible"
+      "Refine structure and tables in multi-turn follow-ups",
+      "Generate XLOOKUP, SUMIFS, or Python cleanup scripts",
+      "Spot-check #N/A rows and unit consistency (kW vs kVA, MT vs kg)"
     ]
   }
 }

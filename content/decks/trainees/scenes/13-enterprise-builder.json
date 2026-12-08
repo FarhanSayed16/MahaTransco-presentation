@@ -1,6 +1,6 @@
 {
   "id": "13-enterprise-builder",
-  "title": "Prompt Builder",
+  "title": "Dual-Track Builder",
   "act": "III",
   "flags": [
     "core",
@@ -9,12 +9,12 @@
   ],
   "layout": "enterprise-builder",
   "content": {
-    "headline": "Build a Work Prompt",
-    "body": "Fill five boxes. Copy. Open your approved AI tool. Then check the facts.",
+    "headline": "Live Lab: Civil & Electrical Prompt Builder",
+    "body": "Load a Day-1 scenario - 220 kV tripping, M25 concrete Non-Conformance Report (NCR), Guaranteed Technical Particulars (GTP)/BOQ clarification, or Permit-to-Work (PTW) handover.",
     "bullets": [
-      "Role - Context - Task",
-      "Rules - Format",
-      "Check against your source"
+      "Electrical: Tripping brief & Permit-to-Work (PTW) isolation gates",
+      "Civil: Foundation Daily Progress Report (DPR) & low-cube NCR hold",
+      "Commercial: Contract-safe BOQ / GTP Request for Information (RFI)"
     ]
   }
 }

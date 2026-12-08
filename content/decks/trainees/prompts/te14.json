@@ -1,0 +1,8 @@
+{
+  "id": "te14",
+  "title": "Bilingual EN + Marathi Crew Toolbox Safety Talk",
+  "category": "Safety & Verification",
+  "toolId": "chatgpt",
+  "type": "lab",
+  "promptText": "Turn these 3 daily site hazards into a 60-second morning Toolbox Talk script in (1) crisp English and (2) clear, respectful Marathi (Devanagari) for substation/line technicians:\n- Mandatory chin-strap helmet, insulated gloves, and safety harness check\n- Crane outrigger barricading & minimum clearance from live 220 kV bus\n- Zero entry into any bay without physically verifying PTW tag and earthing switch.\n\nKeep each version under 110 words, direct and actionable."
+}

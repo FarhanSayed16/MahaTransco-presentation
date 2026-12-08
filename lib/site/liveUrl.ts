@@ -27,17 +27,20 @@ function isUnusableHost(origin: string): boolean {
 
 /**
  * Resolve the URL phones should open when scanning the workshop QR.
- * Priority: NEXT_PUBLIC_SITE_URL → officers workshop.meta liveUrl → current origin
+ * Priority: NEXT_PUBLIC_SITE_URL → non-local runtime origin → preferredMetaUrl → officers workshop.meta liveUrl
  */
-export function resolveLiveSiteUrl(runtimeOrigin?: string | null): string {
+export function resolveLiveSiteUrl(runtimeOrigin?: string | null, preferredMetaUrl?: string | null): string {
   const fromEnv = cleanUrl(process.env.NEXT_PUBLIC_SITE_URL)
   if (fromEnv) return fromEnv
 
-  const fromMeta = cleanUrl((officersMeta as { liveUrl?: string }).liveUrl)
-  if (fromMeta) return fromMeta
-
   const fromRuntime = cleanUrl(runtimeOrigin)
   if (fromRuntime && !isUnusableHost(fromRuntime)) return fromRuntime
+
+  const fromPreferred = cleanUrl(preferredMetaUrl)
+  if (fromPreferred) return fromPreferred
+
+  const fromMeta = cleanUrl((officersMeta as { liveUrl?: string }).liveUrl)
+  if (fromMeta) return fromMeta
 
   if (fromRuntime) return fromRuntime
 

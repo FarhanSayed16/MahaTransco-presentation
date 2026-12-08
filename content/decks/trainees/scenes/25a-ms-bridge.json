@@ -1,18 +1,18 @@
 {
   "id": "25a-ms-bridge",
-  "title": "Work AI Bridge",
-  "act": "VI",
+  "title": "Tenant Boundary",
+  "act": "V",
   "flags": [
     "core"
   ],
   "layout": "concept",
   "content": {
-    "headline": "From ChatGPT to Work Copilot",
-    "body": "Home chat is for practice on safe text. At work, Copilot and Fabric follow office rules.",
+    "headline": "Consumer Chat vs MahaTransco M365 Tenant",
+    "body": "You have Microsoft Copilot and Fabric access in your MahaTransco environment. Understand how the M365 enterprise boundary protects internal drafts compared to personal chat.",
     "bullets": [
-      "Home chat - practice only",
-      "Copilot - inside Office apps",
-      "Same habits: classify, prompt, verify"
+      "Personal Chat - Outside boundary; public/sanitised practice only",
+      "M365 Tenant - Prompts & @files stay inside enterprise security",
+      "Same Verify Habit - Tenant security never excuses wrong numbers"
     ]
   }
 }

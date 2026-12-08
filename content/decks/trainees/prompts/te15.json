@@ -1,0 +1,8 @@
+{
+  "id": "te15",
+  "title": "Spoofed Certificate / PTW Fraud Escalation",
+  "category": "Safety & Verification",
+  "toolId": "claude",
+  "type": "lab",
+  "promptText": "Act as a MahaTransco Graduate Engineer documenting a suspected impersonation or forged technical document (e.g., fake WhatsApp PTW voice note or lookalike testing-lab email with .xlsm attachment).\n\nFacts observed:\n[PASTE SENDER DOMAIN / CHANNEL / TIMESTAMP / DISCREPANCY — NO LIVE PASSWORDS OR REAL PERSONAL IDS]\n\nTask:\nDraft a concise escalation note for the AE/SE and IT Cyber Cell detailing:\n1. What arrived and why it failed the 6-Step Defense SOP\n2. What out-of-band check confirmed it was unauthorized\n3. Quarantine steps taken (not forwarded, attachment unopened).\n\nMax 160 words."
+}

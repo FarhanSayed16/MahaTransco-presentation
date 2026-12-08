@@ -1,21 +1,21 @@
 {
   "id": "26-officer-playbook",
-  "title": "Engineer Playbook",
-  "act": "V",
+  "title": "Project Engineer OS",
+  "act": "VI",
   "flags": [
     "core"
   ],
   "layout": "officer-playbook",
   "content": {
-    "headline": "Engineer Desk Playbook",
-    "body": "Your daily loop in six short steps.",
+    "headline": "MahaTransco Project Engineer OS (Daily Loop)",
+    "body": "Six disciplined steps that turn AI from a college shortcut into reliable, career-accelerating engineering execution.",
     "bullets": [
-      "1. Pick the right tool",
-      "2. Check data level before paste",
-      "3. Use a clear prompt pattern",
-      "4. Ask - Clean - Chart - Verify",
-      "5. Check facts and label AI media",
-      "6. Save good prompts - escalate doubts"
+      "1. Route right - Chat, NotebookLM RAG, Excel/Python, or Fabric",
+      "2. Classify first - CII (SLDs/SCADA) & unpublished BOQs stay off public AI",
+      "3. Prompt cleanly - Role, asset scope, SI units & [VERIFY] tags",
+      "4. Compute deterministically - Use Excel formulas/Python, never prose math",
+      "5. Audit evidence - Cite IS/IEC pages and verify site photo EXIF/GPS",
+      "6. Verify & own - Check SLD, drawing, or ERP before AE/EE sign-off"
     ]
   }
 }
